@@ -1,0 +1,55 @@
+{
+  "title": "Apple Patches iOS 27.3.1 Security Flaw Used in Attacks",
+  "description": "Apple issued iOS 27.3.1 and iPadOS 27.3.1 updates to fix an exploited backup security flaw and network vulnerabilities on iPhones and iPads.",
+  "section": "devices",
+  "body": "Apple recently released emergency software updates to patch an active security breach on iPhones, iPads, and Apple Watches. According to reports from iTnews and Tom's Guide, attackers targeted specific individuals running iOS versions older than 27.3. The main security patch, included in iOS 27.3.1, iPadOS 27.3.1, and watchOS 27.3.1, fixes a flaw that allowed attackers to run unauthorized commands on targeted devices. All users are advised to update their devices immediately through the system settings menu to keep their data safe. ## Three Flaws Fixed in the Latest Updates Apple addressed three separate security vulnerabilities across its software. Tom's Guide reports that the most dangerous flaw is cataloged as CVE-2026-145459. This bug exists within the MobileBackup system. It triggers when a device processes a tampered SQLite database file, which can allow an attacker to achieve arbitrary code execution. Apple patched the issue by restricting which backup folders can process SQLite files. Two other vulnerabilities were resolved alongside the backup bug. One flaw involved boringssl software and certificate validation. An attacker located in a privileged network position could intercept private user web traffic. The final issue exposed a user's real IP address on websites even when iCloud Private Relay was turned on. ## Devices Affected and Flaw Discovery The security issues impact a wide range of Apple hardware. For phones, the vulnerabilities affect the iPhone 11 and all newer models. Compatible tablets include the 12.9-inch iPad Pro 4th generation and newer, the 11-inch iPad Pro 2nd generation and newer, the 9th generation iPad, and the 6th generation iPad mini. Additionally, Tom's Guide notes that watchOS 27.3.1 fixes network security vulnerabilities on the Apple Watch Series 9 and newer watch models. Security researchers Maddie Stone of OpenAI and Bill Marczak of The Citizen Lab at the University of Toronto's Munk School discovered and reported the backup vulnerability to Apple. iTnews noted that Apple did not publicly share details regarding who carried out the attacks or which specific individuals were targeted. ## How to Install the Security Patch Users can install the software fixes directly on their devices. On an iPhone or iPad, open the Settings app, tap General, and then select Software Update to download iOS 27.3.1 or iPadOS 27.3.1. To update an Apple Watch, open the Watch app on a paired iPhone, navigate to General, and choose Software Update. Alternatively, open Settings directly on the watch, select General, and tap Software Update.",
+  "facts": [
+    {
+      "claim": "Apple confirmed a security flaw may have been exploited in an attack against targeted users on software versions prior to iOS 27.3.",
+      "url": "https://www.itnews.com.au/news/apple-says-ios-security-flaw-exploited-631254",
+      "quote": "extremely sophisticated attack against targeted individuals"
+    },
+    {
+      "claim": "The exploited mobile backup vulnerability was cataloged as CVE-2026-145459.",
+      "url": "https://www.tomsguide.com/computing/online-security/apple-issues-security-update-to-stop-extremely-sophistacted-attack-update-now",
+      "quote": "discovering the flaw, labeled CVE-2026-145459"
+    },
+    {
+      "claim": "The backup security flaw stemmed from how devices process SQLite databases.",
+      "url": "https://www.news24.com.au/news/australia/sophisticated-attack-major-security-warning-for-iphone-users-with-immediate-steps-recommended/news-story/366b7c258886c9af486334131ed95881",
+      "quote": "processing of a maliciously crafted SQLite database"
+    },
+    {
+      "claim": "A separate certificate flaw could allow an attacker on a privileged network to intercept web traffic.",
+      "url": "https://www.news24.com.au/news/australia/sophisticated-attack-major-security-warning-for-iphone-users-with-immediate-steps-recommended/news-story/366b7c258886c9af486334131ed95881",
+      "quote": "privileged network position to intercept network traffic"
+    },
+    {
+      "claim": "The watchOS 27.3.1 release resolves network security problems on the Apple Watch Series 9 and newer models.",
+      "url": "https://www.tomsguide.com/computing/online-security/apple-issues-security-update-to-stop-extremely-sophistacted-attack-update-now",
+      "quote": "addresses network security problems on the Apple Watch Series 9"
+    }
+  ],
+  "added_value": "This article synthesizes technical details across multiple reports to outline all three patched vulnerabilities, exact hardware compatibility, and step-by-step update steps.",
+  "slug": "apple-patches-ios-27-3-1-security-flaw-used-in-attacks",
+  "query": "apple iphone security breach",
+  "volume": 2000,
+  "problems": [
+    "copies 12+ words in a row from a source"
+  ],
+  "sources": [
+    {
+      "url": "https://www.itnews.com.au/news/apple-says-ios-security-flaw-exploited-631254",
+      "title": "Apple says iOS security flaw exploited"
+    },
+    {
+      "url": "https://www.news24.com.au/news/australia/sophisticated-attack-major-security-warning-for-iphone-users-with-immediate-steps-recommended/news-story/366b7c258886c9af486334131ed95881",
+      "title": "Millions of iPhone users warned to act as Apple releases critical security update"
+    },
+    {
+      "url": "https://www.tomsguide.com/computing/online-security/apple-issues-security-update-to-stop-extremely-sophistacted-attack-update-now",
+      "title": "Apple issues security update to stop 'extremely sophisticated attack': update now"
+    }
+  ],
+  "created": "2026-12-23T21:21:35+00:00"
+}

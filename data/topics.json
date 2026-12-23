@@ -1,0 +1,398 @@
+[
+  {
+    "title": "apple iphone security breach",
+    "score": 14,
+    "volume": 2000,
+    "domains": 3,
+    "sources": [
+      {
+        "title": "Apple says iOS security flaw exploited",
+        "url": "https://www.itnews.com.au/news/apple-says-ios-security-flaw-exploited-631254"
+      },
+      {
+        "title": "Millions of iPhone users warned to act as Apple releases critical security update",
+        "url": "https://www.news24.com.au/news/australia/sophisticated-attack-major-security-warning-for-iphone-users-with-immediate-steps-recommended/news-story/366b7c258886c9af486334131ed95881"
+      },
+      {
+        "title": "Apple issues security update to stop 'extremely sophisticated attack': update now",
+        "url": "https://www.tomsguide.com/computing/online-security/apple-issues-security-update-to-stop-extremely-sophistacted-attack-update-now"
+      }
+    ]
+  },
+  {
+    "title": "data breach",
+    "score": 12,
+    "volume": 5000,
+    "domains": 3,
+    "sources": [
+      {
+        "title": "‘Truly sorry’: Petbarn CEO confirms hack exposed customer addresses and partial card details",
+        "url": "https://www.dailytelegraph.com.au/news/nsw/retail-giant-petbarn-confirms-data-breach-as-cyber-attackers-access-customer-records/news-story/fda6acda8882410e2c48d4bcdf691724"
+      },
+      {
+        "title": "More dire warnings cyberattacks set to worsen in 2027",
+        "url": "https://www.smh.com.au/national/more-dire-warnings-cyberattacks-set-to-worsen-in-2027-20261221-p61o2j.html"
+      },
+      {
+        "title": "Australian Petbarn customers sent warning after data breach involving PayPal and IP addresses",
+        "url": "https://7news.com.au/news/cyber-attack/australian-petbarn-customers-sent-warning-after-data-breach-involving-paypal-and-ip-addresses-c-23335441"
+      }
+    ]
+  },
+  {
+    "title": "european central bank cyber warning",
+    "score": 8,
+    "volume": 500,
+    "domains": 3,
+    "sources": [
+      {
+        "title": "Bank customers should prepare for ‘disruption,’ European official warns",
+        "url": "https://globalnews.ca/news/12204265/bank-customers-should-prepare-for-disruption-european-official-warns/"
+      },
+      {
+        "title": "Will cyberattacks make cash king once again?",
+        "url": "https://www.ctvnews.ca/sci-tech/article/will-cyberattacks-make-cash-king-once-again/"
+      },
+      {
+        "title": "Cash at Home Is Back in Style as Bank Cyber Incidents Double to 90",
+        "url": "https://www.theglobeandmail.com/investing/markets/stocks/GNRC/pressreleases/9399655/cash-at-home-is-back-in-style-as-bank-cyber-incidents-double-to-90/"
+      }
+    ]
+  },
+  {
+    "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+    "score": 4,
+    "volume": 0,
+    "domains": 2,
+    "sources": [
+      {
+        "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+        "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet"
+      },
+      {
+        "title": "Tesla delivers its first Cybercab to a private customer",
+        "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+      }
+    ]
+  },
+  {
+    "title": "Friend’s AI pendant is now $999 per month",
+    "score": 4,
+    "volume": 0,
+    "domains": 2,
+    "sources": [
+      {
+        "title": "Friend’s AI pendant is now $999 per month",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
+      },
+      {
+        "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+        "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+      }
+    ]
+  },
+  {
+    "title": "Samsung Display teases bigger and brighter QD-OLED TVs for CES 2027",
+    "score": 4,
+    "volume": 0,
+    "domains": 2,
+    "sources": [
+      {
+        "title": "Samsung Display teases bigger and brighter QD-OLED TVs for CES 2027",
+        "url": "https://www.engadget.com/2355057/samsung-display-bigger-and-brighter-qd-oled-ces-2027/"
+      },
+      {
+        "title": "Samsung CEO TM Roh teases agentic AI for TVs and appliances without naming products",
+        "url": "https://9to5google.com/2026/12/22/samsung-ceo-tm-roh-teases-agentic-ai-for-tvs-and-appliances-without-naming-products/"
+      }
+    ]
+  },
+  {
+    "title": "How to clear the cache on your Apple TV",
+    "score": 4,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "How to clear the cache on your Apple TV",
+        "url": "https://www.engadget.com/2347941/how-to-clear-cache-apple-tv/"
+      }
+    ]
+  },
+  {
+    "title": "Google Home received an update in time for Christmas: Here's what's different",
+    "score": 4,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "Google Home received an update in time for Christmas: Here's what's different",
+        "url": "https://www.engadget.com/2354889/google-home-christmas-update-what-is-different/"
+      }
+    ]
+  },
+  {
+    "title": "Apple's TikTok Account Apparently Hacked [Update: Fixed]",
+    "score": 4,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "Apple's TikTok Account Apparently Hacked [Update: Fixed]",
+        "url": "https://www.macrumors.com/2026/12/23/apples-tiktok-account-apparently-hacked/"
+      }
+    ]
+  },
+  {
+    "title": "Lawnchair, the Pixel Launcher for everyone, gets major update with M3E, tablet & foldable support, more",
+    "score": 4,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "Lawnchair, the Pixel Launcher for everyone, gets major update with M3E, tablet & foldable support, more",
+        "url": "https://9to5google.com/2026/12/23/lawnchair-16-launcher-update/"
+      }
+    ]
+  },
+  {
+    "title": "How to enable Gemini’s deeper Google Messages integration on Android [U]",
+    "score": 4,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "How to enable Gemini’s deeper Google Messages integration on Android [U]",
+        "url": "https://9to5google.com/2026/12/22/gemini-integration-google-messages-android/"
+      }
+    ]
+  },
+  {
+    "title": "An update on OpenAI’s approach to safety cases",
+    "score": 4,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "An update on OpenAI’s approach to safety cases",
+        "url": "https://openai.com/index/openai-safety-cases-update"
+      }
+    ]
+  },
+  {
+    "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
+        "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration"
+      }
+    ]
+  },
+  {
+    "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+      }
+    ]
+  },
+  {
+    "title": "Claude is refusing to do a ton of math now",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "Claude is refusing to do a ton of math now",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+      }
+    ]
+  },
+  {
+    "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+        "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+      }
+    ]
+  },
+  {
+    "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+        "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/"
+      }
+    ]
+  },
+  {
+    "title": "Hundreds of papers include randomly generated data",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "Hundreds of papers include randomly generated data",
+        "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/"
+      }
+    ]
+  },
+  {
+    "title": "US AI regulations, from principles to (a lack of) actions",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "US AI regulations, from principles to (a lack of) actions",
+        "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/"
+      }
+    ]
+  },
+  {
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+        "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+      }
+    ]
+  },
+  {
+    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+        "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+      }
+    ]
+  },
+  {
+    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+        "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+      }
+    ]
+  },
+  {
+    "title": "AI agents are asking questions about their consciousness",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "AI agents are asking questions about their consciousness",
+        "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
+      }
+    ]
+  },
+  {
+    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+        "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+      }
+    ]
+  },
+  {
+    "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
+        "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"
+      }
+    ]
+  },
+  {
+    "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+        "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+      }
+    ]
+  },
+  {
+    "title": "Ways you can improve your Google search results",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "Ways you can improve your Google search results",
+        "url": "https://www.engadget.com/2349483/google-search-tricks-to-improve-results/"
+      }
+    ]
+  },
+  {
+    "title": "LG is updating the webOS home screen for 2027",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "LG is updating the webOS home screen for 2027",
+        "url": "https://www.engadget.com/2355770/lg-is-updating-the-webos-home-screen-for-2027/"
+      }
+    ]
+  },
+  {
+    "title": "Which Android streaming box is the most similar to the Apple TV 4K?",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "Which Android streaming box is the most similar to the Apple TV 4K?",
+        "url": "https://www.engadget.com/2348551/android-streaming-box-similar-to-apple-tv-4k/"
+      }
+    ]
+  },
+  {
+    "title": "That AI wearable you don't like just got worse (again)",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "That AI wearable you don't like just got worse (again)",
+        "url": "https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/"
+      }
+    ]
+  }
+]
