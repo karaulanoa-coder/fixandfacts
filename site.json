@@ -10,7 +10,7 @@
     "compare": "Compare",
     "money": "Refunds & scams"
   },
-  "geos": ["US", "GB", "CA", "AU"],
+  "geos": ["US"],
   "model": "gemini-3.8-flash",
   "drafts_per_run": 2,
   "max_open_drafts": 4,

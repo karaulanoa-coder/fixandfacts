@@ -28,7 +28,7 @@ TEXTS = {"https://a.com/1": A, "https://b.com/2": B}
 def good():
     return {"title": "What happened in the service outage today", "section": "status", "added_value": "timeline",
         "description": "A short account of the outage, who was affected, what caused it and the steps to take if you still cannot sign in.",
-        "body": "People could not sign in for about 3 hours. " + "Restart your app and try once more before changing any settings here. " * 25,
+        "body": "People could not sign in for about 3 hours.\n\n## What to do\n\n" + "Restart your app and try once more before changing any settings here. " * 25,
         "facts": [{"claim": "c1", "url": "https://a.com/1", "quote": "the service failed at 9 am"}, {"claim": "c2", "url": "https://a.com/1", "quote": "came back after 3 hours"},
                   {"claim": "c3", "url": "https://b.com/2", "quote": "faulty update that reached 40 regions"}]}
 
@@ -55,3 +55,7 @@ def test_deals_and_films_are_skipped():
     for t in ["Pixel 10 is down to its lowest price ever", "Nintendo game is $20 off", "Werwulf is a nasty nightmare"]:
         assert collect.rank([], f(t), []) == []
     assert collect.rank([], f("FTC sues Roblox over child safety claims"), [])
+
+def test_gate_catches_inline_headings():
+    p = good(); p["body"] = p["body"].replace("\n\n", " ")
+    assert any("subheadings" in b for b in gate.check(p, TEXTS))

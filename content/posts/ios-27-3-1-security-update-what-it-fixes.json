@@ -1,0 +1,46 @@
+{
+  "title": "iOS 27.3.1: what the iPhone security update fixes and who needs it",
+  "description": "Apple's December 21 update closes an iPhone backup flaw that may have been used in targeted attacks. See which devices need it and how to install it.",
+  "section": "devices",
+  "body": "Install iOS 27.3.1 if you have an iPhone 11 or newer. Apple released it on December 21, 2026, and says one of the three flaws it fixes may already have been used in attacks on specific people.\n\nThere is no sign that ordinary iPhone owners were targeted. The update is still worth installing today, because details of a fixed flaw become public and others can try to copy the attack.\n\n## What was fixed\n\n| Flaw | What could happen | Used in attacks? |\n|---|---|---|\n| Backup system (CVE-2026-145459) | A booby-trapped database file could run an attacker's code on the device | Possibly, against chosen targets |\n| Secure connections (CVE-2026-114015) | Someone controlling the network could read your traffic | Apple doesn't say so |\n| Web browsing (CVE-2026-145443) | A website could learn your IP address even with Private Relay on | Apple doesn't say so |\n\nThe backup flaw is the serious one. Apple's note says the reported attack hit versions of iOS before 27.3. It credits Maddie Stone of OpenAI and Bill Marczak of The Citizen Lab with finding the flaw.\n\n## Which devices need it\n\n- **iPhone:** iPhone 11 and later.\n- **iPad:** supported iPad Pro and iPad Air models, iPad (9th generation and later) and iPad mini (6th generation and later). The iPad version is called iPadOS 27.3.1.\n- **Apple Watch:** Series 9 and later have a separate update, watchOS 27.3.1. It fixes a network security problem, not the backup flaw.\n\nIf your phone is older than the iPhone 11, open Software Update anyway. Apple sometimes ships separate fixes for older models.\n\n## How to install it\n\n1. Connect to Wi-Fi and plug the phone in.\n2. Open Settings, then General, then Software Update.\n3. Install iOS 27.3.1 and wait for the restart.\n4. Go back to General, then About, and check that the version reads 27.3.1.\n\nFor the watch, open the Watch app on your iPhone, then General, then Software Update.\n\n## What we don't know yet\n\nApple hasn't said who was behind the attack, who was targeted or how many people were affected. Be wary of messages claiming your iPhone was hit and offering a link to fix it. The update only comes through Software Update.",
+  "facts": [
+    {
+      "claim": "Released December 21, 2026",
+      "url": "https://support.apple.com/en-us/150281",
+      "quote": "December 21, 2026"
+    },
+    {
+      "claim": "Backup flaw may have been exploited before iOS 27.3",
+      "url": "https://support.apple.com/en-us/150281",
+      "quote": "may have been exploited"
+    },
+    {
+      "claim": "Devices: iPhone 11 and later",
+      "url": "https://support.apple.com/en-us/150281",
+      "quote": "iPhone 11 and later"
+    }
+  ],
+  "added_value": "Separates the three flaws, shows which devices each update covers and corrects the common mix-up with the watchOS fix.",
+  "slug": "ios-27-3-1-security-update-what-it-fixes",
+  "query": "apple iphone security breach",
+  "volume": 2000,
+  "problems": [],
+  "sources": [
+    {
+      "url": "https://support.apple.com/en-us/150281",
+      "title": "About the security content of iOS 27.3.1 and iPadOS 27.3.1, Apple"
+    },
+    {
+      "url": "https://www.tomsguide.com/computing/online-security/apple-issues-security-update-to-stop-extremely-sophistacted-attack-update-now",
+      "title": "Apple issues security update to stop 'extremely sophisticated attack', Tom's Guide"
+    },
+    {
+      "url": "https://www.itnews.com.au/news/apple-says-ios-security-flaw-exploited-631254",
+      "title": "Apple says iOS security flaw exploited, iTnews"
+    }
+  ],
+  "created": "2026-12-23T21:21:35+00:00",
+  "published": "2026-12-23T21:25:50+00:00",
+  "updated": "2026-12-23T21:25:50+00:00",
+  "reviewed_by": "Claude"
+}

@@ -13,6 +13,7 @@ def check(post, texts):
     if not 25 <= len(post["title"]) <= 75: bad.append(f"title is {len(post['title'])} characters, need 25-75")
     if not 90 <= len(post["description"]) <= 165: bad.append(f"description is {len(post['description'])} characters, need 90-165")
     if len(body.split()) < 250: bad.append(f"body is {len(body.split())} words, need 250+")
+    if not re.search(r"^## \S", body, re.M) or re.search(r"\S[ \t]+#{2,3} ", body): bad.append("subheadings must stand on their own lines (## Heading, blank line around it)")
     if len({domain(u) for u in texts}) < 2: bad.append("fewer than two independent sources")
     if not post.get("added_value"): bad.append("does not say what it adds over the sources")
     if len(post.get("facts", [])) < 3: bad.append("fewer than three facts with evidence")
