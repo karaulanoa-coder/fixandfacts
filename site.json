@@ -1,0 +1,28 @@
+{
+  "name": "Fix and Facts",
+  "tagline": "Tech problems fixed and claims checked: outages, devices, AI tools, refunds and scams",
+  "url": "https://karaulanoa-coder.github.io/fixandfacts",
+  "demo": true,
+  "sections": {
+    "status": "Is it down?",
+    "ai": "AI",
+    "devices": "Devices",
+    "compare": "Compare",
+    "money": "Refunds & scams"
+  },
+  "geos": ["US", "GB", "CA", "AU"],
+  "model": "gemini-3.8-flash",
+  "drafts_per_run": 2,
+  "max_open_drafts": 4,
+  "feeds": [
+    "https://www.theverge.com/rss/index.xml",
+    "https://feeds.arstechnica.com/arstechnica/index",
+    "https://techcrunch.com/feed/",
+    "https://www.engadget.com/rss.xml",
+    "https://feeds.macrumors.com/MacRumors-All",
+    "https://9to5google.com/feed/",
+    "https://openai.com/news/rss.xml",
+    "https://blog.google/rss/",
+    "https://blogs.nvidia.com/feed/"
+  ]
+}

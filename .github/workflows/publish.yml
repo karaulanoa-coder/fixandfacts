@@ -1,0 +1,20 @@
+name: Publish site
+on:
+  push:
+    branches: [main]
+    paths: ["content/posts/**", "templates/**", "static/**", "site.json", "scripts/build.py", "data/board.json"]
+  workflow_dispatch:
+permissions: {contents: read, pages: write, id-token: write}
+concurrency: pages
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt && python scripts/build.py
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: dist}
+      - uses: actions/deploy-pages@v4

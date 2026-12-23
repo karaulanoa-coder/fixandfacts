@@ -1,0 +1,26 @@
+{
+  "title": "No signal? How to tell a carrier outage from a phone fault",
+  "description": "Check a second phone, your settings and your carrier's outage page, in that order. It takes about two minutes and saves a pointless reset.",
+  "section": "status",
+  "slug": "no-signal-how-to-tell-a-carrier-outage-from-a-phone-fault",
+  "query": "tmobile outage",
+  "volume": 0,
+  "body": "Ask someone nearby on the same carrier. If their phone has no signal either, it's probably the network. If theirs works, look at your own phone.\n\n## Two-minute check\n\n1. Make sure airplane mode is off.\n2. Restart the phone.\n3. Look at your carrier's coverage and outage pages over Wi-Fi.\n4. Confirm that your line is active and the bill is paid.\n\n## If it is the carrier\n\nConnect to Wi-Fi and turn on Wi-Fi Calling. It often keeps calls and texts working, though a large outage can affect it too.\n\n## If it is your phone\n\nSet the network mode to automatic and take off a thick case. If there is still no signal, contact the carrier before you reset anything.",
+  "facts": [],
+  "added_value": "demo",
+  "problems": [],
+  "sources": [
+    {
+      "title": "No service troubleshooting, T-Mobile",
+      "url": "https://www.t-mobile.com/support/devices/device-troubleshooting/signal-issues--no-service-troubleshooting"
+    },
+    {
+      "title": "T-Mobile outage: what to do, Android Central",
+      "url": "https://androidcentral.com/t-mobile-outage-heres-what-you-need-do"
+    }
+  ],
+  "created": "2026-12-22T11:20:00+00:00",
+  "published": "2026-12-22T11:20:00+00:00",
+  "updated": "2026-12-22T11:20:00+00:00",
+  "reviewed_by": "demo"
+}

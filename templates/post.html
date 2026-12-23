@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% from "_list.html" import row %}{% block title %}{{ p.title }}{% endblock %}{% block desc %}{{ p.description }}{% endblock %}
+{% block head %}<meta property="og:type" content="article"><script type="application/ld+json">{{ ld|safe }}</script>{% endblock %}
+{% block main %}<article class="wrap post"><header><p class="crumb"><a href="/{{ p.section }}/">{{ site.sections[p.section] }}</a></p><h1>{{ p.title }}</h1><p class="dek">{{ p.description }}</p>
+<p class="by">Updated <time datetime="{{ p.updated }}">{{ p.date.strftime('%B') }} {{ p.date.day }}, {{ p.date.year }}</time> · {{ p.mins }} min read</p></header>
+<div class="body">{{ p.html|safe }}<section class="src"><h2>Sources</h2><ul>{% for s in p.sources %}<li><a href="{{ s.url }}" rel="noopener">{{ s.title }}</a></li>{% endfor %}</ul><p>Drafted with AI from the sources above, then reviewed before publishing. <a href="/about/">How we work</a></p></section></div></article>
+{% if more %}<div class="wrap list"><h2>Read next</h2>{% for x in more %}{{ row(x, site) }}{% endfor %}</div>{% endif %}{% endblock %}

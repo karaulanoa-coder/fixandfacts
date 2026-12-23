@@ -1,0 +1,26 @@
+{
+  "title": "Xbox network down? How to check and what to try",
+  "description": "A quick way to tell whether Xbox has an outage or the problem is on your side, and which fixes are worth trying in each case.",
+  "section": "status",
+  "slug": "xbox-network-down-how-to-check-and-what-to-try",
+  "query": "xbox outage",
+  "volume": 0,
+  "body": "Open the official Xbox Status page first. If your service is marked with an outage, nothing on your console needs fixing. If everything shows as running, test your own connection next.\n\n## Check whether it is an outage\n\n1. Go to [Xbox Status](https://support.xbox.com/en-US/xbox-live-status) on your phone.\n2. Look at the exact service that fails for you. Sign-in, the store, cloud gaming and individual games are listed separately.\n3. Compare with recent reports from other players. An official page can lag behind the first complaints.\n\nIf only one game fails, check that game's own servers. The Xbox network can be fine while a publisher has trouble.\n\n## Test your side\n\nOn the console, press the Xbox button, open Settings, then General, then Network settings, and choose Test network connection.\n\n| What you see | Likely cause | What to do |\n|---|---|---|\n| Status page shows an outage | Xbox | Wait, and check the page for updates |\n| Status is fine, network test fails | Your connection | Restart the router, then try a cable |\n| Both are fine, one game fails | The game's servers | Check the publisher's status page |\n\n## What to avoid\n\nDon't reset the console or delete your profile during an outage. Neither can repair a server on the other end, and you may have to download games again.",
+  "facts": [],
+  "added_value": "demo",
+  "problems": [],
+  "sources": [
+    {
+      "title": "Xbox Status",
+      "url": "https://support.xbox.com/en-US/xbox-live-status"
+    },
+    {
+      "title": "Xbox server status guide, Asurion",
+      "url": "https://www.asurion.com/connect/tech-tips/xbox-server-status-tt/"
+    }
+  ],
+  "created": "2026-12-23T08:30:00+00:00",
+  "published": "2026-12-23T08:30:00+00:00",
+  "updated": "2026-12-23T08:30:00+00:00",
+  "reviewed_by": "demo"
+}

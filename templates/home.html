@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% from "_list.html" import row %}{% block title %}{{ site.name }}: tech questions people have today{% endblock %}
+{% block main %}<div class="top"><div class="wrap split">{% set lead = posts[0] if posts else none %}
+<div class="lead"><h1>Tech fixes and checked facts</h1>{% if lead %}<h2><a href="{{ lead.path }}">{{ lead.title }}</a></h2><p>{{ lead.description }}</p>{% endif %}</div>
+{% if board %}<section class="board" aria-labelledby="b"><h2 id="b">What the US is searching</h2><ol>{% for t in board.rows %}{% set p = by_slug.get(t.slug) %}<li>{% if p %}<a href="{{ p.path }}">{{ t.q }}</a>{% else %}<span>{{ t.q }}</span>{% endif %}<b>{{ t.v }}</b></li>{% endfor %}</ol><p>Searches per trend, technology, last 7 days. Google Trends, {{ board.date }}.</p></section>{% endif %}</div></div>
+<div class="wrap list"><h2>Latest</h2>{% for p in posts[1:20] %}{{ row(p, site) }}{% endfor %}</div>{% endblock %}
