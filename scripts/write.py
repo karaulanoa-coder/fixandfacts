@@ -1,5 +1,5 @@
 """Gemini writes drafts from topics. It never publishes."""
-import json, os, sys
+import json, os, re, sys, time
 from datetime import datetime, timezone
 import requests
 from bs4 import BeautifulSoup
@@ -30,12 +30,30 @@ def page_text(url):
     for t in soup(["script", "style", "nav", "footer", "aside", "form"]): t.decompose()
     return " ".join((soup.find("article") or soup.find("main") or soup.body or soup).get_text(" ").split())[:9000]
 
-def ask(prompt):
-    r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{SITE['model']}:generateContent",
-        headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]}, timeout=180,
-        json={"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"responseMimeType": "application/json", "responseSchema": SCHEMA}})
+API = "https://generativelanguage.googleapis.com/v1beta/"
+
+def models():
+    """Preferred model first, then other current Flash text models this key can use."""
+    r = requests.get(API + "models?pageSize=200", headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]}, timeout=30)
     r.raise_for_status()
-    return json.loads("".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"]))
+    names = [m["name"].split("/")[1] for m in r.json()["models"] if "generateContent" in m.get("supportedGenerationMethods", [])]
+    flash = sorted((n for n in names if re.fullmatch(r"gemini-[\d.]+-flash(-lite)?", n)), key=lambda n: (-float(n.split("-")[1]), n))
+    return list(dict.fromkeys([SITE["model"]] * (SITE["model"] in names) + flash))[:4]
+
+def ask(prompt, rounds=2):
+    body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"responseMimeType": "application/json", "responseSchema": SCHEMA}}
+    last = "no usable model"
+    for n in range(rounds):
+        if n: time.sleep(65)
+        for m in models():
+            r = requests.post(f"{API}models/{m}:generateContent", headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]}, timeout=180, json=body)
+            if r.ok:
+                print("model", m)
+                return json.loads("".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"]))
+            last = f"{m} {r.status_code}: {' '.join(r.text.split())[:500]}"
+            print(last, file=sys.stderr)
+            if r.status_code not in (404, 429, 500, 503): raise RuntimeError(last)
+    raise RuntimeError(last)
 
 def draft(topic, fetch=page_text, model=ask):
     texts = {}
