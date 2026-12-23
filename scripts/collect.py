@@ -9,7 +9,7 @@ from common import SITE, DATA, DRAFTS, POSTS, UA, words, load
 HT = "{https://trends.google.com/trending/rss}"
 TECH = set("ai chatgpt openai gemini claude anthropic copilot nvidia amd intel apple iphone ipad mac ios android google pixel samsung galaxy microsoft windows xbox playstation ps5 nintendo switch steam meta whatsapp instagram tiktok youtube netflix outage verizon tmobile att hacker breach malware app chip gpu laptop tesla robot starlink nintendo roblox sony lg oled tv wifi vpn password phone tablet headphones earbuds browser chrome email cloud data cyber".split())
 # Topics a small automated newsroom should not touch.
-SKIP = re.compile(r"\b(dies|died|dead|death|killed|shooting|shot|suicide|murder|arrest\w*|rape|war|election|trump|biden|senat\w+|congress|vaccine|covid|cancer|stock|stocks|shares|price target|nude|casino|betting|deal|deals|lowest price|\$\d+ off|save \$\d+|movie|trailer|box office)\b", re.I)
+SKIP = re.compile(r"\b(dies|died|dead|death|killed|shooting|shot|suicide|murder|arrest\w*|rape|war|election|trump|biden|senat\w+|congress|vaccine|covid|cancer|stock|stocks|shares|price target|nude|casino|betting|deal|deals|lowest price|movie|trailer|box office)\b|\$\d+ off", re.I)
 INTENT = {r"\b(down|outage|not working)\b": 3, r"\b(settlement|refund|scam|breach|recall)\b": 3,
           r"\b(vs|versus|compared|best)\b": 2, r"\b(how to|fix|update|features|release date)\b": 2}
 
