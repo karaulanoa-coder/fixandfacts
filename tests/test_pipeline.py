@@ -49,3 +49,9 @@ def test_writer_repairs_once_and_needs_two_sources():
 def test_markdown_is_safe():
     out = build.md("<script>x</script> [a](javascript:alert(1)) [b](https://ok.com)")
     assert "<script" not in out and "javascript" not in out and "https://ok.com" in out
+
+def test_deals_and_films_are_skipped():
+    f = lambda t: [{"title": t, "url": "https://a.com/1"}]
+    for t in ["Pixel 10 is down to its lowest price ever", "Nintendo game is $20 off", "Werwulf is a nasty nightmare"]:
+        assert collect.rank([], f(t), []) == []
+    assert collect.rank([], f("FTC sues Roblox over child safety claims"), [])
