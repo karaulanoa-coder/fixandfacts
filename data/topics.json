@@ -1,25 +1,5 @@
 [
   {
-    "title": "fidelity data breach cyberattack",
-    "score": 12,
-    "volume": 2000,
-    "domains": 3,
-    "sources": [
-      {
-        "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
-        "url": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack"
-      },
-      {
-        "title": "1.2 million Fidelity customers’ details at risk after cyberattack",
-        "url": "https://www.yahoo.com/news/world/articles/1-2-million-fidelity-customers-110510274.html"
-      },
-      {
-        "title": "All the major organisations hit by cyber attacks as hackers target Fidelity",
-        "url": "https://www.independent.co.uk/news/uk/home-news/fidelity-breach-customer-information-uk-cyber-attack-b3107714.html"
-      }
-    ]
-  },
-  {
     "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
     "score": 6,
     "volume": 0,
@@ -60,6 +40,54 @@
     ]
   },
   {
+    "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+    "score": 4,
+    "volume": 0,
+    "domains": 2,
+    "sources": [
+      {
+        "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+        "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+      },
+      {
+        "title": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
+        "url": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/"
+      }
+    ]
+  },
+  {
+    "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+    "score": 4,
+    "volume": 0,
+    "domains": 2,
+    "sources": [
+      {
+        "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+        "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
+      },
+      {
+        "title": "Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton",
+        "url": "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/"
+      }
+    ]
+  },
+  {
+    "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+    "score": 4,
+    "volume": 0,
+    "domains": 2,
+    "sources": [
+      {
+        "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+        "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+      },
+      {
+        "title": "Dutch Court Halts Sales of Meta Ray-Ban and Oakley Glasses",
+        "url": "https://www.macrumors.com/2026/12/24/dutch-court-halts-sales-meta-ray-ban-oakley/"
+      }
+    ]
+  },
+  {
     "title": "Which Android streaming box is the most similar to the Apple TV 4K?",
     "score": 4,
     "volume": 0,
@@ -76,14 +104,14 @@
     ]
   },
   {
-    "title": "How to clear the cache on your Apple TV",
+    "title": "How to Record a Karaoke Video on Your iPhone",
     "score": 4,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "How to clear the cache on your Apple TV",
-        "url": "https://www.engadget.com/2347941/how-to-clear-cache-apple-tv/"
+        "title": "How to Record a Karaoke Video on Your iPhone",
+        "url": "https://www.macrumors.com/how-to/record-karaoke-video-iphone/"
       }
     ]
   },
@@ -112,11 +140,15 @@
     ]
   },
   {
-    "title": "Lawnchair, the Pixel Launcher for everyone, gets major update with M3E, tablet & foldable support, more",
+    "title": "Pebble smartwatch reboot gets a major update with ‘Find My Phone,’ dark mode, more",
     "score": 4,
     "volume": 0,
     "domains": 1,
     "sources": [
+      {
+        "title": "Pebble smartwatch reboot gets a major update with ‘Find My Phone,’ dark mode, more",
+        "url": "https://9to5google.com/2026/12/24/pebble-smartwatch-major-update/"
+      },
       {
         "title": "Lawnchair, the Pixel Launcher for everyone, gets major update with M3E, tablet & foldable support, more",
         "url": "https://9to5google.com/2026/12/23/lawnchair-16-launcher-update/"
@@ -124,14 +156,14 @@
     ]
   },
   {
-    "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+    "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-        "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+        "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
       }
     ]
   },
@@ -144,30 +176,6 @@
       {
         "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
-      }
-    ]
-  },
-  {
-    "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
-        "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration"
-      }
-    ]
-  },
-  {
-    "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
       }
     ]
   },
@@ -204,6 +212,30 @@
       {
         "title": "US AI regulations, from principles to (a lack of) actions",
         "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/"
+      }
+    ]
+  },
+  {
+    "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+        "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/"
+      }
+    ]
+  },
+  {
+    "title": "Popular to-do app Things now works with ChatGPT and Claude",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "Popular to-do app Things now works with ChatGPT and Claude",
+        "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
       }
     ]
   },
@@ -256,18 +288,14 @@
     ]
   },
   {
-    "title": "Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton",
+    "title": "Samsung's new mobile chief says he will put existing Galaxy users first",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton",
-        "url": "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/"
-      },
-      {
-        "title": "Grammarly agrees to pay up to $3.5 million to settle lawsuit over 'expert review' AI tool",
-        "url": "https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/"
+        "title": "Samsung's new mobile chief says he will put existing Galaxy users first",
+        "url": "https://www.engadget.com/2355975/samsung-mobile-chief-put-existing-galaxy-users-first/"
       }
     ]
   },
@@ -344,50 +372,26 @@
     ]
   },
   {
-    "title": "OLED Displays for 11-Inch iPad Air Reportedly Enter Mass Production",
+    "title": "Remember Apple's Christmas '12 Days of Gifts'?",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "OLED Displays for 11-Inch iPad Air Reportedly Enter Mass Production",
-        "url": "https://www.macrumors.com/2026/12/24/oled-displays-for-ipad-air-enter-production/"
+        "title": "Remember Apple's Christmas '12 Days of Gifts'?",
+        "url": "https://www.macrumors.com/2026/12/24/remember-apple-12-days-of-gifts/"
       }
     ]
   },
   {
-    "title": "Track Santa's Journey From the North Pole Using Google's Santa Tracker",
+    "title": "Walmart to Complete Apple Pay Rollout by Early 2027",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Track Santa's Journey From the North Pole Using Google's Santa Tracker",
-        "url": "https://www.macrumors.com/2026/12/24/track-santa-journey-google-santa-tracker/"
-      }
-    ]
-  },
-  {
-    "title": "New Leak Shows iPhone 18, 18e, and Air 2 Designs Side-by-Side",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "New Leak Shows iPhone 18, 18e, and Air 2 Designs Side-by-Side",
-        "url": "https://www.macrumors.com/2026/12/24/leak-shows-iphone-18-18e-and-air-2-designs/"
-      }
-    ]
-  },
-  {
-    "title": "Dutch Court Halts Sales of Meta Ray-Ban and Oakley Glasses",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "Dutch Court Halts Sales of Meta Ray-Ban and Oakley Glasses",
-        "url": "https://www.macrumors.com/2026/12/24/dutch-court-halts-sales-meta-ray-ban-oakley/"
+        "title": "Walmart to Complete Apple Pay Rollout by Early 2027",
+        "url": "https://www.macrumors.com/2026/12/24/walmart-apple-pay-rollout-by-early-2027/"
       }
     ]
   }

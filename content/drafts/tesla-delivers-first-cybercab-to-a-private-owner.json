@@ -1,0 +1,58 @@
+{
+  "title": "Tesla Delivers First Cybercab to a Private Owner",
+  "description": "Tesla delivered its first steering-wheel-less Cybercab to a customer in Texas, but ownership comes with strict limits, fees, and charging rules.",
+  "section": "devices",
+  "body": "Tesla has delivered its first Cybercab to a private buyer. The two-seat autonomous vehicle drove itself from Tesla's Gigafactory directly to the home of real estate agent Matt Holm in Austin, Texas. Holm is the founder of the Tesla Owners Club of Austin. The vehicle has no steering wheel, pedals, or manual fallback controls, making it the company's first sale of a driverless vehicle to an individual external customer.\n\n## Cost and Ownership Restrictions\n\nTesla is selling the Cybercab to select buyers for around $30,000. TechCrunch and Engadget report the price as $29,990, while The Verge lists it as $29,995. On top of the purchase price, owners must pay an ongoing $299 monthly autonomy subscription fee to keep the vehicle functional.\n\nPrivate ownership also carries severe contract limits. According to The Verge, the vehicle cannot be resold, and buyers are strictly barred from using it for commercial purposes. That means owners cannot operate the car on ride-hailing networks like Uber, deliver food via DoorDash, or enroll it in Tesla's own Robotaxi fleet to offset costs. Holm posted on X that he plans to use the car to shuttle real estate clients, but it remains unknown whether Tesla granted him an exception to the commercial-use ban.\n\n## Service Limits and Charging Rules\n\nBecause the vehicle relies entirely on Tesla's autonomous system, buyers face significant operational constraints:\n\n1. Geofenced boundaries: The vehicle will only operate in Tesla-approved robotaxi zones. While TechCrunch lists approved areas as Austin, Dallas, and Miami, Engadget notes approved locations include Tampa, Florida, alongside Texas locations like Austin.\n2. Manual parking limits: For tight spaces, Holm had to guide the vehicle into his driveway at up to 2 mph using an onscreen touchscreen joystick.\n3. Dedicated charging: Engadget reports that owners cannot charge the Cybercab at home because the car cannot convert household electricity. Instead, the owner must dispatch the car autonomously to a Supercharger station, where an attendant plugs it in before it returns home.\n\n## Safety Scrutiny and Future Deliveries\n\nThe delivery satisfies Elon Musk's goal to sell the vehicle to a private buyer before 2027. Musk was also motivated by a bet with tech reviewer Marques Brownlee, who promised to shave his head if Tesla met the milestone. The Wall Street Journal reports Brownlee is expected to take delivery of his own unit in Austin before the new year, making Holm and Brownlee the only two identified buyers.\n\nHowever, Tesla faces regulatory hurdles. The National Highway Traffic Safety Administration (NHTSA) opened an investigation to review the technical data and process Tesla used to certify the vehicle. Federal Motor Vehicle Safety Standards require manual controls like brake pedals, as well as mirrors, leaving the long-term status of privately owned, pedal-free vehicles under scrutiny.",
+  "facts": [
+    {
+      "claim": "Tesla delivered its first Cybercab to a private customer in Austin, Texas.",
+      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+      "quote": "Tesla drove a $29,995 Cybercab straight to an Austin real estate agent’s home."
+    },
+    {
+      "claim": "The car operates without a steering wheel or pedals.",
+      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "quote": "two-seater robotaxi that lacks a steering wheel or pedals"
+    },
+    {
+      "claim": "Buyers must pay a recurring monthly fee to use the vehicle.",
+      "url": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/",
+      "quote": "pay for a $299-a-month Autonomy Subscription."
+    },
+    {
+      "claim": "Cybercab owners cannot charge the vehicle using household electricity.",
+      "url": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/",
+      "quote": "can't turn electricity from his house into power that can charge his battery."
+    },
+    {
+      "claim": "The NHTSA launched an investigation into the vehicle's safety compliance.",
+      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "quote": "National Highway Traffic Safety Administration (NHTSA) announced an investigation into the Cybercab."
+    },
+    {
+      "claim": "Initial contracts prohibit using the car for commercial purposes.",
+      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+      "quote": "initial contract terms strictly limit the vehicle to personal, non-commercial use"
+    }
+  ],
+  "added_value": "This report synthesizes pricing, operational rules, charging logistics, and regulatory scrutiny across sources to show how severely limited private Cybercab ownership is compared to standard consumer vehicles.",
+  "slug": "tesla-delivers-first-cybercab-to-a-private-owner",
+  "query": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+  "volume": 0,
+  "problems": [],
+  "sources": [
+    {
+      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "title": "Tesla delivers its first Cybercab to a private customer"
+    },
+    {
+      "url": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/",
+      "title": "Tesla makes its first Cybercab delivery to an external customer"
+    }
+  ],
+  "created": "2026-12-24T17:53:40+00:00"
+}

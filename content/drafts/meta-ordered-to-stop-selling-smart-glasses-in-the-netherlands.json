@@ -1,0 +1,49 @@
+{
+  "title": "Meta Ordered to Stop Selling Smart Glasses in the Netherlands",
+  "description": "A Dutch court ordered Meta to halt smart glasses sales over privacy concerns, setting strict daily fines and banning local AI training data.",
+  "section": "devices",
+  "body": "A court in the Netherlands has banned Meta from selling its smart glasses nationwide because of privacy violations. The ruling from the Amsterdam District Court requires Meta to stop sales right away and forbids the company from processing local residents' footage or using those recordings to build artificial intelligence tools.\n\n## Deadlines, Penalties, and Appeal Plans\n\nMeta must follow the Dutch court order by January 18. If the tech firm misses this cutoff date, it faces financial penalties of €100,000 (roughly $107,000) every day, up to a limit of €10 million. According to The Verge, this monetary penalty targets Meta directly, while its eyewear manufacturing partner Luxottica is exempt from the fines.\n\nMeta intends to challenge the legal decision. In a statement to Engadget, a company spokesperson rejected the findings, claiming Meta's smart glasses feature privacy protections stronger than standard smartphones and fully comply with European regulations.\n\n## Why Dutch Regulators and Courts Acted\n\nThree groups brought the lawsuit: Dutch consumer organization Consumentenbond alongside digital rights organizations Offlimits and The Firewall. The presiding judge found that the glasses allowed widespread secret filming without consent, making them an unacceptable risk to personal privacy.\n\nThe judge singled out the camera indicator LED, ruling that the light was not dependable enough to alert bystanders. The court also noted that the discreet design forces everyday people to guess whether nearby glasses contain cameras.\n\nThe legal action followed a warning from Dutch privacy regulator Autoriteit Persoonsgegevens. As reported by Engadget via the BBC, the regulator evaluated six wearable models sold locally and advised consumers to avoid them after discovering issues like incorrect medical advice and fake emergency calls.\n\n## Timeline of Events and Impact on US Consumers\n\nHere is how the legal action against Meta's wearables unfolded:\n\n1. Dutch privacy watchdog Autoriteit Persoonsgegevens published test findings on wearables and urged the public not to purchase them.\n2. Consumentenbond, Offlimits, and The Firewall filed a civil lawsuit requesting an immediate halt to sales.\n3. The Amsterdam District Court banned Meta smart glasses sales and restricted data use for AI training on December 24, 2026.\n4. Meta was given until January 18 to comply or pay daily fines.\n\nAmerican shoppers can still buy Meta smart glasses today, as the ruling applies only within Dutch borders. However, US lawmakers are also taking a closer look at the hardware. Senators Ron Wyden and Edward Markey launched an investigation in October into potential safety and privacy risks tied to these wearables. It remains unknown whether Meta will change its camera indicator lights or software features for American buyers if its appeal in Europe fails.",
+  "facts": [
+    {
+      "claim": "Dutch judges ordered Meta to halt sales of its smart glasses across the Netherlands.",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "quote": "ordered Meta to halt sales of its smart glasses across the country"
+    },
+    {
+      "claim": "Meta faces daily fines starting January 18 up to a maximum penalty of 10 million euros.",
+      "url": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+      "quote": "fines of €100,000 ($107,000) per day starting January 18, up to €10 million."
+    },
+    {
+      "claim": "Financial penalties apply to Meta but do not extend to Luxottica.",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "quote": "apply to Meta, but not to its manufacturing partner Luxottica."
+    },
+    {
+      "claim": "Meta stated that it intends to appeal the court decision.",
+      "url": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+      "quote": "The company plans to appeal the ruling."
+    },
+    {
+      "claim": "US Senators Wyden and Markey initiated an inquiry into smart glasses privacy risks in October.",
+      "url": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+      "quote": "Sens. Ron Wyden and Edward Markey said they were investigating"
+    }
+  ],
+  "added_value": "This article outlines the complete timeline of the Dutch legal ban and explains how European privacy enforcement compares to ongoing US Senate investigations into Meta's smart glasses.",
+  "slug": "meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands",
+  "query": "Meta ordered to stop selling smart glasses in the Netherlands",
+  "volume": 0,
+  "problems": [],
+  "sources": [
+    {
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands"
+    },
+    {
+      "url": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+      "title": "The Netherlands bans sales of Meta's smart glasses over privacy concerns"
+    }
+  ],
+  "created": "2026-12-24T17:54:30+00:00"
+}
