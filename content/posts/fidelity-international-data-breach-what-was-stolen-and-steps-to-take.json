@@ -1,0 +1,64 @@
+{
+  "title": "Fidelity data breach: is your account affected, and what to do",
+  "description": "The December 2026 breach hit Fidelity International's UK customers, not the US company Fidelity Investments. See what was taken and how to spot follow-up scams.",
+  "section": "money",
+  "body": "The Fidelity data breach confirmed in December 2026 hit Fidelity International, which serves UK investors. That is a different company from Fidelity Investments, the Boston firm behind fidelity.com and most Americans' Fidelity accounts. The two have been independent of each other since 1980.\n\nFidelity International says the breach affects some of its UK Personal Investing customers. If your account is with Fidelity Investments in the US, this notice isn't about you. Scammers may still use the shared name, so the advice below on fake messages is worth a minute.\n\n## Which Fidelity do you use?\n\n| | Fidelity Investments | Fidelity International |\n|---|---|---|\n| Main website | fidelity.com | fidelity.co.uk (UK) |\n| Typical accounts | 401(k), IRA, US brokerage | ISA, SIPP, UK investment account |\n| Named in this breach? | No | Yes, some UK Personal Investing customers |\n\n## What was taken\n\nSomeone got into a platform the company uses to email customers. Fidelity International says it is separate from the systems that manage investments. The stolen details are:\n\n- name\n- email address\n- date of birth\n- postcode\n\nThe company says money and investments remain safe. UK workplace pensions were not affected, according to The Telegraph.\n\n## What to do if you are a UK customer\n\n1. **Wait for a direct message.** Fidelity International says it is contacting the people affected. If you get that email, you don't need to call back.\n2. **Leave your password alone, unless you gave it to someone.** The company says this incident doesn't require a password change.\n3. **Question any urgent request.** Fidelity International says it never asks for login credentials by phone, email or messaging service.\n4. **Check using contact details you find yourself.** Type the website address in rather than using a link or number in the message.\n\nA caller who knows your date of birth and postcode can sound convincing. After this breach, knowing those details proves nothing.\n\n## What to do if you are a US customer\n\nYou don't need to take any action over this breach. If a message says your US account was caught up in it, treat it as suspicious and don't click its links. You can forward suspected fakes to phishing@fidelity.com. If you think someone has got into your account, Fidelity Investments lists 800-544-6666.\n\n## What we don't know yet\n\nFidelity International hasn't said how many people were affected. The figure of about 1.2 million in some headlines isn't a victim count. The Telegraph added up roughly 956,000 investment accounts and almost 222,000 personal pensions that were potentially at risk. One person can hold more than one account.\n\nThe company also hasn't named the attacker.",
+  "facts": [
+    {
+      "claim": "Name, email address, date of birth and postcode of some UK Personal Investing customers were obtained; no password change needed",
+      "url": "https://www.fidelity.co.uk/customer-communication/",
+      "quote": "Your money and investments remain safe and secure."
+    },
+    {
+      "claim": "Fidelity International has been independent from Fidelity Investments since 1980",
+      "url": "https://www.fidelity.com.au/about-fidelity/our-history/1980/",
+      "quote": "In 1980, Fidelity International became independent from Fidelity Investments."
+    },
+    {
+      "claim": "About 956,000 investment accounts and almost 222,000 personal pensions potentially at risk; number of victims not confirmed; workplace pensions unaffected",
+      "url": "https://www.yahoo.com/news/world/articles/1-2-million-fidelity-customers-110510274.html",
+      "quote": "potentially"
+    },
+    {
+      "claim": "The company did not name the attacker or say how many were affected",
+      "url": "https://qz.com/fidelity-international-hackers-stole-customer-data-122326",
+      "quote": "safe and secure"
+    },
+    {
+      "claim": "US customers report fakes to phishing@fidelity.com or call 800-544-6666",
+      "url": "https://www.fidelity.com/security/identify-fraud-and-phishing-scams",
+      "quote": "phishing@fidelity.com"
+    }
+  ],
+  "added_value": "Separates the UK company from the US one, gives different steps for each group and explains why 1.2 million is not a victim count.",
+  "slug": "fidelity-international-data-breach-what-was-stolen-and-steps-to-take",
+  "query": "fidelity data breach",
+  "volume": 2000,
+  "problems": [],
+  "sources": [
+    {
+      "url": "https://www.fidelity.co.uk/customer-communication/",
+      "title": "Customer communications: notice on the incident, Fidelity International"
+    },
+    {
+      "url": "https://www.fidelity.com.au/about-fidelity/our-history/1980/",
+      "title": "Our history: 1980, Fidelity International"
+    },
+    {
+      "url": "https://www.yahoo.com/news/world/articles/1-2-million-fidelity-customers-110510274.html",
+      "title": "1.2 million Fidelity customers' details at risk after cyberattack, The Telegraph via Yahoo"
+    },
+    {
+      "url": "https://qz.com/fidelity-international-hackers-stole-customer-data-122326",
+      "title": "Fidelity International customer data stolen by hackers, company says, Quartz"
+    },
+    {
+      "url": "https://www.fidelity.com/security/identify-fraud-and-phishing-scams",
+      "title": "How to identify phishing, fraud and other scams, Fidelity Investments"
+    }
+  ],
+  "created": "2026-12-24T12:39:00+00:00",
+  "published": "2026-12-24T12:46:34+00:00",
+  "updated": "2026-12-24T12:46:34+00:00",
+  "reviewed_by": "Claude"
+}
