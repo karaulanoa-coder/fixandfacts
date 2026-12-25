@@ -1,0 +1,31 @@
+name: Cover photos
+# Puts candidate photos on the throwaway branch "photo-candidates" (one commit, overwritten every time).
+on:
+  workflow_call:
+  workflow_dispatch:
+    inputs:
+      jobs: {description: "One per line: SLUG = search words | other search words. Empty: all drafts", default: ""}
+permissions: {contents: write}
+concurrency: photos
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - env: {JOBS: "${{ inputs.jobs }}"}
+        run: |
+          if [ -z "$JOBS" ]; then python scripts/photos.py find; else
+            while IFS= read -r line; do
+              slug="$(echo "${line%%=*}" | tr -cd 'a-z0-9-')"; [ -n "$slug" ] && python scripts/photos.py find "$slug" "${line#*=}"
+            done <<< "$JOBS"
+          fi
+      - run: |
+          [ -d candidates ] || exit 0
+          git config user.name "news-bot"; git config user.email "news-bot@users.noreply.github.com"
+          git checkout --orphan photo-candidates; git rm -rq --cached .; git add -f candidates
+          git commit -qm "Photo candidates"; git push -qf origin photo-candidates

@@ -1,7 +1,6 @@
 name: Gemini drafts
 on:
-  schedule: [{cron: "17 11 * * *"}]
-  workflow_dispatch:
+  workflow_dispatch: # started every morning by the owner's scheduled review, because GitHub's own schedule can be hours late
 permissions: {contents: write}
 concurrency: drafts
 jobs:
@@ -20,3 +19,6 @@ jobs:
           git config user.name "news-bot"; git config user.email "news-bot@users.noreply.github.com"
           git add content/drafts data
           git diff --cached --quiet || (git commit -m "New drafts" && git pull --rebase && git push)
+  photos:
+    needs: write
+    uses: ./.github/workflows/photos.yml

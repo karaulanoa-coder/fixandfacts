@@ -1,4 +1,4 @@
 {% extends "base.html" %}{% from "_list.html" import card, pic, meta %}{% block title %}{{ site.name }}: tech news, fixes and scam checks{% endblock %}
 {% block main %}<div class="wrap home"><h1 class="tag">Tech news, fixes and checked facts</h1>{% if posts %}{% set p = posts[0] %}
-<article class="lead">{{ pic(p) }}<div>{{ meta(p, site) }}<h2><a href="{{ p.path }}">{{ p.title }}</a></h2><p class="dek">{{ p.description }}</p></div></article>{% endif %}
+<article class="lead">{{ pic(p, True) }}<div>{{ meta(p, site) }}<h2><a href="{{ p.path }}">{{ p.title }}</a></h2><p class="dek">{{ p.description }}</p></div></article>{% endif %}
 <div class="grid">{% for p in posts[1:31] %}{{ card(p, site, "h2") }}{% endfor %}</div></div>{% endblock %}

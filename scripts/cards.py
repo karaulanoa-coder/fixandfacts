@@ -1,7 +1,7 @@
 """Share images (1200x630) and icons, drawn at build time."""
 import io
 import resvg_py
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, ImageOps
 import art
 from common import ROOT, SITE
 FONT = str(ROOT / "static/fonts/archivo.woff2")
@@ -32,6 +32,13 @@ def card(path, title, label, section, name):
     for i, l in enumerate(lines): d.text((64, 126 + i * size * 1.08), l, font=f, fill=INK)
     d.text((64, 540), SITE["name"], font=font(34, 800), fill=INK)
     path.parent.mkdir(parents=True, exist_ok=True); im.save(path, optimize=True)
+
+def photo(out, slug, src):
+    """Page sizes in WebP, a full JPEG for search engines and a 1200x630 share image."""
+    im = Image.open(src).convert("RGB"); (out / "img").mkdir(exist_ok=True); (out / "og").mkdir(exist_ok=True)
+    for w in (480, 960, 1600): im.resize((w, w * 5 // 8), Image.LANCZOS).save(out / f"img/{slug}-{w}.webp", quality=80, method=6)
+    im.save(out / f"img/{slug}-1600.jpg", quality=84, optimize=True, progressive=True)
+    ImageOps.fit(im, (1200, 630), Image.LANCZOS).save(out / f"og/{slug}.jpg", quality=86, optimize=True)
 
 def icons(out):
     S = 512; im = Image.new("RGB", (S, S), INK); d = ImageDraw.Draw(im); k = S / 64

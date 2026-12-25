@@ -1,7 +1,8 @@
 """Checks that need no AI. An empty list means the draft may go to review."""
 import re
-from common import SITE
-CLICHES = ["delve", "game-changer", "in today's fast-paced", "it's important to note", "revolutioniz", "unleash", "ever-evolving", "in conclusion", "testament to", "buckle up"]
+from common import SITE, POSTS, load
+CLICHES = ["delve", "game-changer", "in today's fast-paced", "it's important to note", "revolutioniz", "unleash", "ever-evolving", "in conclusion", "testament to", "buckle up", "in a world where", "it is worth noting", "it's worth noting", "plays a crucial role", "cutting-edge", "seamless", "robust", "landscape of", "navigate the", "furthermore", "moreover", "in order to", "utilize", "stay tuned", "raises questions about", "game changer", "dive into", "deep dive"]
+DULL = re.compile(r"^#{2,3} (overview|background|introduction|conclusion|summary|final thoughts|key takeaways)\s*$", re.I | re.M)
 norm = lambda s: re.sub(r"\W+", " ", s.lower()).strip()
 domain = lambda u: u.split("/")[2].removeprefix("www.")
 
@@ -26,5 +27,8 @@ def check(post, texts):
         bad.append(f"number not in sources: {n}")
     bw, sw = norm(body).split(), norm(everything)
     if any(" ".join(bw[i:i + 12]) in sw for i in range(len(bw) - 11)): bad.append("copies 12+ words in a row from a source")
+    if DULL.search(body): bad.append("a subheading says nothing: " + DULL.search(body)[0])
+    paths = {f"/{p['section']}/{p['slug']}/" for p in load(POSTS)}
+    bad += [f"link to a page that does not exist: {u}" for u in re.findall(r"\]\((/[^)]*)\)", body) if u not in paths]
     bad += [f"cliche: {c}" for c in CLICHES if c in body.lower()]
     return bad

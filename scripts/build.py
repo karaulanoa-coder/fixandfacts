@@ -30,6 +30,12 @@ def anchors(h):
 def ldjson(*things): return json.dumps({"@context": "https://schema.org", "@graph": list(things)}, ensure_ascii=False).replace("<", "\\u003c")
 def crumbs(*items): return {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": n, "name": a, "item": URL + b} for n, (a, b) in enumerate(items, 1)]}
 
+def picture(p):
+    if not p.get("photo"): return [URL + p["image"]]
+    f = p["photo"]
+    return [{"@type": "ImageObject", "url": f"{URL}{f['src']}-1600.jpg", "width": 1600, "height": 1000, "caption": f["alt"], "creditText": f["author"], "creator": {"@type": "Person", "name": f["author"]},
+             "acquireLicensePage": f["page"]} | ({"license": f["license_url"]} if f["license_url"] else {}), URL + p["image"]]
+
 def main():
     shutil.rmtree(OUT, ignore_errors=True); shutil.copytree(ROOT / "static", OUT / "static")
     shutil.move(OUT / "static/icon.svg", OUT / "icon.svg"); cards.icons(OUT)
@@ -38,7 +44,10 @@ def main():
         p["date"], p["pub"] = datetime.fromisoformat(p["updated"]), datetime.fromisoformat(p["published"]); p["path"] = f"/{p['section']}/{p['slug']}/"
         p["html"], p["toc"] = anchors(md(p["body"])); p["mins"] = max(1, round(len(p["body"].split()) / 220))
         p["image"] = f"/og/{p['slug']}.png"; name = art.pick(p); p["bg"], p["svg"] = art.COLORS[p["section"]][0], art.svg(name, p["section"])
-        cards.card(OUT / p["image"][1:], p["title"], SITE["sections"][p["section"]], p["section"], name)
+        if p.get("photo"):
+            p["image"], p["photo"]["src"] = f"/og/{p['slug']}.jpg", f"/img/{p['slug']}"
+            cards.photo(OUT, p["slug"], ROOT / "content/images" / f"{p['slug']}.jpg")
+        else: cards.card(OUT / p["image"][1:], p["title"], SITE["sections"][p["section"]], p["section"], name)
     cards.card(OUT / "og/site.png", "Tech news, fixes and checked facts", "For readers in the US", "news", "search")
     nav = {k: n for k, n in SITE["sections"].items() if any(p["section"] == k for p in posts)}
     org = {"@type": "Organization", "@id": URL + "/#org", "name": SITE["name"], "url": URL + "/", "logo": {"@type": "ImageObject", "url": URL + "/icon-512.png", "width": 512, "height": 512}}
@@ -48,7 +57,7 @@ def main():
     for key, name in nav.items():
         page("section.html", f"/{key}/", posts=[p for p in posts if p["section"] == key], name=name, text=SITE["section_text"][key], ld=ldjson(crumbs(("Home", "/"), (name, f"/{key}/"))))
     for p in posts:
-        story = {"@type": "NewsArticle" if p["section"] == "news" else "Article", "headline": p["title"], "description": p["description"], "image": [URL + p["image"]], "datePublished": p["published"], "dateModified": p["updated"],
+        story = {"@type": "NewsArticle" if p["section"] == "news" else "Article", "headline": p["title"], "description": p["description"], "image": picture(p), "datePublished": p["published"], "dateModified": p["updated"],
                "inLanguage": "en-US", "author": {"@type": "Organization", "name": SITE["name"], "url": URL + "/about/"}, "publisher": org, "mainEntityOfPage": URL + p["path"]}
         more = sorted((x for x in posts if x is not p), key=lambda x: x["section"] != p["section"])[:3]
         page("post.html", p["path"], p=p, image=p["image"], more=more, ld=ldjson(story, crumbs(("Home", "/"), (SITE["sections"][p["section"]], f"/{p['section']}/"), (p["title"], p["path"]))))
@@ -60,7 +69,8 @@ def main():
     newest = lambda ps: max(p["updated"] for p in ps)
     locs = [(URL + "/", newest(posts))] + [(f"{URL}/{k}/", newest([p for p in posts if p["section"] == k])) for k in nav] + [(URL + p["path"], p["updated"]) for p in posts]
     locs += [(f"{URL}/{k}/", None) for k in ("about", "privacy") + (("contact",) if SITE["email"] else ())]
-    put("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{x(u)}</loc>{f'<lastmod>{d}</lastmod>' if d else ''}</url>" for u, d in locs) + "</urlset>")
+    pics = {URL + p["path"]: f"<image:image><image:loc>{URL}{p['photo']['src']}-1600.jpg</image:loc></image:image>" for p in posts if p.get("photo")}
+    put("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">' + "".join(f"<url><loc>{x(u)}</loc>{f'<lastmod>{d}</lastmod>' if d else ''}{pics.get(u, '')}</url>" for u, d in locs) + "</urlset>")
     fresh = [p for p in posts if datetime.now(timezone.utc) - p["pub"] < timedelta(hours=48)]
     put("news-sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">' + "".join(
         f"<url><loc>{x(URL + p['path'])}</loc><news:news><news:publication><news:name>{x(SITE['name'])}</news:name><news:language>en</news:language></news:publication><news:publication_date>{p['published']}</news:publication_date><news:title>{x(p['title'])}</news:title></news:news></url>" for p in fresh) + "</urlset>")

@@ -10,6 +10,7 @@ header.site nav{display:flex;gap:0 26px}header.site nav a{padding:11px 0;text-de
 /* stories */
 .tag{font-size:17px;font-weight:500;letter-spacing:0;color:var(--soft);padding-block:4px 20px}
 .pic{border-radius:16px;overflow:hidden;aspect-ratio:16/10;padding:8%}.pic svg{transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.pic.photo{padding:0;background:#e8eaee}.pic img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s cubic-bezier(.22,1,.36,1)}.lead:hover img,.card:hover img{transform:scale(1.03)}figure{margin:0}figcaption{font-size:13px;line-height:1.4;color:var(--soft);margin-top:10px;overflow-wrap:anywhere}
 .meta{font-size:14px;color:var(--soft);margin-bottom:8px}.meta b{color:var(--ink);font-weight:650;margin-right:10px}
 .dek{font-size:20px;line-height:1.5;color:var(--soft);text-wrap:pretty}
 .lead,.card{position:relative}.lead a,.card a{text-decoration:none}.lead a::after,.card a::after{content:"";position:absolute;inset:0}.lead:hover a,.card:hover a{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.12em}.lead:hover svg,.card:hover svg{transform:scale(1.03)}
@@ -30,4 +31,4 @@ footer{background:var(--ink);color:#cfd4de;padding-block:52px 28px}.foot{display
 @media(max-width:680px){.bar{padding-block:12px 4px}header.site nav{gap:0 22px;overflow-x:auto;scrollbar-width:none;margin-inline:-24px;padding-inline:24px;max-width:calc(100% + 48px)}
 .lead,.cover{grid-template-columns:1fr;gap:22px}.lead{margin-bottom:36px}.grid{grid-template-columns:1fr;gap:24px}.card{display:grid;grid-template-columns:112px 1fr;gap:16px;align-items:start}.card .pic{aspect-ratio:1;margin:0;border-radius:12px}.card h2,.card h3{font-size:19px}.meta{margin-bottom:4px}
 .post{padding-top:20px}.dek{font-size:18px}.body{font-size:18px}.cols{margin-top:36px}.foot{grid-template-columns:1fr 1fr}.foot div{grid-column:1/-1}}
-@media(prefers-reduced-motion:reduce){.pic svg{transition:none}.lead:hover svg,.card:hover svg{transform:none}}
+@media(prefers-reduced-motion:reduce){.pic svg,.pic img{transition:none}.lead:hover svg,.card:hover svg,.lead:hover img,.card:hover img{transform:none}}
