@@ -81,3 +81,8 @@ def test_every_drawing_renders_and_stories_get_one():
     pick = lambda t, s="news": art.pick({"title": t, "section": s})
     assert {n for n, _ in art.RULES} | set(art.DEFAULT.values()) <= set(art.DRAW) and set(art.COLORS) == set(build.SITE["sections"])
     assert pick("ChatGPT gets a new voice") == "chat" and pick("Is Spotify down?") == "headphones" and pick("Something else", "money") == "warning"
+
+def test_tech_politics_is_allowed_but_elections_are_not():
+    f = lambda t: [{"title": t, "url": "https://a.com/1"}]
+    assert collect.rank([], f("Senate questions SpaceX over Starlink limits in the war"), [])
+    assert collect.rank([], f("Election ads flood YouTube"), []) == []
