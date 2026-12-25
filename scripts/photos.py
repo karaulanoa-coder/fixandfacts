@@ -15,13 +15,14 @@ plain = lambda s: " ".join(html.unescape(re.sub("<[^>]+>", " ", s or "")).split(
 def commons(q):
     r = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=30, params={"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": 50,
         "gsrsearch": f"{q} filetype:bitmap filew:>1400", "prop": "imageinfo", "iiprop": "url|size|extmetadata", "iiurlwidth": 1920}); r.raise_for_status()
+    if "query" not in r.json(): print("commons said", r.text[:300], file=sys.stderr)
     for p in sorted(r.json().get("query", {}).get("pages", {}).values(), key=lambda p: p["index"]):
         i = p["imageinfo"][0]; m = {k: plain(v["value"]) for k, v in i.get("extmetadata", {}).items() if isinstance(v.get("value"), str)}
         yield {"title": p["title"].removeprefix("File:"), "author": m.get("Artist", ""), "license": m.get("LicenseShortName", ""), "license_url": m.get("LicenseUrl", ""),
                "page": i["descriptionurl"], "file": i.get("thumburl") or i["url"], "date": m.get("DateTimeOriginal", ""), "w": i["width"], "h": i["height"]}
 
 def openverse(q):
-    r = requests.get("https://api.openverse.org/v1/images/", headers=UA, timeout=30, params={"q": q, "license": "cc0,pdm,by,by-sa", "category": "photograph", "size": "large", "page_size": 20}); r.raise_for_status()
+    r = requests.get("https://api.openverse.org/v1/images/", headers=UA, timeout=30, params={"q": q, "license": "cc0,pdm,by,by-sa", "category": "photograph", "page_size": 20}); r.raise_for_status()
     for i in r.json()["results"]:
         yield {"title": i["title"] or "", "author": i.get("creator") or "", "license": {"by": f"CC BY {i['license_version']}", "by-sa": f"CC BY-SA {i['license_version']}", "cc0": "CC0", "pdm": "Public domain"}.get(i["license"], ""), "license_url": i.get("license_url") or "",
                "page": i["foreign_landing_url"], "file": i["url"], "date": "", "w": i.get("width") or 0, "h": i.get("height") or 0}
