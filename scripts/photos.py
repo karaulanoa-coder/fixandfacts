@@ -26,7 +26,7 @@ def openverse(q):
         yield {"title": i["title"] or "", "author": i.get("creator") or "", "license": {"by": f"CC BY {i['license_version']}", "by-sa": f"CC BY-SA {i['license_version']}", "cc0": "CC0", "pdm": "Public domain"}.get(i["license"], ""), "license_url": i.get("license_url") or "",
                "page": i["foreign_landing_url"], "file": i["url"], "date": "", "w": i.get("width") or 0, "h": i.get("height") or 0}
 
-def usable(c): return bool(FREE.match(c["license"])) and c["w"] >= 1200 and c["w"] >= c["h"] and (c["author"] or not c["license"].startswith("CC BY"))
+def usable(c): return bool(FREE.match(c["license"])) and c["w"] >= 1200 and c["h"] <= 1.6 * c["w"] and (c["author"] or not c["license"].startswith("CC BY"))
 
 def find(slug, queries, want=9):
     folder, got, seen = CAND / slug, [], set(); folder.mkdir(parents=True, exist_ok=True)
@@ -34,7 +34,7 @@ def find(slug, queries, want=9):
     for q in queries:
         for source in (commons, openverse):
             time.sleep(2)
-            try: pools.append([c for c in source(q) if usable(c)])
+            try: hits = list(source(q)); pools.append([c for c in hits if usable(c)]); print(source.__name__, q, len(hits), "found,", len(pools[-1]), "usable;", *sorted({c["license"] for c in hits})[:8], sep=" ")
             except Exception as e: print("search failed", source.__name__, q, e, file=sys.stderr)
     for n in range(50):  # take turns so that every search is represented
         for pool in pools:
