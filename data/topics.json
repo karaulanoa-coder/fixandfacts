@@ -1,45 +1,5 @@
 [
   {
-    "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-    "score": 6,
-    "volume": 0,
-    "domains": 3,
-    "sources": [
-      {
-        "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-        "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"
-      },
-      {
-        "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-        "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
-      },
-      {
-        "title": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
-        "url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/"
-      }
-    ]
-  },
-  {
-    "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-    "score": 6,
-    "volume": 0,
-    "domains": 3,
-    "sources": [
-      {
-        "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-        "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet"
-      },
-      {
-        "title": "Tesla delivers its first Cybercab to a private customer",
-        "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
-      },
-      {
-        "title": "Tesla makes its first Cybercab delivery to an external customer",
-        "url": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/"
-      }
-    ]
-  },
-  {
     "title": "Meta ordered to stop selling smart glasses in the Netherlands",
     "score": 4,
     "volume": 0,
@@ -72,13 +32,13 @@
     ]
   },
   {
-    "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+    "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
     "score": 4,
     "volume": 0,
     "domains": 2,
     "sources": [
       {
-        "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+        "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
         "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
       },
       {
@@ -88,18 +48,38 @@
     ]
   },
   {
-    "title": "Which Android streaming box is the most similar to the Apple TV 4K?",
+    "title": "5 ways Apple's accessibility features have updated with iOS 27",
     "score": 4,
     "volume": 0,
-    "domains": 2,
+    "domains": 1,
     "sources": [
       {
-        "title": "Which Android streaming box is the most similar to the Apple TV 4K?",
-        "url": "https://www.engadget.com/2348551/android-streaming-box-similar-to-apple-tv-4k/"
-      },
+        "title": "5 ways Apple's accessibility features have updated with iOS 27",
+        "url": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/"
+      }
+    ]
+  },
+  {
+    "title": "How to Send an iPhone App as a Last-Minute Christmas Gift",
+    "score": 4,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
       {
-        "title": "Should You Upgrade to the 2026 Apple TV 4K?",
-        "url": "https://www.macrumors.com/2026/12/23/apple-tv-4k-upgrade-video/"
+        "title": "How to Send an iPhone App as a Last-Minute Christmas Gift",
+        "url": "https://www.macrumors.com/2026/12/24/how-to-send-an-iphone-app-as-a-last-minute-christmas-gift/"
+      }
+    ]
+  },
+  {
+    "title": "How to Add Medical Records and Lab Results to Apple Health",
+    "score": 4,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "How to Add Medical Records and Lab Results to Apple Health",
+        "url": "https://www.macrumors.com/how-to/apple-health-medical-records/"
       }
     ]
   },
@@ -128,14 +108,14 @@
     ]
   },
   {
-    "title": "Apple's TikTok Account Apparently Hacked [Update: Fixed]",
+    "title": "What new Google Messages features are rolling out [December 2026]",
     "score": 4,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Apple's TikTok Account Apparently Hacked [Update: Fixed]",
-        "url": "https://www.macrumors.com/2026/12/23/apples-tiktok-account-apparently-hacked/"
+        "title": "What new Google Messages features are rolling out [December 2026]",
+        "url": "https://9to5google.com/2026/12/24/new-google-messages-features/"
       }
     ]
   },
@@ -148,10 +128,6 @@
       {
         "title": "Pebble smartwatch reboot gets a major update with ‘Find My Phone,’ dark mode, more",
         "url": "https://9to5google.com/2026/12/24/pebble-smartwatch-major-update/"
-      },
-      {
-        "title": "Lawnchair, the Pixel Launcher for everyone, gets major update with M3E, tablet & foldable support, more",
-        "url": "https://9to5google.com/2026/12/23/lawnchair-16-launcher-update/"
       }
     ]
   },
@@ -168,50 +144,14 @@
     ]
   },
   {
-    "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
-      }
-    ]
-  },
-  {
-    "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-        "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/"
-      }
-    ]
-  },
-  {
-    "title": "Hundreds of papers include randomly generated data",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "Hundreds of papers include randomly generated data",
-        "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/"
-      }
-    ]
-  },
-  {
-    "title": "US AI regulations, from principles to (a lack of) actions",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "US AI regulations, from principles to (a lack of) actions",
-        "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/"
+        "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+        "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
       }
     ]
   },
@@ -240,50 +180,26 @@
     ]
   },
   {
-    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "title": "Common reasons your iPhone battery can drain while charging",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-        "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+        "title": "Common reasons your iPhone battery can drain while charging",
+        "url": "https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons/"
       }
     ]
   },
   {
-    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "title": "4 new Tesla models making their debut in 2027",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-        "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
-      }
-    ]
-  },
-  {
-    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-        "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
-      }
-    ]
-  },
-  {
-    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-        "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+        "title": "4 new Tesla models making their debut in 2027",
+        "url": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/"
       }
     ]
   },
@@ -300,74 +216,62 @@
     ]
   },
   {
-    "title": "Ways you can improve your Google search results",
+    "title": "Tesla makes its first Cybercab delivery to an external customer",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Ways you can improve your Google search results",
-        "url": "https://www.engadget.com/2349483/google-search-tricks-to-improve-results/"
+        "title": "Tesla makes its first Cybercab delivery to an external customer",
+        "url": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/"
       }
     ]
   },
   {
-    "title": "LG is updating the webOS home screen for 2027",
+    "title": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "LG is updating the webOS home screen for 2027",
-        "url": "https://www.engadget.com/2355770/lg-is-updating-the-webos-home-screen-for-2027/"
+        "title": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
+        "url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/"
       }
     ]
   },
   {
-    "title": "That AI wearable you don't like just got worse (again)",
+    "title": "Got an Apple Gift Card for Christmas? Here Are 10 Ways to Spend Around $50",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "That AI wearable you don't like just got worse (again)",
-        "url": "https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/"
+        "title": "Got an Apple Gift Card for Christmas? Here Are 10 Ways to Spend Around $50",
+        "url": "https://www.macrumors.com/2026/12/25/got-an-apple-gift-card-for-christmas-here-are-10-ways-to-spend-around-50/"
       }
     ]
   },
   {
-    "title": "This $99 'phone' comes with six apps and lets you vibe code the rest",
+    "title": "Apple TV Quietly Cancels 8 Shows, Including Sugar and Dark Matter",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "This $99 'phone' comes with six apps and lets you vibe code the rest",
-        "url": "https://www.engadget.com/2355340/this-99-phone-comes-with-six-apps-and-lets-you-vibe-code-the-rest/"
+        "title": "Apple TV Quietly Cancels 8 Shows, Including Sugar and Dark Matter",
+        "url": "https://www.macrumors.com/2026/12/24/apple-tv-cancels-8-shows/"
       }
     ]
   },
   {
-    "title": "Android Auto is finally getting widgets — here's what we know so far",
+    "title": "Apple Says 'Quitting is Comfortable' in New Apple Watch Ad",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Android Auto is finally getting widgets — here's what we know so far",
-        "url": "https://www.engadget.com/2354962/android-auto-getting-widgets-what-we-know/"
-      }
-    ]
-  },
-  {
-    "title": "Samsung Display teases bigger and brighter QD-OLED TVs for CES 2027",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "Samsung Display teases bigger and brighter QD-OLED TVs for CES 2027",
-        "url": "https://www.engadget.com/2355057/samsung-display-bigger-and-brighter-qd-oled-ces-2027/"
+        "title": "Apple Says 'Quitting is Comfortable' in New Apple Watch Ad",
+        "url": "https://www.macrumors.com/2026/12/24/apple-watch-ad-quitting-is-comfortable/"
       }
     ]
   },
@@ -392,6 +296,78 @@
       {
         "title": "Walmart to Complete Apple Pay Rollout by Early 2027",
         "url": "https://www.macrumors.com/2026/12/24/walmart-apple-pay-rollout-by-early-2027/"
+      }
+    ]
+  },
+  {
+    "title": "WhatsApp Rolls Out Quantum-Resistant Encryption",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "WhatsApp Rolls Out Quantum-Resistant Encryption",
+        "url": "https://www.macrumors.com/2026/12/24/whatsapp-rolls-out-quantum-resistant-encryption/"
+      }
+    ]
+  },
+  {
+    "title": "Apple Issued Weather Forecasts in Japan Without a License",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "Apple Issued Weather Forecasts in Japan Without a License",
+        "url": "https://www.macrumors.com/2026/12/24/apple-weather-forecasts-in-japan-without-license/"
+      }
+    ]
+  },
+  {
+    "title": "OLED Displays for 11-Inch iPad Air Reportedly Enter Mass Production",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "OLED Displays for 11-Inch iPad Air Reportedly Enter Mass Production",
+        "url": "https://www.macrumors.com/2026/12/24/oled-displays-for-ipad-air-enter-production/"
+      }
+    ]
+  },
+  {
+    "title": "Track Santa's Journey From the North Pole Using Google's Santa Tracker",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "Track Santa's Journey From the North Pole Using Google's Santa Tracker",
+        "url": "https://www.macrumors.com/2026/12/24/track-santa-journey-google-santa-tracker/"
+      }
+    ]
+  },
+  {
+    "title": "New Leak Shows iPhone 18, 18e, and Air 2 Designs Side-by-Side",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "New Leak Shows iPhone 18, 18e, and Air 2 Designs Side-by-Side",
+        "url": "https://www.macrumors.com/2026/12/24/leak-shows-iphone-18-18e-and-air-2-designs/"
+      }
+    ]
+  },
+  {
+    "title": "OpenAI to End ChatGPT and Codex Support for Intel Macs on January 15",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "OpenAI to End ChatGPT and Codex Support for Intel Macs on January 15",
+        "url": "https://www.macrumors.com/2026/12/24/openai-to-end-chatgpt-and-codex-support-for-intel-macs-on-january-15/"
       }
     ]
   }

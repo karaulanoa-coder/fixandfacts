@@ -1,0 +1,49 @@
+{
+  "title": "Roblox Agrees to $75M Settlement in Texas Child Safety Lawsuit",
+  "description": "Roblox will pay $75 million to settle a Texas lawsuit alleging child safety lapses, agreeing to screen time caps and tighter controls.",
+  "section": "news",
+  "body": "Roblox has agreed to pay $75 million to settle a child safety lawsuit filed by the state of Texas. Texas Attorney General Ken Paxton announced the agreement, which ends legal action initiated by the state in November 2025. In addition to the monetary payout, the settlement requires the gaming platform to overhaul how it handles young users, restricts adult contact, and alerts parents to potential dangers.\n\n## Mandatory Safety Changes for Roblox\n\nUnder the terms of the Texas agreement, Roblox must introduce several specific safeguards aimed at protecting minors from online exploitation and inappropriate content. The company must implement the following changes:\n\n1. Enforce stricter age-verification procedures across the platform.\n2. Tighten restrictions on communications between adults and children.\n3. Set default screen time limits for all users under 13 years old.\n4. Expand parental controls and notify parents of potentially dangerous interactions.\n5. Strengthen cooperation with law enforcement to combat child sexual exploitation.\n6. Undergo independent third-party audits to verify compliance with the settlement.\n\nPaxton previously described the platform as a \"breeding ground for predators\" and accused the company of prioritizing profits over child welfare. He stated that the settlement will restore authority to parents and assist law enforcement efforts.\n\n## Growing Scrutiny from Federal and State Regulators\n\nRoblox did not immediately respond to requests for comment regarding the Texas agreement, as reported by TechCrunch. However, the settlement arrives amid broader legal challenges facing the company across the United States.\n\nJust days before the Texas deal was announced, the Federal Trade Commission, alongside attorneys general from Pennsylvania and Utah, filed a separate lawsuit against Roblox and its CEO, David Baszucki. That federal complaint accused Roblox of misleading parents about the strength of its chat filters and parental controls, characterizing those protections as \"empty promises.\"\n\nIn response to the FTC action, Roblox told Engadget that it disagreed with the claims. The company highlighted that it participates in an FTC-approved children's privacy program and was among the first platforms to require age checks before users can chat. Roblox also noted it has rolled out age-gated tiers to limit game access and restricted direct messaging between players in different age groups.\n\n## What Remains Unknown\n\nWhile the Texas agreement sets clear policy mandates, neither Texas officials nor Roblox have provided a public timeline for when the default screen time limits and auditing processes will formally take effect. It also remains to be seen how the Texas terms might influence the FTC lawsuit, which continues to challenge the company's past disclosures to parents nationwide.",
+  "facts": [
+    {
+      "claim": "Roblox agreed to pay $75 million to resolve a lawsuit brought by the state of Texas.",
+      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+      "quote": "Roblox has agreed to pay $75 million to settle a lawsuit"
+    },
+    {
+      "claim": "Roblox must enforce default screen time caps for players under the age of 13.",
+      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+      "quote": "implement default screen time limits for children under 13"
+    },
+    {
+      "claim": "Roblox must submit to outside audits to confirm it obeys the terms of the agreement.",
+      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+      "quote": "Roblox must undergo independent third-party audits to ensure it complies"
+    },
+    {
+      "claim": "The Texas lawsuit accused the platform of exposing children to grooming and explicit material.",
+      "url": "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/",
+      "quote": "repeatedly exposing children to \"sexually explicit content, exploitation and grooming.\""
+    },
+    {
+      "claim": "Roblox formally rejected allegations brought by the FTC and state regulators.",
+      "url": "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/",
+      "quote": "We disagree with these flawed claims"
+    }
+  ],
+  "added_value": "This article synthesizes the specific mandated safeguards from the Texas settlement with Roblox's public defense and its separate, unresolved federal lawsuit.",
+  "slug": "roblox-agrees-to-75m-settlement-in-texas-child-safety-lawsuit",
+  "query": "Roblox to pay $75M to settle Texas child safety lawsuit",
+  "volume": 0,
+  "problems": [],
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit"
+    },
+    {
+      "url": "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/",
+      "title": "Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton"
+    }
+  ],
+  "created": "2026-12-25T17:50:04+00:00"
+}
