@@ -1,14 +1,14 @@
-"""Real photos for covers, free to reuse with credit (CC0, public domain, CC BY).
+"""Real photos for covers, free to reuse with credit (CC0, public domain, CC BY, CC BY-SA).
 photos.py find [SLUG "search words"]   GitHub Actions: collect candidates into candidates/ (default: every draft)
 photos.py sheet SLUG                   contact sheet of the candidates -> candidates/SLUG/sheet.jpg
 photos.py pick SLUG N "alt text" [X,Y] crop, grade and save candidate N; X,Y = focus point, 0-1 (default 0.5,0.5)"""
-import html, io, json, re, sys
+import html, io, json, re, sys, time
 import requests
 from PIL import Image, ImageDraw, ImageEnhance, ImageOps
 from common import ROOT, DRAFTS, POSTS, load, save
 CAND, IMAGES = ROOT / "candidates", ROOT / "content/images"
 UA = {"User-Agent": "FixAndFactsBot/1.0 (https://fixandfacts.com; admin@fixandfacts.com)"}
-FREE = re.compile(r"^(cc0|public domain|pdm|cc by \d|by$)", re.I)  # no BY-SA, NC or ND
+FREE = re.compile(r"^(cc0|public domain|pdm|cc by(-sa)? \d)", re.I)  # no NC or ND
 W, H = 1600, 1000
 plain = lambda s: " ".join(html.unescape(re.sub("<[^>]+>", " ", s or "")).split())
 
@@ -21,9 +21,9 @@ def commons(q):
                "page": i["descriptionurl"], "file": i.get("thumburl") or i["url"], "date": m.get("DateTimeOriginal", ""), "w": i["width"], "h": i["height"]}
 
 def openverse(q):
-    r = requests.get("https://api.openverse.org/v1/images/", headers=UA, timeout=30, params={"q": q, "license": "cc0,pdm,by", "category": "photograph", "size": "large", "page_size": 20}); r.raise_for_status()
+    r = requests.get("https://api.openverse.org/v1/images/", headers=UA, timeout=30, params={"q": q, "license": "cc0,pdm,by,by-sa", "category": "photograph", "size": "large", "page_size": 20}); r.raise_for_status()
     for i in r.json()["results"]:
-        yield {"title": i["title"] or "", "author": i.get("creator") or "", "license": {"by": f"CC BY {i['license_version']}", "cc0": "CC0", "pdm": "Public domain"}.get(i["license"], ""), "license_url": i.get("license_url") or "",
+        yield {"title": i["title"] or "", "author": i.get("creator") or "", "license": {"by": f"CC BY {i['license_version']}", "by-sa": f"CC BY-SA {i['license_version']}", "cc0": "CC0", "pdm": "Public domain"}.get(i["license"], ""), "license_url": i.get("license_url") or "",
                "page": i["foreign_landing_url"], "file": i["url"], "date": "", "w": i.get("width") or 0, "h": i.get("height") or 0}
 
 def usable(c): return bool(FREE.match(c["license"])) and c["w"] >= 1200 and c["w"] >= c["h"] and (c["author"] or not c["license"].startswith("CC BY"))
@@ -33,6 +33,7 @@ def find(slug, queries, want=9):
     pools = []
     for q in queries:
         for source in (commons, openverse):
+            time.sleep(2)
             try: pools.append([c for c in source(q) if usable(c)])
             except Exception as e: print("search failed", source.__name__, q, e, file=sys.stderr)
     for n in range(50):  # take turns so that every search is represented
@@ -48,7 +49,9 @@ def find(slug, queries, want=9):
     (folder / "info.json").write_text(json.dumps(got, ensure_ascii=False, indent=1)); print(slug, len(got), "candidates for", queries)
 
 def sheet(slug):
-    folder = CAND / slug; info = json.loads((folder / "info.json").read_text()); im = Image.new("RGB", (1500, 350 * -(-len(info) // 3)), "white"); d = ImageDraw.Draw(im)
+    folder = CAND / slug; info = json.loads((folder / "info.json").read_text())
+    if not info: sys.exit(f"{slug}: nothing found, try other words")
+    im = Image.new("RGB", (1500, 350 * -(-len(info) // 3)), "white"); d = ImageDraw.Draw(im)
     for n, c in enumerate(info):
         x, y = n % 3 * 500, n // 3 * 350; im.paste(ImageOps.fit(Image.open(folder / f"{n + 1}.jpg"), (490, 306)), (x, y))
         d.text((x + 4, y + 310), f"{n + 1}. {c['title'][:66]}\n{c['license']} | {c['author'][:36]} | {c['date'][:16]}", fill="black")
