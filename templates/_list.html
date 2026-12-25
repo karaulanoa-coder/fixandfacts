@@ -1,1 +1,3 @@
-{% macro row(p, site) %}<article class="row"><p class="meta"><span>{{ site.sections[p.section] }}</span><time datetime="{{ p.published }}">{{ p.pub.strftime('%b') }} {{ p.pub.day }}</time></p><div><h3><a href="{{ p.path }}">{{ p.title }}</a></h3><p>{{ p.description }}</p></div></article>{% endmacro %}
+{% macro pic(p) %}<div class="pic" style="background:{{ p.bg }}">{{ p.svg|safe }}</div>{% endmacro %}
+{% macro meta(p, site) %}<p class="meta"><b>{{ site.sections[p.section] }}</b><time datetime="{{ p.published }}">{{ p.pub.strftime('%b') }} {{ p.pub.day }}</time></p>{% endmacro %}
+{% macro card(p, site, h="h3") %}<article class="card">{{ pic(p) }}<div>{{ meta(p, site) }}<{{ h }}><a href="{{ p.path }}">{{ p.title }}</a></{{ h }}></div></article>{% endmacro %}

@@ -74,3 +74,10 @@ def test_built_site_is_ready_for_search(tmp_path, monkeypatch):
             target = tmp_path / link.removeprefix(build.BASE).lstrip("/")
             assert (target / "index.html").exists() or target.is_file(), f"{f}: {link}"
     assert len(titles) == len(set(titles))
+
+def test_every_drawing_renders_and_stories_get_one():
+    import art, cards
+    for n in art.DRAW: assert cards.picture(n, "news", 320).getbbox(), n
+    pick = lambda t, s="news": art.pick({"title": t, "section": s})
+    assert {n for n, _ in art.RULES} | set(art.DEFAULT.values()) <= set(art.DRAW) and set(art.COLORS) == set(build.SITE["sections"])
+    assert pick("ChatGPT gets a new voice") == "chat" and pick("Is Spotify down?") == "headphones" and pick("Something else", "money") == "warning"

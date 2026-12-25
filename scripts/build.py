@@ -4,7 +4,7 @@ from email.utils import format_datetime
 import markdown
 from jinja2 import Environment, FileSystemLoader
 from common import ROOT, SITE, POSTS, load
-import cards
+import art, cards
 OUT, URL = ROOT / "dist", SITE["url"].rstrip("/")
 BASE = os.environ.get("BASE_PATH", "").rstrip("/")  # set by GitHub Pages: "/fixandfacts" until the custom domain is connected, then empty
 env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=True)
@@ -37,8 +37,9 @@ def main():
     for p in posts:
         p["date"], p["pub"] = datetime.fromisoformat(p["updated"]), datetime.fromisoformat(p["published"]); p["path"] = f"/{p['section']}/{p['slug']}/"
         p["html"], p["toc"] = anchors(md(p["body"])); p["mins"] = max(1, round(len(p["body"].split()) / 220))
-        p["image"] = f"/og/{p['slug']}.png"; cards.card(OUT / p["image"][1:], p["title"], SITE["sections"][p["section"]])
-    cards.card(OUT / "og/site.png", "Tech news, fixes and checked facts", "For readers in the US")
+        p["image"] = f"/og/{p['slug']}.png"; name = art.pick(p); p["bg"], p["svg"] = art.COLORS[p["section"]][0], art.svg(name, p["section"])
+        cards.card(OUT / p["image"][1:], p["title"], SITE["sections"][p["section"]], p["section"], name)
+    cards.card(OUT / "og/site.png", "Tech news, fixes and checked facts", "For readers in the US", "news", "search")
     nav = {k: n for k, n in SITE["sections"].items() if any(p["section"] == k for p in posts)}
     org = {"@type": "Organization", "@id": URL + "/#org", "name": SITE["name"], "url": URL + "/", "logo": {"@type": "ImageObject", "url": URL + "/icon-512.png", "width": 512, "height": 512}}
     ctx = dict(site=SITE, url=URL, year=datetime.now().year, nav=nav)
@@ -47,13 +48,13 @@ def main():
     for key, name in nav.items():
         page("section.html", f"/{key}/", posts=[p for p in posts if p["section"] == key], name=name, text=SITE["section_text"][key], ld=ldjson(crumbs(("Home", "/"), (name, f"/{key}/"))))
     for p in posts:
-        art = {"@type": "NewsArticle" if p["section"] == "news" else "Article", "headline": p["title"], "description": p["description"], "image": [URL + p["image"]], "datePublished": p["published"], "dateModified": p["updated"],
+        story = {"@type": "NewsArticle" if p["section"] == "news" else "Article", "headline": p["title"], "description": p["description"], "image": [URL + p["image"]], "datePublished": p["published"], "dateModified": p["updated"],
                "inLanguage": "en-US", "author": {"@type": "Organization", "name": SITE["name"], "url": URL + "/about/"}, "publisher": org, "mainEntityOfPage": URL + p["path"]}
         more = sorted((x for x in posts if x is not p), key=lambda x: x["section"] != p["section"])[:3]
-        page("post.html", p["path"], p=p, image=p["image"], more=more, ld=ldjson(art, crumbs(("Home", "/"), (SITE["sections"][p["section"]], f"/{p['section']}/"), (p["title"], p["path"]))))
+        page("post.html", p["path"], p=p, image=p["image"], more=more, ld=ldjson(story, crumbs(("Home", "/"), (SITE["sections"][p["section"]], f"/{p['section']}/"), (p["title"], p["path"]))))
     page("about.html", "/about/"); page("privacy.html", "/privacy/"); page("404.html", "/404.html", posts=posts, missing=True, noindex=True)
     if SITE["email"]: page("contact.html", "/contact/")
-    put("site.webmanifest", json.dumps({"name": SITE["name"], "short_name": SITE["name"], "start_url": BASE + "/", "display": "browser", "background_color": "#ffffff", "theme_color": "#0b3b36", "icons": [{"src": f"{BASE}/icon-{n}.png", "sizes": f"{n}x{n}", "type": "image/png"} for n in (192, 512)]}))
+    put("site.webmanifest", json.dumps({"name": SITE["name"], "short_name": SITE["name"], "start_url": BASE + "/", "display": "browser", "background_color": "#ffffff", "theme_color": "#ffffff", "icons": [{"src": f"{BASE}/icon-{n}.png", "sizes": f"{n}x{n}", "type": "image/png"} for n in (192, 512)]}))
     put(SITE["indexnow_key"] + ".txt", SITE["indexnow_key"])
     x = html.escape
     newest = lambda ps: max(p["updated"] for p in ps)

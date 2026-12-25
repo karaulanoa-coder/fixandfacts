@@ -1,5 +1,4 @@
-{% extends "base.html" %}{% from "_list.html" import row %}{% block title %}{{ site.name }}: tech news, fixes and scam checks{% endblock %}
-{% block main %}{% set lead = posts[0] if posts else none %}<div class="top"><div class="wrap split">
-<div class="lead"><h1>Tech news, fixes and checked facts</h1>{% if lead %}<h2><a href="{{ lead.path }}">{{ lead.title }}</a></h2><p>{{ lead.description }}</p>{% endif %}</div>
-<section class="also" aria-labelledby="also"><h2 id="also">Also new</h2>{% for p in posts[1:4] %}<article><h3><a href="{{ p.path }}">{{ p.title }}</a></h3><p>{{ site.sections[p.section] }}, <time datetime="{{ p.published }}">{{ p.pub.strftime('%b') }} {{ p.pub.day }}</time></p></article>{% endfor %}</section></div></div>
-<div class="wrap list"><h2>More stories and guides</h2>{% for p in posts[4:30] %}{{ row(p, site) }}{% endfor %}</div>{% endblock %}
+{% extends "base.html" %}{% from "_list.html" import card, pic, meta %}{% block title %}{{ site.name }}: tech news, fixes and scam checks{% endblock %}
+{% block main %}<div class="wrap home"><h1 class="tag">Tech news, fixes and checked facts</h1>{% if posts %}{% set p = posts[0] %}
+<article class="lead">{{ pic(p) }}<div>{{ meta(p, site) }}<h2><a href="{{ p.path }}">{{ p.title }}</a></h2><p class="dek">{{ p.description }}</p></div></article>{% endif %}
+<div class="grid">{% for p in posts[1:31] %}{{ card(p, site, "h2") }}{% endfor %}</div></div>{% endblock %}
