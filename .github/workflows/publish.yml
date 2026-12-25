@@ -2,7 +2,8 @@ name: Publish site
 on:
   push:
     branches: [main]
-    paths: ["content/posts/**", "templates/**", "static/**", "site.json", "scripts/build.py", "data/board.json"]
+    paths: ["content/posts/**", "templates/**", "static/**", "site.json", "scripts/**", "requirements.txt"]
+  schedule: [{cron: "40 5 * * *"}] # drops old stories from the news sitemap
   workflow_dispatch:
 permissions: {contents: read, pages: write, id-token: write}
 concurrency: pages
@@ -14,7 +15,13 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: pip install -r requirements.txt && python scripts/build.py
+      - id: pages
+        uses: actions/configure-pages@v5
+      - run: pip install -r requirements.txt pytest && python -m pytest -q tests && python scripts/build.py
+        env: {BASE_PATH: "${{ steps.pages.outputs.base_path }}"}
       - uses: actions/upload-pages-artifact@v3
         with: {path: dist}
       - uses: actions/deploy-pages@v4
+      - if: github.event_name == 'push'
+        continue-on-error: true
+        run: python scripts/indexnow.py

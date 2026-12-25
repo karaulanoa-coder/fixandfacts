@@ -1,2 +1,2 @@
-{% extends "base.html" %}{% from "_list.html" import row %}{% block title %}{{ name }} | {{ site.name }}{% endblock %}{% block head %}{% if not posts and not site.demo %}<meta name="robots" content="noindex">{% endif %}{% endblock %}
-{% block main %}<div class="wrap list first"><h1>{{ name }}</h1>{% for p in posts %}{{ row(p, site) }}{% else %}<p>No stories here yet. <a href="/">See the latest</a></p>{% endfor %}</div>{% endblock %}
+{% extends "base.html" %}{% from "_list.html" import row %}{% block title %}{{ name }} | {{ site.name }}{% endblock %}{% block desc %}{{ text }}{% endblock %}
+{% block main %}<div class="wrap list first"><h1>{{ name }}</h1><p class="dek">{{ text }}</p>{% for p in posts %}{{ row(p, site) }}{% endfor %}</div>{% endblock %}

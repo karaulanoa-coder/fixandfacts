@@ -1,16 +1,19 @@
 {
   "name": "Fix and Facts",
   "tagline": "Tech problems fixed and claims checked: outages, devices, AI tools, refunds and scams",
-  "url": "https://olegwald.com/fixandfacts",
+  "url": "https://fixandfacts.com",
   "demo": true,
   "sections": {
+    "news": "News",
     "status": "Is it down?",
     "ai": "AI",
     "devices": "Devices",
     "compare": "Compare",
     "money": "Refunds & scams"
   },
-  "geos": ["US"],
+  "geos": [
+    "US"
+  ],
   "model": "gemini-3.8-flash",
   "drafts_per_run": 2,
   "max_open_drafts": 4,
@@ -24,5 +27,24 @@
     "https://openai.com/news/rss.xml",
     "https://blog.google/rss/",
     "https://blogs.nvidia.com/feed/"
-  ]
+  ],
+  "section_text": {
+    "news": "Technology news, with what it changes for you.",
+    "status": "How to tell whether a service is down or the problem is on your side.",
+    "ai": "AI tools and what they can and can't do.",
+    "devices": "Phones, consoles and gadgets: updates, faults and fixes.",
+    "compare": "Which one to choose, and when the difference doesn't matter.",
+    "money": "Data breaches, settlements, refunds and the scams around them."
+  },
+  "email": "",
+  "owner": "",
+  "analytics": {
+    "ga4": "",
+    "cloudflare": ""
+  },
+  "verify": {
+    "google": "",
+    "bing": ""
+  },
+  "indexnow_key": "75b52a8641df66a92df2f224e5c54b48"
 }

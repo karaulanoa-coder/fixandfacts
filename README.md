@@ -10,6 +10,9 @@ Gemini сам ничего не публикует: черновики лежа�
 ## Запуск
 1. Создать репозиторий GitHub, загрузить проект в ветку `main`.
 2. Settings → Secrets and variables → Actions: секрет `GEMINI_API_KEY`. Ключ никому не присылать.
-3. Settings → Pages: источник GitHub Actions. Нужен свой домен: ссылки на сайте идут от корня.
-4. `site.json`: пока `url` указывает на адрес GitHub Pages. После покупки домена поставить `https://fixandfacts.com`, указать его в Settings → Pages → Custom domain и настроить DNS. `demo: true` держит сайт закрытым от поисковиков.
-5. Перед открытием удалить или перепроверить 4 демо-статьи и `data/board.json` (снимок трендов за 23.12.2026, сам не обновляется).
+3. Settings → Pages: источник GitHub Actions, Custom domain `fixandfacts.com`, затем Enforce HTTPS. После подключения домена запустить «Publish site» вручную: сборка сама уберёт `/fixandfacts` из ссылок.
+4. `site.json`: `demo: true` держит сайт закрытым от поисковиков. `false` открывает индексацию, включает счётчики и IndexNow.
+5. Там же: `email` и `owner` (страницы Contact и About), `analytics.ga4` (G-…), `analytics.cloudflare` (токен), `verify.google` и `verify.bing` (коды подтверждения).
+
+## Что собирается само
+`sitemap.xml`, `news-sitemap.xml` (статьи за 48 часов), `rss.xml`, `robots.txt`, `404.html`, иконки, картинки для соцсетей (`og/`), разметка schema.org, ключ IndexNow. Пустые разделы в меню не показываются.

@@ -1,0 +1,50 @@
+{
+  "title": "Meta glasses banned in the Netherlands: what it means for owners",
+  "description": "An Amsterdam court ordered Meta to stop selling its camera glasses in the Netherlands. Pairs already sold keep working, and US sales are not affected.",
+  "section": "news",
+  "body": "Meta must stop selling its camera glasses in the Netherlands right away, an Amsterdam court ruled on December 24, 2026. The order applies only there, so stores in the US can keep selling them. Glasses people already own are not switched off.\n\n## What the court ordered\n\n| | Decision |\n|---|---|\n| New sales in the Netherlands | Banned immediately |\n| Recordings of people in the Netherlands | Meta can't process them, or train AI on them, without a valid legal basis |\n| Glasses already sold | No change ordered |\n| Luxottica, Meta's eyewear partner | Claims rejected |\n\nThis is an interim ruling from a fast-track case. It stays in force while Meta appeals, which the company says it will do.\n\n## Do existing owners have to do anything?\n\nNo. The groups that sued wanted Meta to change glasses that had already been sold so they could no longer record. The judge rejected that, saying the groups hadn't shown that Meta could do it.\n\nSome early reports said cameras on sold glasses must be disabled. The written judgment says otherwise.\n\n## Why the judge stepped in\n\nThe case was brought by the privacy groups Offlimits and The Firewall. The Dutch consumer association, Consumentenbond, won a related ruling on data.\n\nThe court found that the glasses make it too easy to film strangers without their knowledge. Meta relies on a small recording light to warn people nearby, and the judge wasn't convinced that it works. The court also didn't accept that secret filming is only the user's responsibility.\n\nMeta disagrees. It says its glasses have privacy protections that go beyond those of a smartphone.\n\n## Key dates\n\n1. **December 24, 2026:** the sales ban takes effect.\n2. **January 17, 2027:** deadline for Meta to confirm in writing that it has complied.\n3. **January 18, 2027:** fines can start, at €100,000 (about $107,000) a day.\n\nThe sales ban and the order on recordings each carry their own cap of €10 million.\n\n## What it means in the US\n\nNothing changes for buyers today. A Dutch court can't stop sales in another country.\n\nIf you wear the glasses, the judge's main point is still useful: people around you may not notice the light or know what it means. Telling them before you record avoids the problem.\n\n## What we don't know yet\n\nThere is no date for the appeal. Meta hasn't said whether it will change the recording light or the design for any market.",
+  "facts": [
+    {
+      "claim": "Sales ban immediate; fines from January 18, 2027, capped at €10 million per order; claim on already sold glasses rejected; claims against Luxottica rejected",
+      "url": "https://www.thefirewall.eu/uploads/files/Vonnis_Meta-bril.pdf",
+      "quote": "verbiedt MPT Ltd met onmiddellijke ingang om in Nederland de Meta-bril"
+    },
+    {
+      "claim": "Meta will appeal and says its safeguards go beyond a smartphone's",
+      "url": "https://thenextweb.com/news/dutch-court-bans-meta-smart-glasses-sales-netherlands",
+      "quote": "privacy safeguards that go way beyond what any smartphone offers"
+    },
+    {
+      "claim": "€100,000 is about $107,000",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/24/meta-ordered-to-halt-smart-glasses-sales-in-netherlands",
+      "quote": "US$107,000"
+    }
+  ],
+  "added_value": "Uses the written judgment to settle conflicting reports about glasses already sold, and says what owners and US buyers need to do.",
+  "slug": "meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands",
+  "query": "meta glasses ban",
+  "volume": 0,
+  "problems": [],
+  "sources": [
+    {
+      "url": "https://www.thefirewall.eu/uploads/files/Vonnis_Meta-bril.pdf",
+      "title": "Judgment of December 24, 2026 (in Dutch, PDF), Amsterdam District Court"
+    },
+    {
+      "url": "https://thenextweb.com/news/dutch-court-bans-meta-smart-glasses-sales-netherlands",
+      "title": "Dutch court bans Meta smart glasses, with €100,000-a-day penalties, TNW"
+    },
+    {
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/24/meta-ordered-to-halt-smart-glasses-sales-in-netherlands",
+      "title": "Meta ordered to halt smart glasses sales in Netherlands, Free Malaysia Today"
+    },
+    {
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands, The Verge"
+    }
+  ],
+  "created": "2026-12-24T17:54:30+00:00",
+  "published": "2026-12-25T10:26:54+00:00",
+  "updated": "2026-12-25T10:26:54+00:00",
+  "reviewed_by": "Claude"
+}

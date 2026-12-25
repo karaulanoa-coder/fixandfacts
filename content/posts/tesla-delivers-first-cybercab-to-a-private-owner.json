@@ -1,0 +1,68 @@
+{
+  "title": "Buying a Tesla Cybercab: price, monthly fee and the limits",
+  "description": "Tesla has delivered its first Cybercab to a private buyer. It costs $29,990 plus $299 a month, can't charge at home and can't be resold without permission.",
+  "section": "news",
+  "body": "A Tesla Cybercab costs $29,990 plus a required $299 a month, and for now only a small group of invited buyers can get one. Tesla delivered the first to a private customer, Austin real estate agent Matt Holm, in December 2026.\n\nThe car has two seats and no steering wheel or pedals. If its self-driving software won't take you somewhere, you can't drive it there yourself.\n\n## What it costs\n\n| | Amount |\n|---|---|\n| Car, before tax | $29,990 |\n| Autonomy Subscription | $299 a month, first month included |\n| First year, before tax and fees | About $33,279 |\n| Each year after that | $3,588 in subscription fees |\n\nThe yearly totals are our arithmetic. They leave out insurance, charging and registration. Tesla can change the monthly price with one month's notice. The order page also asked for a $1,000 deposit that Tesla doesn't refund.\n\n## What you can't do with it\n\n- **Skip the subscription.** Tesla's terms say the car won't operate without it.\n- **Drive anywhere you like.** It works only inside Tesla's robotaxi areas, which Tesla can enlarge or shrink. Yahoo Finance lists Austin, Dallas, Fort Worth, Houston, San Antonio, Miami, Orlando and Tampa.\n- **Plug it in at home.** The owner sends the car to a Supercharger, where an attendant connects it. Then it drives back.\n- **Sell it freely.** You need Tesla's written permission. Selling without it can cost at least $50,000.\n- **Earn money with it.** Ride-hailing, delivery and rental are off limits unless Tesla agrees in writing.\n\nTesla can also buy the car back at any time, at a value it sets.\n\n## Is it legal without a steering wheel?\n\nTesla certified the car itself, as US carmakers do. In September 2026 the National Highway Traffic Safety Administration (NHTSA) opened a review of how Tesla decided that the Cybercab meets federal safety standards.\n\nThe review is not a recall, and the agency's announcement doesn't say that it found a defect.\n\n## Four questions before you ask for an invite\n\n1. Are your home and your regular trips inside the service area today?\n2. Do you have another way to travel if the service pauses because of weather or road conditions?\n3. Can you accept a monthly fee that may go up?\n4. Are you comfortable not being able to sell the car when you want?\n\nIf any answer is no, a car you can drive yourself is the safer choice.\n\n## What we don't know yet\n\nTesla hasn't given a date for open sales across the US. It is also unclear what the federal review will mean for cars already delivered.",
+  "facts": [
+    {
+      "claim": "$29,990, $299 a month required, $50,000 resale penalty, price change with one month's notice",
+      "url": "https://www.ttnews.com/articles/tesla-opens-cybercab-orders",
+      "quote": "your Cybercab will not operate"
+    },
+    {
+      "claim": "First month included, $1,000 nonrefundable deposit, invite-only, buyback at Tesla's value",
+      "url": "https://www.motorbiscuit.com/tesla-delivered-its-first-cybercab-its-order-page-listed-a-299-a-month-fee-to-drive/",
+      "quote": "Subscription and regular vehicle maintenance required to operate."
+    },
+    {
+      "claim": "Commercial use needs written authorization; at least $50,000 damages",
+      "url": "https://www.teslarati.com/tesla-cybercab-arrives-steep-ownership-fine-print/",
+      "quote": "Your Cybercab will not operate without an active Autonomy Subscription."
+    },
+    {
+      "claim": "Can't charge from a home outlet",
+      "url": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/",
+      "quote": "can't turn electricity from his house into power that can charge his battery."
+    },
+    {
+      "claim": "NHTSA audit opened September 4, 2026",
+      "url": "https://www.nhtsa.gov/press-releases/investigation-tesla-cybercab-self-certification",
+      "quote": "NHTSA fully supports the safe development and deployment of automated vehicles."
+    }
+  ],
+  "added_value": "Adds up the first-year cost, lists every ownership limit in one place and gives buyers questions to answer first.",
+  "slug": "tesla-delivers-first-cybercab-to-a-private-owner",
+  "query": "tesla cybercab price",
+  "volume": 0,
+  "problems": [],
+  "sources": [
+    {
+      "url": "https://www.nhtsa.gov/press-releases/investigation-tesla-cybercab-self-certification",
+      "title": "Investigation into Tesla Cybercab self-certification, NHTSA"
+    },
+    {
+      "url": "https://www.ttnews.com/articles/tesla-opens-cybercab-orders",
+      "title": "Tesla opens Cybercab orders with strict ownership rules, Transport Topics"
+    },
+    {
+      "url": "https://www.motorbiscuit.com/tesla-delivered-its-first-cybercab-its-order-page-listed-a-299-a-month-fee-to-drive/",
+      "title": "Tesla delivered its first Cybercab, MotorBiscuit"
+    },
+    {
+      "url": "https://www.teslarati.com/tesla-cybercab-arrives-steep-ownership-fine-print/",
+      "title": "Tesla Cybercab ownership will come with plenty of strings attached, Teslarati"
+    },
+    {
+      "url": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/",
+      "title": "Tesla makes its first Cybercab delivery to an external customer, Engadget"
+    },
+    {
+      "url": "https://finance.yahoo.com/markets/article/tesla-delivers-first-cybercab-to-private-individual-180521479.html",
+      "title": "Tesla delivers first Cybercab to private individual, Yahoo Finance"
+    }
+  ],
+  "created": "2026-12-24T17:53:40+00:00",
+  "published": "2026-12-25T10:26:54+00:00",
+  "updated": "2026-12-25T10:26:54+00:00",
+  "reviewed_by": "Claude"
+}

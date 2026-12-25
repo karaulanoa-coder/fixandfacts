@@ -1,6 +1,7 @@
-{% extends "base.html" %}{% from "_list.html" import row %}{% block title %}{{ p.title }}{% endblock %}{% block desc %}{{ p.description }}{% endblock %}
-{% block head %}<meta property="og:type" content="article"><script type="application/ld+json">{{ ld|safe }}</script>{% endblock %}
-{% block main %}<article class="wrap post"><header><p class="crumb"><a href="/{{ p.section }}/">{{ site.sections[p.section] }}</a></p><h1>{{ p.title }}</h1><p class="dek">{{ p.description }}</p>
-<p class="by">Updated <time datetime="{{ p.updated }}">{{ p.date.strftime('%B') }} {{ p.date.day }}, {{ p.date.year }}</time> · {{ p.mins }} min read</p></header>
-<div class="body">{{ p.html|safe }}<section class="src"><h2>Sources</h2><ul>{% for s in p.sources %}<li><a href="{{ s.url }}" rel="noopener">{{ s.title }}</a></li>{% endfor %}</ul><p>Drafted with AI from the sources above, then reviewed before publishing. <a href="/about/">How we work</a></p></section></div></article>
+{% extends "base.html" %}{% from "_list.html" import row %}{% block title %}{{ p.title }}{% endblock %}{% block desc %}{{ p.description }}{% endblock %}{% block ogtype %}article{% endblock %}
+{% macro d(x) %}<time datetime="{{ x.isoformat() }}">{{ x.strftime('%B') }} {{ x.day }}, {{ x.year }}</time>{% endmacro %}
+{% block main %}<article class="wrap post"><header><nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/{{ p.section }}/">{{ site.sections[p.section] }}</a></nav><h1>{{ p.title }}</h1><p class="dek">{{ p.description }}</p>
+<p class="by">{{ d(p.pub) }}{% if p.date.date() != p.pub.date() %}, updated {{ d(p.date) }}{% endif %} · {{ p.mins }} min read · <a href="/about/">Drafted with AI, checked against sources</a></p></header>
+<div class="cols"><div class="body">{{ p.html|safe }}<section class="src"><h2>Sources</h2><ul>{% for s in p.sources %}<li><a href="{{ s.url }}" rel="noopener">{{ s.title }}</a></li>{% endfor %}</ul></section></div>
+{% if p.toc|length > 2 %}<aside><nav class="toc" aria-labelledby="toc"><h2 id="toc">On this page</h2><ul>{% for i,t in p.toc %}<li><a href="#{{ i }}">{{ t|safe }}</a></li>{% endfor %}</ul></nav></aside>{% endif %}</div></article>
 {% if more %}<div class="wrap list"><h2>Read next</h2>{% for x in more %}{{ row(x, site) }}{% endfor %}</div>{% endif %}{% endblock %}

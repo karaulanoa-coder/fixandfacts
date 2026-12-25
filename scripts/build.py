@@ -1,11 +1,12 @@
-import html, json, re, shutil
+import html, json, os, re, shutil
 from datetime import datetime, timezone, timedelta
 from email.utils import format_datetime
 import markdown
 from jinja2 import Environment, FileSystemLoader
-from common import ROOT, SITE, POSTS, DATA, load
+from common import ROOT, SITE, POSTS, load
+import cards
 OUT, URL = ROOT / "dist", SITE["url"].rstrip("/")
-BASE = "/" + URL.split("/", 3)[3] if URL.count("/") > 2 else ""  # e.g. /fixandfacts on github.io
+BASE = os.environ.get("BASE_PATH", "").rstrip("/")  # set by GitHub Pages: "/fixandfacts" until the custom domain is connected, then empty
 env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=True)
 
 def md(s):
@@ -14,32 +15,55 @@ def md(s):
 
 def put(path, text):
     p = OUT / path; p.parent.mkdir(parents=True, exist_ok=True)
-    if BASE and path.endswith(".html"): text = re.sub(r'href="/(?!/)', f'href="{BASE}/', text)
+    if BASE and path.endswith(".html"): text = re.sub(r'(href|src)="/(?!/)', rf'\1="{BASE}/', text)
     p.write_text(text)
+
+def anchors(h):
+    """Give every h2 an id and return the table of contents."""
+    toc = []
+    def one(m):
+        i = re.sub(r"[^a-z0-9]+", "-", html.unescape(re.sub("<[^>]+>", "", m[1])).lower()).strip("-") or "part"
+        if i in [t[0] for t in toc]: i += f"-{len(toc)}"
+        toc.append((i, m[1])); return f'<h2 id="{i}">{m[1]}</h2>'
+    return re.sub(r"<h2>(.*?)</h2>", one, h), toc
+
+def ldjson(*things): return json.dumps({"@context": "https://schema.org", "@graph": list(things)}, ensure_ascii=False).replace("<", "\\u003c")
+def crumbs(*items): return {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": n, "name": a, "item": URL + b} for n, (a, b) in enumerate(items, 1)]}
 
 def main():
     shutil.rmtree(OUT, ignore_errors=True); shutil.copytree(ROOT / "static", OUT / "static")
+    shutil.move(OUT / "static/icon.svg", OUT / "icon.svg"); cards.icons(OUT)
     posts = sorted(load(POSTS), key=lambda p: p["published"], reverse=True)
     for p in posts:
-        p["date"] = datetime.fromisoformat(p["updated"]); p["path"] = f"/{p['section']}/{p['slug']}/"; p["html"] = md(p["body"])
-        p["mins"] = max(1, round(len(p["body"].split()) / 220))
-    board = json.loads((DATA / "board.json").read_text()) if (DATA / "board.json").exists() else None
-    ctx = dict(site=SITE, url=URL, year=datetime.now().year)
-    def page(t, path, **k): put(path.lstrip("/") + "index.html", env.get_template(t).render(path=path, **ctx, **k))
-    page("home.html", "/", posts=posts, board=board, by_slug={p["slug"]: p for p in posts})
-    for key, name in SITE["sections"].items(): page("section.html", f"/{key}/", posts=[p for p in posts if p["section"] == key], name=name, key=key)
+        p["date"], p["pub"] = datetime.fromisoformat(p["updated"]), datetime.fromisoformat(p["published"]); p["path"] = f"/{p['section']}/{p['slug']}/"
+        p["html"], p["toc"] = anchors(md(p["body"])); p["mins"] = max(1, round(len(p["body"].split()) / 220))
+        p["image"] = f"/og/{p['slug']}.png"; cards.card(OUT / p["image"][1:], p["title"], SITE["sections"][p["section"]])
+    cards.card(OUT / "og/site.png", "Tech news, fixes and checked facts", "For readers in the US")
+    nav = {k: n for k, n in SITE["sections"].items() if any(p["section"] == k for p in posts)}
+    org = {"@type": "Organization", "@id": URL + "/#org", "name": SITE["name"], "url": URL + "/", "logo": {"@type": "ImageObject", "url": URL + "/icon-512.png", "width": 512, "height": 512}}
+    ctx = dict(site=SITE, url=URL, year=datetime.now().year, nav=nav)
+    def page(t, path, **k): put(path.lstrip("/") + ("" if path.endswith(".html") else "index.html"), env.get_template(t).render(path=path, **ctx, **k))
+    page("home.html", "/", posts=posts, ld=ldjson({"@type": "WebSite", "@id": URL + "/#site", "name": SITE["name"], "url": URL + "/", "inLanguage": "en-US", "publisher": {"@id": org["@id"]}}, org))
+    for key, name in nav.items():
+        page("section.html", f"/{key}/", posts=[p for p in posts if p["section"] == key], name=name, text=SITE["section_text"][key], ld=ldjson(crumbs(("Home", "/"), (name, f"/{key}/"))))
     for p in posts:
-        ld = {"@context": "https://schema.org", "@type": "Article", "headline": p["title"], "description": p["description"], "datePublished": p["published"], "dateModified": p["updated"],
-              "author": {"@type": "Organization", "name": SITE["name"], "url": URL + "/about/"}, "publisher": {"@type": "Organization", "name": SITE["name"]}, "mainEntityOfPage": URL + p["path"]}
-        page("post.html", p["path"], p=p, ld=json.dumps(ld).replace("<", "\\u003c"), more=[x for x in posts if x is not p][:3])
-    page("about.html", "/about/")
+        art = {"@type": "NewsArticle" if p["section"] == "news" else "Article", "headline": p["title"], "description": p["description"], "image": [URL + p["image"]], "datePublished": p["published"], "dateModified": p["updated"],
+               "inLanguage": "en-US", "author": {"@type": "Organization", "name": SITE["name"], "url": URL + "/about/"}, "publisher": org, "mainEntityOfPage": URL + p["path"]}
+        more = sorted((x for x in posts if x is not p), key=lambda x: x["section"] != p["section"])[:3]
+        page("post.html", p["path"], p=p, image=p["image"], more=more, ld=ldjson(art, crumbs(("Home", "/"), (SITE["sections"][p["section"]], f"/{p['section']}/"), (p["title"], p["path"]))))
+    page("about.html", "/about/"); page("privacy.html", "/privacy/"); page("404.html", "/404.html", posts=posts, missing=True, noindex=True)
+    if SITE["email"]: page("contact.html", "/contact/")
+    put("site.webmanifest", json.dumps({"name": SITE["name"], "short_name": SITE["name"], "start_url": BASE + "/", "display": "browser", "background_color": "#ffffff", "theme_color": "#0b3b36", "icons": [{"src": f"{BASE}/icon-{n}.png", "sizes": f"{n}x{n}", "type": "image/png"} for n in (192, 512)]}))
+    put(SITE["indexnow_key"] + ".txt", SITE["indexnow_key"])
     x = html.escape
-    locs = [(URL + "/", None), (URL + "/about/", None)] + [(f"{URL}/{k}/", None) for k in SITE["sections"] if any(p["section"] == k for p in posts)] + [(URL + p["path"], p["updated"]) for p in posts]
+    newest = lambda ps: max(p["updated"] for p in ps)
+    locs = [(URL + "/", newest(posts))] + [(f"{URL}/{k}/", newest([p for p in posts if p["section"] == k])) for k in nav] + [(URL + p["path"], p["updated"]) for p in posts]
+    locs += [(f"{URL}/{k}/", None) for k in ("about", "privacy") + (("contact",) if SITE["email"] else ())]
     put("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{x(u)}</loc>{f'<lastmod>{d}</lastmod>' if d else ''}</url>" for u, d in locs) + "</urlset>")
-    fresh = [p for p in posts if datetime.now(timezone.utc) - datetime.fromisoformat(p["published"]) < timedelta(hours=48)]
+    fresh = [p for p in posts if datetime.now(timezone.utc) - p["pub"] < timedelta(hours=48)]
     put("news-sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">' + "".join(
         f"<url><loc>{x(URL + p['path'])}</loc><news:news><news:publication><news:name>{x(SITE['name'])}</news:name><news:language>en</news:language></news:publication><news:publication_date>{p['published']}</news:publication_date><news:title>{x(p['title'])}</news:title></news:news></url>" for p in fresh) + "</urlset>")
-    put("rss.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{x(SITE["name"])}</title><link>{URL}/</link><description>{x(SITE["tagline"])}</description>' + "".join(
+    put("rss.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>{x(SITE["name"])}</title><link>{URL}/</link><atom:link href="{URL}/rss.xml" rel="self" type="application/rss+xml"/><language>en-us</language><description>{x(SITE["tagline"])}</description>' + "".join(
         f"<item><title>{x(p['title'])}</title><link>{x(URL + p['path'])}</link><guid>{x(URL + p['path'])}</guid><pubDate>{format_datetime(datetime.fromisoformat(p['published']))}</pubDate><description>{x(p['description'])}</description></item>" for p in posts[:30]) + "</channel></rss>")
     put("robots.txt", "User-agent: *\nDisallow: /\n" if SITE["demo"] else f"User-agent: *\nAllow: /\nSitemap: {URL}/sitemap.xml\nSitemap: {URL}/news-sitemap.xml\n")
     print(len(posts), "posts built")

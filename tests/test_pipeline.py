@@ -59,3 +59,18 @@ def test_deals_and_films_are_skipped():
 def test_gate_catches_inline_headings():
     p = good(); p["body"] = p["body"].replace("\n\n", " ")
     assert any("subheadings" in b for b in gate.check(p, TEXTS))
+
+def test_built_site_is_ready_for_search(tmp_path, monkeypatch):
+    import json, re, xml.etree.ElementTree as ET
+    monkeypatch.setattr(build, "OUT", tmp_path); build.main()
+    for f in ["robots.txt", "404.html", "site.webmanifest", "favicon.ico", "apple-touch-icon.png", "og/site.png", "privacy/index.html"]: assert (tmp_path / f).exists(), f
+    for f in ["sitemap.xml", "news-sitemap.xml", "rss.xml"]: ET.parse(tmp_path / f)
+    pages = list(tmp_path.rglob("*.html")); titles = []
+    for f in pages:
+        h = f.read_text(); titles.append(re.search("<title>(.*?)</title>", h)[1])
+        assert h.count("<h1") == 1, f
+        for j in re.findall(r'<script type="application/ld\+json">(.*?)</script>', h): json.loads(j)
+        for link in re.findall(r'(?:href|src)="(/[^"#]*)"', h):
+            target = tmp_path / link.removeprefix(build.BASE).lstrip("/")
+            assert (target / "index.html").exists() or target.is_file(), f"{f}: {link}"
+    assert len(titles) == len(set(titles))

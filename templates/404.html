@@ -1,0 +1,2 @@
+{% extends "base.html" %}{% from "_list.html" import row %}{% block title %}Page not found | {{ site.name }}{% endblock %}
+{% block main %}<div class="wrap list first"><h1>Page not found</h1><p class="dek">The address may be mistyped, or the page has moved. These are our latest stories.</p>{% for p in posts[:4] %}{{ row(p, site) }}{% endfor %}</div>{% endblock %}
