@@ -13,9 +13,12 @@ W, H = 1600, 1000
 plain = lambda s: " ".join(html.unescape(re.sub("<[^>]+>", " ", s or "")).split())
 
 def commons(q):
-    r = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=30, params={"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": 50,
-        "gsrsearch": f"{q} filetype:bitmap filew:>1400", "prop": "imageinfo", "iiprop": "url|size|extmetadata", "iiurlwidth": 1920}); r.raise_for_status()
-    if "query" not in r.json(): print("commons said", r.text[:300], file=sys.stderr)
+    for wait in (15, 40, 90, 0):  # Commons search is often "too busy" for a moment
+        r = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=30, params={"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": 50,
+            "gsrsearch": f"{q} filetype:bitmap filew:>1400", "prop": "imageinfo", "iiprop": "url|size|extmetadata", "iiurlwidth": 1920})
+        if r.ok and "error" not in r.json(): break
+        print("commons said", r.status_code, r.text[:120], file=sys.stderr); time.sleep(wait)
+    r.raise_for_status()
     for p in sorted(r.json().get("query", {}).get("pages", {}).values(), key=lambda p: p["index"]):
         i = p["imageinfo"][0]; m = {k: plain(v["value"]) for k, v in i.get("extmetadata", {}).items() if isinstance(v.get("value"), str)}
         yield {"title": p["title"].removeprefix("File:"), "author": m.get("Artist", ""), "license": m.get("LicenseShortName", ""), "license_url": m.get("LicenseUrl", ""),
