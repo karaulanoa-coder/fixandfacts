@@ -2,7 +2,7 @@
   "name": "Fix and Facts",
   "tagline": "Tech problems fixed and claims checked: outages, devices, AI tools, refunds and scams",
   "url": "https://fixandfacts.com",
-  "demo": true,
+  "demo": false,
   "sections": {
     "news": "News",
     "status": "Is it down?",
@@ -39,7 +39,7 @@
   "email": "",
   "owner": "",
   "analytics": {
-    "ga4": "",
+    "ga4": "G-Z0K01EZMVM",
     "cloudflare": ""
   },
   "verify": {
