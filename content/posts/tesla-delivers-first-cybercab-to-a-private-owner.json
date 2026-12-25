@@ -64,5 +64,12 @@
   "created": "2026-12-24T17:53:40+00:00",
   "published": "2026-12-25T10:26:54+00:00",
   "updated": "2026-12-25T10:26:54+00:00",
-  "reviewed_by": "Claude"
+  "reviewed_by": "Claude",
+  "photo": {
+    "alt": "Gold Tesla Cybercab with its door raised in a Tesla showroom, side view",
+    "author": "Dllu",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tesla_Cybercab_at_Santana_Row_side_view_dllu.jpg"
+  }
 }

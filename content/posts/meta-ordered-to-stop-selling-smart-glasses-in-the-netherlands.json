@@ -46,5 +46,12 @@
   "created": "2026-12-24T17:54:30+00:00",
   "published": "2026-12-25T10:26:54+00:00",
   "updated": "2026-12-25T10:26:54+00:00",
-  "reviewed_by": "Claude"
+  "reviewed_by": "Claude",
+  "photo": {
+    "alt": "Black Ray-Ban Meta smart glasses in front of their brown charging case",
+    "author": "CCadio",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg"
+  }
 }

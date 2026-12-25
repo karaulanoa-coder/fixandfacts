@@ -22,5 +22,12 @@
   "created": "2026-12-23T08:30:00+00:00",
   "published": "2026-12-23T08:30:00+00:00",
   "updated": "2026-12-23T08:30:00+00:00",
-  "reviewed_by": "Claude"
+  "reviewed_by": "Claude",
+  "photo": {
+    "alt": "Two Xbox One controllers beside a lit gaming keyboard and mouse",
+    "author": "Jean-Marc Trappler",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Xbox_One_gamepads,_gaming_keyboard_and_mouse.jpg"
+  }
 }

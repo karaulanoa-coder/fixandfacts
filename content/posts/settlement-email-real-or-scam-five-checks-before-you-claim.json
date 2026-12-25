@@ -22,5 +22,12 @@
   "created": "2026-12-23T07:10:00+00:00",
   "published": "2026-12-23T07:10:00+00:00",
   "updated": "2026-12-25T10:30:00+00:00",
-  "reviewed_by": "Claude"
+  "reviewed_by": "Claude",
+  "photo": {
+    "alt": "Man holding a phone in front of an open laptop on a wooden table",
+    "author": "Alejandro Escamilla",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Man_with_smartphone_and_laptop_(Unsplash).jpg"
+  }
 }

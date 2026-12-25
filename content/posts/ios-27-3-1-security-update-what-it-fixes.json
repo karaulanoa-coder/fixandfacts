@@ -42,5 +42,12 @@
   "created": "2026-12-23T21:21:35+00:00",
   "published": "2026-12-23T21:25:50+00:00",
   "updated": "2026-12-23T21:25:50+00:00",
-  "reviewed_by": "Claude"
+  "reviewed_by": "Claude",
+  "photo": {
+    "alt": "Two orange iPhone 17 Pro phones on display stands in an Apple store",
+    "author": "Ahmad Ali Karim",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:IPhone_17_launch_at_Apple_TRX_Malaysia_76.jpg"
+  }
 }

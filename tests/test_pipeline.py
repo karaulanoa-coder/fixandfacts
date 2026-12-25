@@ -86,3 +86,15 @@ def test_tech_politics_is_allowed_but_elections_are_not():
     f = lambda t: [{"title": t, "url": "https://a.com/1"}]
     assert collect.rank([], f("Senate questions SpaceX over Starlink limits in the war"), [])
     assert collect.rank([], f("Election ads flood YouTube"), []) == []
+
+def test_photo_covers_are_free_to_reuse_and_credited():
+    import photos
+    c = lambda lic, **k: {"license": lic, "w": 2000, "h": 1300, "author": "A"} | k
+    assert all(photos.usable(c(l)) for l in ["CC0", "Public domain", "CC BY 4.0", "CC BY-SA 3.0"])
+    assert not any(photos.usable(c(l)) for l in ["CC BY-NC 2.0", "CC BY-ND 4.0", "Fair use", ""]) and not photos.usable(c("CC BY 4.0", author=""))
+    for p in photos.load(photos.POSTS):
+        if p.get("photo"): assert (photos.IMAGES / f"{p['slug']}.jpg").exists() and p["photo"]["alt"] and p["photo"]["page"].startswith("https://"), p["slug"]
+
+def test_gate_catches_empty_headings_and_dead_links():
+    p = good(); p["body"] += "\n\n## Conclusion\n\nSee [this](/news/nothing-here/)."
+    bad = " ".join(gate.check(p, TEXTS)); assert "says nothing" in bad and "does not exist" in bad

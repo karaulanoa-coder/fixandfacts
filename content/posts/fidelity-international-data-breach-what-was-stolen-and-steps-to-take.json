@@ -60,5 +60,12 @@
   "created": "2026-12-24T12:39:00+00:00",
   "published": "2026-12-24T12:46:34+00:00",
   "updated": "2026-12-24T12:46:34+00:00",
-  "reviewed_by": "Claude"
+  "reviewed_by": "Claude",
+  "photo": {
+    "alt": "Blue Fidelity banners at the 25 Cannon Street office entrance in London",
+    "author": "Marek Ślusarczyk (Tupungato)",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:003_Fidelity_Investments_asset_management_and_financial_services_company_office_in_London,_UK.jpg"
+  }
 }

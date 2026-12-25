@@ -22,5 +22,12 @@
   "created": "2026-12-22T11:20:00+00:00",
   "published": "2026-12-22T11:20:00+00:00",
   "updated": "2026-12-25T10:30:00+00:00",
-  "reviewed_by": "Claude"
+  "reviewed_by": "Claude",
+  "photo": {
+    "alt": "Cell tower with antennas above treetops against a clear blue sky",
+    "author": "David Ratledge",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cellular_Telephone_Tower_-_Knoxville,_Tennessee_-_May_26,_2014.jpg"
+  }
 }
