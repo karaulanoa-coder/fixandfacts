@@ -1,0 +1,71 @@
+{
+  "title": "Roblox Texas settlement: who gets paid and what changes",
+  "description": "The $75 million goes to the state, not to families. Here are the new chat, Robux and parental control rules, with the dates they are due.",
+  "section": "news",
+  "body": "Roblox will pay Texas $75 million to settle a child safety lawsuit, but families won't get checks. The money goes to the state attorney general's office, and there is no claim form. What parents do get is a set of new rules on chat, Robux and notifications, phased in through 2028.\n\nAttorney General Ken Paxton announced the deal on December 23, 2026. Texas had sued in November 2025, accusing Roblox of misleading parents about how safe the platform is for kids. Roblox denies the allegations and admits no wrongdoing in the settlement.\n\n## Can parents file a claim?\n\nNo. The settlement has no refunds and no fund for players or parents. Roblox pays the state $15 million by February 3, 2027, then four more payments of the same size each September 1 through 2030.\n\nSo if a message offers you a share of the Roblox Texas money, treat it as a scam. These [five checks for settlement emails](/money/settlement-email-real-or-scam-five-checks-before-you-claim/) will help with any others you get.\n\nThe deal doesn't settle private lawsuits against Roblox. Those are separate cases.\n\n## What changes for kids, and when\n\n| Rule | Who it covers | Due |\n|---|---|---|\n| Age check before any chat; typing in a birthday isn't enough | Everyone | No separate date |\n| No chat with adults, except Trusted Friends and linked parents | Under 16 | No separate date |\n| No sending or receiving Robux without a parent's approval | Under 16 | No separate date |\n| Notifications silenced from 10 p.m. to 6 a.m. by default | Under 13 | When a judge signs |\n| Push and email notifications off by default | Under 16 | Starting in 2027 |\n| Parents can choose to keep all parental controls | Ages 13 to 15 | April 1, 2027 |\n| Parents can set daily limits and block certain hours | Under 16 | December 31, 2027 |\n\nThe copy posted on the attorney general's site has a blank line where the judge's signature goes. That matters because the five-year term for these rules starts on the day the court signs.\n\n## Is there a default screen time limit for under-13s?\n\nDon't count on it. The attorney general's announcement says Roblox must set default screen time limits for children under 13, and many news stories repeated that. The settlement itself doesn't contain such a limit. It describes time limits that parents set themselves, plus the nighttime notification rule.\n\nIn other words, if you want a cap on playing time, you need to switch it on.\n\n## How to set a Roblox time limit now\n\nYou don't have to wait for 2027. Roblox already has a daily limit, and you need a parent account linked to your child's to use it.\n\n1. Open **Settings** in your own Roblox account.\n2. Go to **Parental Controls** and pick your child's account if you have linked more than one.\n3. Find **Screen time** and select **Manage**.\n4. Choose a time under **Daily limit**.\n\nWhen the time runs out, Roblox locks your child out for the rest of the day.\n\n## Does it apply outside Texas?\n\nThat isn't clear. The settlement defines a user as anyone on the Roblox platform and doesn't limit most of the rules to Texas. It also doesn't promise them to the rest of the country. Roblox didn't immediately respond when TechCrunch asked about the deal.\n\nA federal case is still open. The Federal Trade Commission, joined by Pennsylvania and Utah, sued Roblox and CEO David Baszucki days earlier, calling its safety promises empty. Roblox says it disagrees with \"these flawed claims\" and points out that it already checks ages before users can chat.",
+  "facts": [
+    {
+      "claim": "$75 million paid to the state in five $15 million installments, first due February 3, 2027; no restitution; most rules last five years from the date the court signs",
+      "url": "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf",
+      "quote": "the date the Court signs this Judgment"
+    },
+    {
+      "claim": "Adults can't chat with under-16s unless they are Trusted Friends; linked parents are an exception",
+      "url": "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf",
+      "quote": "No Adult User may send Chat to, or receive Chat from, a U16 User unless the two are Trusted Friends"
+    },
+    {
+      "claim": "Time limits in the settlement are set by parents, due December 31, 2027",
+      "url": "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf",
+      "quote": "Roblox will allow linked parents to set daily time limits"
+    },
+    {
+      "claim": "The announcement describes default screen time limits for under-13s",
+      "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-secures-75-million-settlement-roblox-protect-children-online-exploitation",
+      "quote": "establish default screen time limits for children under 13"
+    },
+    {
+      "claim": "Roblox rejects the FTC's allegations",
+      "url": "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/",
+      "quote": "We disagree with these flawed claims"
+    }
+  ],
+  "added_value": "Reads the settlement itself: shows that families get no payout, that the widely reported default screen time limit is not in the document, lists due dates, and explains how to set a limit today.",
+  "slug": "roblox-texas-settlement",
+  "query": "roblox texas settlement",
+  "volume": 0,
+  "problems": [],
+  "sources": [
+    {
+      "url": "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf",
+      "title": "Texas v. Roblox settlement (PDF), Texas Attorney General"
+    },
+    {
+      "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-secures-75-million-settlement-roblox-protect-children-online-exploitation",
+      "title": "Settlement announcement, December 23, 2026, Texas Attorney General"
+    },
+    {
+      "url": "https://en.help.roblox.com/hc/en-us/articles/30428328969492-Managing-Screen-Time",
+      "title": "Managing Screen Time, Roblox Support"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit, TechCrunch"
+    },
+    {
+      "url": "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/",
+      "title": "Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton, Engadget"
+    }
+  ],
+  "created": "2026-12-25T17:50:04+00:00",
+  "photo": {
+    "alt": "Roblox sign outside the company's headquarters in San Mateo, California",
+    "author": "BrokenSegue",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Roblox_HQ_at_2850_South_Delaware_Street.jpg"
+  },
+  "published": "2026-12-26T03:25:38+00:00",
+  "updated": "2026-12-26T03:25:38+00:00",
+  "reviewed_by": "Claude"
+}
