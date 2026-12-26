@@ -1,53 +1,5 @@
 [
   {
-    "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-    "score": 4,
-    "volume": 0,
-    "domains": 2,
-    "sources": [
-      {
-        "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-        "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
-      },
-      {
-        "title": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
-        "url": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/"
-      }
-    ]
-  },
-  {
-    "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-    "score": 4,
-    "volume": 0,
-    "domains": 2,
-    "sources": [
-      {
-        "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-        "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
-      },
-      {
-        "title": "Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton",
-        "url": "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/"
-      }
-    ]
-  },
-  {
-    "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-    "score": 4,
-    "volume": 0,
-    "domains": 2,
-    "sources": [
-      {
-        "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-        "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
-      },
-      {
-        "title": "Dutch Court Halts Sales of Meta Ray-Ban and Oakley Glasses",
-        "url": "https://www.macrumors.com/2026/12/24/dutch-court-halts-sales-meta-ray-ban-oakley/"
-      }
-    ]
-  },
-  {
     "title": "5 ways Apple's accessibility features have updated with iOS 27",
     "score": 4,
     "volume": 0,
@@ -56,6 +8,18 @@
       {
         "title": "5 ways Apple's accessibility features have updated with iOS 27",
         "url": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/"
+      }
+    ]
+  },
+  {
+    "title": "Got a New iPhone? How to Get Free Temporary iCloud Storage",
+    "score": 4,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "Got a New iPhone? How to Get Free Temporary iCloud Storage",
+        "url": "https://www.macrumors.com/2026/12/25/how-to-get-free-icloud-storage/"
       }
     ]
   },
@@ -96,18 +60,6 @@
     ]
   },
   {
-    "title": "How to Keep Christmas Songs Out of Your Apple Music Replay",
-    "score": 4,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "How to Keep Christmas Songs Out of Your Apple Music Replay",
-        "url": "https://www.macrumors.com/2026/12/24/keep-christmas-songs-out-of-replay/"
-      }
-    ]
-  },
-  {
     "title": "What new Google Messages features are rolling out [December 2026]",
     "score": 4,
     "volume": 0,
@@ -132,14 +84,14 @@
     ]
   },
   {
-    "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+    "title": "2026 was the year AI pace-quitting became a thing",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+        "title": "2026 was the year AI pace-quitting became a thing",
+        "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
       }
     ]
   },
@@ -164,18 +116,6 @@
       {
         "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
         "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/"
-      }
-    ]
-  },
-  {
-    "title": "Popular to-do app Things now works with ChatGPT and Claude",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "Popular to-do app Things now works with ChatGPT and Claude",
-        "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
       }
     ]
   },
@@ -216,30 +156,6 @@
     ]
   },
   {
-    "title": "Tesla makes its first Cybercab delivery to an external customer",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "Tesla makes its first Cybercab delivery to an external customer",
-        "url": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/"
-      }
-    ]
-  },
-  {
-    "title": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
-        "url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/"
-      }
-    ]
-  },
-  {
     "title": "Got an Apple Gift Card for Christmas? Here Are 10 Ways to Spend Around $50",
     "score": 2,
     "volume": 0,
@@ -248,6 +164,10 @@
       {
         "title": "Got an Apple Gift Card for Christmas? Here Are 10 Ways to Spend Around $50",
         "url": "https://www.macrumors.com/2026/12/25/got-an-apple-gift-card-for-christmas-here-are-10-ways-to-spend-around-50/"
+      },
+      {
+        "title": "Here's What MacRumors Readers Got for Christmas 25 Years Ago",
+        "url": "https://www.macrumors.com/2026/12/25/what-readers-got-for-christmas-25-years-ago/"
       }
     ]
   },
@@ -288,86 +208,50 @@
     ]
   },
   {
-    "title": "Walmart to Complete Apple Pay Rollout by Early 2027",
+    "title": "Android Auto workaround brings the YouTube app to more cars [Gallery]",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Walmart to Complete Apple Pay Rollout by Early 2027",
-        "url": "https://www.macrumors.com/2026/12/24/walmart-apple-pay-rollout-by-early-2027/"
+        "title": "Android Auto workaround brings the YouTube app to more cars [Gallery]",
+        "url": "https://9to5google.com/2026/12/25/android-auto-youtube-app-workaround/"
       }
     ]
   },
   {
-    "title": "WhatsApp Rolls Out Quantum-Resistant Encryption",
+    "title": "You install or try these apps on your new Android smartphone",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "WhatsApp Rolls Out Quantum-Resistant Encryption",
-        "url": "https://www.macrumors.com/2026/12/24/whatsapp-rolls-out-quantum-resistant-encryption/"
+        "title": "You install or try these apps on your new Android smartphone",
+        "url": "https://9to5google.com/2026/12/25/android-apps-new-smartphone/"
       }
     ]
   },
   {
-    "title": "Apple Issued Weather Forecasts in Japan Without a License",
+    "title": "Google Antigravity resets Gemini quota as holiday surprise",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Apple Issued Weather Forecasts in Japan Without a License",
-        "url": "https://www.macrumors.com/2026/12/24/apple-weather-forecasts-in-japan-without-license/"
+        "title": "Google Antigravity resets Gemini quota as holiday surprise",
+        "url": "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/"
       }
     ]
   },
   {
-    "title": "OLED Displays for 11-Inch iPad Air Reportedly Enter Mass Production",
+    "title": "Nothing officially teases cheaper Phone (4c), says it ‘won’t be for everyone’",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "OLED Displays for 11-Inch iPad Air Reportedly Enter Mass Production",
-        "url": "https://www.macrumors.com/2026/12/24/oled-displays-for-ipad-air-enter-production/"
-      }
-    ]
-  },
-  {
-    "title": "Track Santa's Journey From the North Pole Using Google's Santa Tracker",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "Track Santa's Journey From the North Pole Using Google's Santa Tracker",
-        "url": "https://www.macrumors.com/2026/12/24/track-santa-journey-google-santa-tracker/"
-      }
-    ]
-  },
-  {
-    "title": "New Leak Shows iPhone 18, 18e, and Air 2 Designs Side-by-Side",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "New Leak Shows iPhone 18, 18e, and Air 2 Designs Side-by-Side",
-        "url": "https://www.macrumors.com/2026/12/24/leak-shows-iphone-18-18e-and-air-2-designs/"
-      }
-    ]
-  },
-  {
-    "title": "OpenAI to End ChatGPT and Codex Support for Intel Macs on January 15",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "OpenAI to End ChatGPT and Codex Support for Intel Macs on January 15",
-        "url": "https://www.macrumors.com/2026/12/24/openai-to-end-chatgpt-and-codex-support-for-intel-macs-on-january-15/"
+        "title": "Nothing officially teases cheaper Phone (4c), says it ‘won’t be for everyone’",
+        "url": "https://9to5google.com/2026/12/24/nothing-phone-4c-official-teaser-date/"
       }
     ]
   }
