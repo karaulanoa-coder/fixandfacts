@@ -1,13 +1,77 @@
 [
   {
-    "title": "5 ways Apple's accessibility features have updated with iOS 27",
+    "title": "The 5 coolest new iOS 27 features that came out in 2026",
+    "score": 6,
+    "volume": 0,
+    "domains": 2,
+    "sources": [
+      {
+        "title": "The 5 coolest new iOS 27 features that came out in 2026",
+        "url": "https://www.engadget.com/2352725/ios-27-coolest-new-features-released-in-2026/"
+      },
+      {
+        "title": "Top Stories: New Things in iOS 27.3, Apple's 2026 Product of the Year, and More",
+        "url": "https://www.macrumors.com/2026/12/26/top-stories-new-things-ios-27-3/"
+      }
+    ]
+  },
+  {
+    "title": "How to block apps from using mobile data on your Android phone",
     "score": 4,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "5 ways Apple's accessibility features have updated with iOS 27",
-        "url": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/"
+        "title": "How to block apps from using mobile data on your Android phone",
+        "url": "https://www.engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone/"
+      }
+    ]
+  },
+  {
+    "title": "Apple will let you customize its products — here's how to do it",
+    "score": 4,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "Apple will let you customize its products — here's how to do it",
+        "url": "https://www.engadget.com/2352898/apple-product-customization-guide/"
+      }
+    ]
+  },
+  {
+    "title": "These older iPad models are less likely to update in 2027",
+    "score": 4,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "These older iPad models are less likely to update in 2027",
+        "url": "https://www.engadget.com/2352682/older-ipad-models-less-likely-update-2027/"
+      }
+    ]
+  },
+  {
+    "title": "Apple Watch Ultra 3 Drops to $499 at Best Buy, New All-Time Low",
+    "score": 4,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "Apple Watch Ultra 3 Drops to $499 at Best Buy, New All-Time Low",
+        "url": "https://www.macrumors.com/2026/12/26/apple-watch-ultra-3-499/"
+      }
+    ]
+  },
+  {
+    "title": "How to Collect Christmas Photos From iPhone and Android Users",
+    "score": 4,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "How to Collect Christmas Photos From iPhone and Android Users",
+        "url": "https://www.macrumors.com/2026/12/26/how-to-collect-christmas-photos-from-iphone-and-android-users/"
       }
     ]
   },
@@ -24,62 +88,26 @@
     ]
   },
   {
-    "title": "How to Send an iPhone App as a Last-Minute Christmas Gift",
-    "score": 4,
+    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "How to Send an iPhone App as a Last-Minute Christmas Gift",
-        "url": "https://www.macrumors.com/2026/12/24/how-to-send-an-iphone-app-as-a-last-minute-christmas-gift/"
+        "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
       }
     ]
   },
   {
-    "title": "How to Add Medical Records and Lab Results to Apple Health",
-    "score": 4,
+    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "How to Add Medical Records and Lab Results to Apple Health",
-        "url": "https://www.macrumors.com/how-to/apple-health-medical-records/"
-      }
-    ]
-  },
-  {
-    "title": "How to Record a Karaoke Video on Your iPhone",
-    "score": 4,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "How to Record a Karaoke Video on Your iPhone",
-        "url": "https://www.macrumors.com/how-to/record-karaoke-video-iphone/"
-      }
-    ]
-  },
-  {
-    "title": "What new Google Messages features are rolling out [December 2026]",
-    "score": 4,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "What new Google Messages features are rolling out [December 2026]",
-        "url": "https://9to5google.com/2026/12/24/new-google-messages-features/"
-      }
-    ]
-  },
-  {
-    "title": "Pebble smartwatch reboot gets a major update with ‘Find My Phone,’ dark mode, more",
-    "score": 4,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "Pebble smartwatch reboot gets a major update with ‘Find My Phone,’ dark mode, more",
-        "url": "https://9to5google.com/2026/12/24/pebble-smartwatch-major-update/"
+        "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+        "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
       }
     ]
   },
@@ -96,114 +124,110 @@
     ]
   },
   {
-    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "title": "The QR code iPhone and Android feature most people probably overlook",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-        "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+        "title": "The QR code iPhone and Android feature most people probably overlook",
+        "url": "https://www.engadget.com/2353159/wifi-sharing-qr-code-feature-android-iphone/"
       }
     ]
   },
   {
-    "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+    "title": "3 things to consider when buying a new Samsung phone",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-        "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/"
+        "title": "3 things to consider when buying a new Samsung phone",
+        "url": "https://www.engadget.com/2352901/new-samsung-phone-things-to-consider-when-buying/"
       }
     ]
   },
   {
-    "title": "Common reasons your iPhone battery can drain while charging",
+    "title": "The reason why your PlayStation 5 has so many firmware updates",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Common reasons your iPhone battery can drain while charging",
-        "url": "https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons/"
+        "title": "The reason why your PlayStation 5 has so many firmware updates",
+        "url": "https://www.engadget.com/2352744/playstation-5-firmware-updates-reason-why-so-many/"
       }
     ]
   },
   {
-    "title": "4 new Tesla models making their debut in 2027",
+    "title": "Microsoft Edge has a built-in feature that can read your articles out loud",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "4 new Tesla models making their debut in 2027",
-        "url": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/"
+        "title": "Microsoft Edge has a built-in feature that can read your articles out loud",
+        "url": "https://www.engadget.com/2352669/microsoft-edge-built-in-feature-read-articles-out-loud/"
       }
     ]
   },
   {
-    "title": "Samsung's new mobile chief says he will put existing Galaxy users first",
+    "title": "5 Safari alternatives for those looking to ditch Apple's web browser",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Samsung's new mobile chief says he will put existing Galaxy users first",
-        "url": "https://www.engadget.com/2355975/samsung-mobile-chief-put-existing-galaxy-users-first/"
+        "title": "5 Safari alternatives for those looking to ditch Apple's web browser",
+        "url": "https://www.engadget.com/2354313/safari-alternatives-ditch-apple-browser/"
       }
     ]
   },
   {
-    "title": "Got an Apple Gift Card for Christmas? Here Are 10 Ways to Spend Around $50",
+    "title": "Don't Want That Apple Gift? You Have Until January 8 to Return It",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Got an Apple Gift Card for Christmas? Here Are 10 Ways to Spend Around $50",
-        "url": "https://www.macrumors.com/2026/12/25/got-an-apple-gift-card-for-christmas-here-are-10-ways-to-spend-around-50/"
-      },
-      {
-        "title": "Here's What MacRumors Readers Got for Christmas 25 Years Ago",
-        "url": "https://www.macrumors.com/2026/12/25/what-readers-got-for-christmas-25-years-ago/"
+        "title": "Don't Want That Apple Gift? You Have Until January 8 to Return It",
+        "url": "https://www.macrumors.com/2026/12/25/apple-gift-return-january-8/"
       }
     ]
   },
   {
-    "title": "Apple TV Quietly Cancels 8 Shows, Including Sugar and Dark Matter",
+    "title": "Galaxy S27 Ultra leak hints at iPhone 18 Pro-like colors, February launch [Gallery]",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Apple TV Quietly Cancels 8 Shows, Including Sugar and Dark Matter",
-        "url": "https://www.macrumors.com/2026/12/24/apple-tv-cancels-8-shows/"
+        "title": "Galaxy S27 Ultra leak hints at iPhone 18 Pro-like colors, February launch [Gallery]",
+        "url": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak/"
       }
     ]
   },
   {
-    "title": "Apple Says 'Quitting is Comfortable' in New Apple Watch Ad",
+    "title": "Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale [Ends Sunday]",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Apple Says 'Quitting is Comfortable' in New Apple Watch Ad",
-        "url": "https://www.macrumors.com/2026/12/24/apple-watch-ad-quitting-is-comfortable/"
+        "title": "Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale [Ends Sunday]",
+        "url": "https://9to5google.com/2026/12/26/google-store-pixel-11-holiday/"
       }
     ]
   },
   {
-    "title": "Remember Apple's Christmas '12 Days of Gifts'?",
+    "title": "You should 100% change these Android settings right now [Video]",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Remember Apple's Christmas '12 Days of Gifts'?",
-        "url": "https://www.macrumors.com/2026/12/24/remember-apple-12-days-of-gifts/"
+        "title": "You should 100% change these Android settings right now [Video]",
+        "url": "https://9to5google.com/2026/12/26/you-should-100-change-these-android-settings-right-now-video/"
       }
     ]
   },
@@ -216,42 +240,6 @@
       {
         "title": "Android Auto workaround brings the YouTube app to more cars [Gallery]",
         "url": "https://9to5google.com/2026/12/25/android-auto-youtube-app-workaround/"
-      }
-    ]
-  },
-  {
-    "title": "You install or try these apps on your new Android smartphone",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "You install or try these apps on your new Android smartphone",
-        "url": "https://9to5google.com/2026/12/25/android-apps-new-smartphone/"
-      }
-    ]
-  },
-  {
-    "title": "Google Antigravity resets Gemini quota as holiday surprise",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "Google Antigravity resets Gemini quota as holiday surprise",
-        "url": "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/"
-      }
-    ]
-  },
-  {
-    "title": "Nothing officially teases cheaper Phone (4c), says it ‘won’t be for everyone’",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "Nothing officially teases cheaper Phone (4c), says it ‘won’t be for everyone’",
-        "url": "https://9to5google.com/2026/12/24/nothing-phone-4c-official-teaser-date/"
       }
     ]
   }

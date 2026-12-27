@@ -1,0 +1,55 @@
+{
+  "title": "5 Coolest New iOS 27 Features from 2026",
+  "description": "Discover top iOS 27 additions including one-tap clipboard pastes, custom Wallet cards, AI Shortcuts, and Siri AI search tools.",
+  "section": "news",
+  "body": "The 5 coolest new iOS 27 features that came out in 2026 give your iPhone smarter shortcuts and practical everyday upgrades. Apple introduced one-tap clipboard pasting, custom Wallet card creation, AI-built automations, enhanced Siri AI queries, and a refreshed Health app in iOS 27.3. While basic features run on models as old as the iPhone 11, hardware requirements limit the rest to newer devices.\n\n## Quick pasting and custom Wallet cards\n\nAfter copying text or images in one app and opening a text box in another, iOS 27 displays a Paste From button above the keyboard. Tapping this button drops in your saved text, photos, or web links instantly without forcing you to hold down your finger for a menu. Engadget notes that Android's Gboard has offered quick clipboard pastes for years alongside multi-item history, whereas Apple only keeps your most recent copied item.\n\nWallet also supports homemade digital cards for local gym passes or library barcodes. Here is how you set one up:\n\n1. Open the Wallet app on your iPhone and tap the plus sign.\n2. Choose Create a Pass from the menu options.\n3. Point your camera at a physical barcode if you have an Apple Intelligence phone, or type the pass details manually on older hardware.\n\nThese digital cards display a copy of your barcode or QR code for store scanners. However, they don't replace physical cards that rely on contactless tap-to-pay tech.\n\n## Siri AI updates and automated Shortcuts\n\nApple built Siri AI to dig through your personal data for clear answers instead of giving basic web links. You can ask it to scan your text messages to recall a specific diner you visited or pull up precise live tracks on Apple Music. Engadget points out that Siri AI is still labeled as a beta feature, so it can occasionally fail or take time to answer. You'll need at least an iPhone 15 Pro to use Siri AI, and Apple caps daily queries unless you pay for an iCloud+ plan.\n\nThe Shortcuts app uses Apple Intelligence to create automations from plain text descriptions. Instead of configuring complex logic steps yourself, you type out what you want your phone to do, like turning on Always-On Display during charging and turning it off when unplugged. The app writes the automation steps automatically, and you can edit them manually if the result needs tweaking.\n\n## New Health app tracking in iOS 27.3\n\nApple released iOS 27.3 on December 14, 2026, bringing a major redesign to the Health app. A new Insights section explains your sleep and fitness trends with clear breakdowns rather than raw charts. Another tool called the Longevity tab estimates your Health Age by comparing your body metrics against your actual age, offering tips like taking extra daily steps to stay fit.\n\nHardware limits vary across these updates. Base iOS 27 software works on phones going back to the iPhone 11, but automatic card scanning and Siri AI need Apple Intelligence devices. Additionally, features like readiness scoring require modern watches such as the Apple Watch Series 12 or Ultra 4. If you recently updated your phone, check out the [iOS 27.3.1 security update](/devices/ios-27-3-1-security-update-what-it-fixes/) to patch recent system flaws.",
+  "facts": [
+    {
+      "claim": "iOS 27 displays a dedicated Paste From button above the keyboard when copying content across apps.",
+      "url": "https://www.engadget.com/2352725/ios-27-coolest-new-features-released-in-2026/",
+      "quote": "shows a Paste From button above the keyboard"
+    },
+    {
+      "claim": "Users can scan a physical card to generate a pass automatically on Apple Intelligence devices.",
+      "url": "https://www.engadget.com/2352725/ios-27-coolest-new-features-released-in-2026/",
+      "quote": "scan a card with the camera and it will automatically generate a pass"
+    },
+    {
+      "claim": "The Shortcuts app can build automations using Apple Intelligence prompts.",
+      "url": "https://www.engadget.com/2352725/ios-27-coolest-new-features-released-in-2026/",
+      "quote": "Shortcuts app now uses Apple Intelligence to generate new shortcuts based on your prompts"
+    },
+    {
+      "claim": "Siri AI features require an iPhone 15 Pro or later.",
+      "url": "https://www.engadget.com/2352725/ios-27-coolest-new-features-released-in-2026/",
+      "quote": "requires an iPhone 15 Pro or later"
+    },
+    {
+      "claim": "Apple launched iOS 27.3 on December 14, 2026.",
+      "url": "https://www.macrumors.com/2026/12/26/top-stories-new-things-ios-27-3/",
+      "quote": "Apple released iOS 27.3 on December 14, 2026"
+    }
+  ],
+  "added_value": "This guide provides step-by-step instructions for creating digital Wallet passes and clarifies hardware requirements across iPhone and Apple Watch models.",
+  "photo_queries": [
+    "Apple iPhone on desk",
+    "Apple Watch health tracking"
+  ],
+  "slug": "5-coolest-new-ios-27-features-from-2026",
+  "query": "The 5 coolest new iOS 27 features that came out in 2026",
+  "volume": 0,
+  "problems": [
+    "copies 12+ words in a row from a source"
+  ],
+  "sources": [
+    {
+      "url": "https://www.engadget.com/2352725/ios-27-coolest-new-features-released-in-2026/",
+      "title": "The 5 coolest new iOS 27 features that came out in 2026"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/26/top-stories-new-things-ios-27-3/",
+      "title": "Top Stories: New Things in iOS 27.3, Apple's 2026 Product of the Year, and More"
+    }
+  ],
+  "created": "2026-12-27T03:39:14+00:00"
+}
