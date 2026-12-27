@@ -54,7 +54,9 @@ def ask(prompt, rounds=2):
     for n in range(rounds):
         if n: time.sleep(65)
         for m in models():
-            r = requests.post(f"{API}models/{m}:generateContent", headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]}, timeout=180, json=body)
+            try: r = requests.post(f"{API}models/{m}:generateContent", headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]}, timeout=180, json=body)
+            except (requests.Timeout, requests.ConnectionError) as e:  # an overloaded model can hang: try the next one
+                last = f"{m} {type(e).__name__}"; print(last, file=sys.stderr); continue
             if r.ok:
                 print("model", m)
                 return json.loads("".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"]))
