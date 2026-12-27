@@ -1,0 +1,112 @@
+{
+  "title": "iOS 27 features by iPhone model: what yours can do",
+  "description": "Siri AI and the new Health app need an iPhone 15 Pro or newer. See what still works on an iPhone 11 or a standard iPhone 15, and how to use it.",
+  "section": "devices",
+  "body": "iOS 27 runs on the iPhone 11 and newer, but its biggest features don't. Siri AI, the redesigned Health app and shortcuts built from a plain description need an iPhone 15 Pro, iPhone 15 Pro Max, or any iPhone 16 or later. Older phones still get the one-tap paste button and homemade Wallet passes.\n\nThe easy mistake is the iPhone 15. The standard 15 and 15 Plus came out alongside the Pro models, but they don't support Apple Intelligence, which these features rely on.\n\n## Which iOS 27 features work on your iPhone?\n\n| Feature | iPhone 11 to iPhone 15 Plus | iPhone 15 Pro, iPhone 16 and later |\n|---|---|---|\n| One-tap paste above the keyboard | Yes | Yes |\n| Wallet pass you fill in yourself | Yes | Yes |\n| Wallet pass made from a photo of a card | No | Yes |\n| Shortcuts built from a description | No | Yes |\n| Siri AI (beta) | No | Yes, with daily limits |\n| Redesigned Health app (iOS 27.3) | No, the old app stays | Yes |\n\nThe iPhone SE belongs in the first group. iOS 27 supports the second generation and later.\n\n## Two new features that work on older iPhones\n\n**One-tap paste.** Copy text, a link or a photo, then tap a text box in another app. A button with a preview of what you copied appears above the keyboard. Tap it and you're done, with no holding your finger down and waiting for a menu. There is nothing to switch on.\n\n**Your own Wallet passes.** This is handy for a gym or library card that has a barcode but no app:\n\n1. Open Wallet and tap the plus button.\n2. Tap **Create a Pass**, then **Create Pass Manually**.\n3. Pick a template and fill in the fields.\n4. Tap the code box and point the camera at the barcode or QR code on your card.\n5. Tap the checkmark to save.\n\nKeep other barcodes out of the frame, because Wallet grabs the first one it sees. Skip this for codes that change from time to time, too: Apple warns that the saved copy will expire.\n\n## What you get with an iPhone 15 Pro or later\n\n**Siri AI** can search your messages, photos and files and act inside apps. To get it, open **Settings**, then **Siri**, then **Try Siri AI (Beta)**. You might land on a waitlist when demand is high. It isn't available on iPhones in the EU or in mainland China.\n\nThere's a daily cap as well. Apple doesn't publish the number, but according to 9to5Mac, timers, alarms and other basic requests keep working after you hit it. Paying for iCloud+ raises the cap only from the 200 GB plan up, which costs $2.99 a month in the US. The $0.99 plan leaves you with the standard limit.\n\n**Shortcuts** can now build an automation from a sentence such as \"save this article's summary to Notes.\" Check the result before you rely on it. When Engadget asked for a shortcut that turns the phone off below 20 percent battery, it got one that only locked the screen.\n\n## Health Age also needs a recent Apple Watch\n\nThe new Health app arrived with iOS 27.3 on December 14, 2026. Its headline number, Health Age, compares how your body is doing with your actual age, and an iPhone alone can't produce it. Apple asks for at least seven days of wearing an Apple Watch with watchOS 27.3.\n\nApple's instructions say Series 6 or later, which is misleading. watchOS 27 doesn't install on anything older than the Series 9, the Ultra 2 or the SE 3, so a Series 6, 7 or 8 won't do.\n\n## Should you still update an older iPhone?\n\nYes, for security if nothing else. The [iOS 27.3.1 update](/devices/ios-27-3-1-security-update-what-it-fixes/) covers the iPhone 11 and later, and fixes a flaw that may have been used in real attacks.\n\nNot sure which iPhone you have? Open **Settings**, then **General**, then **About**, and look at **Model Name**.",
+  "facts": [
+    {
+      "claim": "Apple Intelligence on iOS 27 needs an iPhone 15 Pro, 15 Pro Max, or iPhone 16 or later",
+      "url": "https://support.apple.com/guide/iphone/create-passes-el8l5r9jnhyv/ios",
+      "quote": "or iPhone 16 model or later"
+    },
+    {
+      "claim": "Wallet passes can be created manually from a template",
+      "url": "https://support.apple.com/guide/iphone/create-passes-el8l5r9jnhyv/ios",
+      "quote": "Tap Create Pass Manually, then choose a template"
+    },
+    {
+      "claim": "A manual pass does not need Visual Intelligence",
+      "url": "https://www.idropnews.com/news/ios-27-beta-custom-apple-wallet-passes/265083/",
+      "quote": "Visual Intelligence isn't required to create a custom pass"
+    },
+    {
+      "claim": "The paste suggestion is on for any iPhone updated to iOS 27",
+      "url": "https://www.tomsguide.com/phones/the-new-iphone-feature-in-ios-27-im-using-every-single-day-and-where-to-find-it",
+      "quote": "enabled automatically across iOS 27"
+    },
+    {
+      "claim": "Siri AI may put users on a waitlist",
+      "url": "https://support.apple.com/en-us/127893",
+      "quote": "you might be added to a waitlist first"
+    },
+    {
+      "claim": "Health Age needs a supported iPhone, an Apple Watch with watchOS 27.3 and seven days of wear",
+      "url": "https://support.apple.com/en-us/149530",
+      "quote": "An Apple Watch Series 6 or later with watchOS 27.3"
+    }
+  ],
+  "added_value": "Sorts the new iOS 27 features by iPhone model in one table, flags the standard iPhone 15 trap, and points out that Apple's Series 6 requirement for Health Age conflicts with watchOS 27 compatibility.",
+  "photo_queries": [
+    "Apple iPhone on desk",
+    "Apple Watch health tracking"
+  ],
+  "slug": "ios-27-features-by-iphone-model",
+  "query": "ios 27 features by iphone model",
+  "volume": 0,
+  "problems": [],
+  "sources": [
+    {
+      "url": "https://www.apple.com/os/ios/",
+      "title": "iOS 27 and supported iPhones, Apple"
+    },
+    {
+      "url": "https://support.apple.com/guide/iphone/create-passes-el8l5r9jnhyv/ios",
+      "title": "Create passes in Wallet on iPhone, Apple Support"
+    },
+    {
+      "url": "https://support.apple.com/en-us/127821",
+      "title": "Create a pass using Siri Mode in Apple Wallet, Apple Support"
+    },
+    {
+      "url": "https://support.apple.com/en-us/127893",
+      "title": "How to get Siri AI, Apple Support"
+    },
+    {
+      "url": "https://support.apple.com/en-us/149530",
+      "title": "View your Health Age in the Health app, Apple Support"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/14/ios-27-3-release-notes/",
+      "title": "iOS 27.3 release notes, MacRumors"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/06/08/watchos-27-drops-support-for-apple-watch-series-9-ultra-se-2/",
+      "title": "watchOS 27 supported models, MacRumors"
+    },
+    {
+      "url": "https://www.switchingtomac.com/ios-27-3-redesigned-apple-health-app-requires-ai-compatible-iphone/",
+      "title": "Redesigned Health app requires AI-compatible iPhone, Switching to Mac"
+    },
+    {
+      "url": "https://9to5mac.com/2026/11/16/apple-intelligence-siri-ai-usage-limits/",
+      "title": "Apple Intelligence and Siri AI usage limits, 9to5Mac"
+    },
+    {
+      "url": "https://appleinsider.com/articles/26/06/09/how-apple-wallets-create-a-pass-works-in-ios-27",
+      "title": "How Apple Wallet's Create a Pass works, AppleInsider"
+    },
+    {
+      "url": "https://www.idropnews.com/news/ios-27-beta-custom-apple-wallet-passes/265083/",
+      "title": "Hands-on with custom Wallet passes, iDrop News"
+    },
+    {
+      "url": "https://www.tomsguide.com/phones/the-new-iphone-feature-in-ios-27-im-using-every-single-day-and-where-to-find-it",
+      "title": "The new iOS 27 paste shortcut, Tom's Guide"
+    },
+    {
+      "url": "https://engadget.com/2283983/how-to-create-iphone-shortcuts-with-apple-intelligence-and-why-you-should/",
+      "title": "How to create iPhone shortcuts with Apple Intelligence, Engadget"
+    }
+  ],
+  "created": "2026-12-27T03:39:14+00:00",
+  "photo": {
+    "alt": "Front and back of the iPhone 15 Pro and iPhone 15 Pro Max laid out in a row",
+    "author": "Ka Kit Pang",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:IPhone_Pro_(Max).jpg"
+  },
+  "published": "2026-12-27T03:50:49+00:00",
+  "updated": "2026-12-27T03:50:49+00:00",
+  "reviewed_by": "Claude"
+}
