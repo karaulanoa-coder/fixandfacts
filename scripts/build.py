@@ -33,7 +33,7 @@ def crumbs(*items): return {"@type": "BreadcrumbList", "itemListElement": [{"@ty
 def picture(p):
     if not p.get("photo"): return [URL + p["image"]]
     f = p["photo"]
-    return [{"@type": "ImageObject", "url": f"{URL}{f['src']}-1600.jpg", "width": 1600, "height": 1000, "caption": f["alt"], "creditText": f["author"], "creator": {"@type": "Person", "name": f["author"]},
+    return [{"@type": "ImageObject", "url": f"{URL}{f['src']}-1600.jpg", "width": 1600, "height": 1000, "caption": f["alt"], "creditText": f["author"], "copyrightNotice": f"{f['author']}, no rights reserved ({f['license']})" if f["license"].startswith(("CC0", "Public domain")) else f"© {f['author']}, {f['license']}", "creator": {"@type": "Person", "name": f["author"]},
              "acquireLicensePage": f["page"]} | ({"license": f["license_url"]} if f["license_url"] else {}), URL + p["image"]]
 
 def main():
