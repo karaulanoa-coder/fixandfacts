@@ -1,0 +1,84 @@
+{
+  "title": "Gemini cryptography limits: what Google now blocks",
+  "description": "Google's Carbon and Neon models now refuse to help break encryption. See what still works for coders and students, and whether your data is at risk.",
+  "section": "ai",
+  "body": "Google has started blocking its newest Gemini models, Carbon and Neon, from helping anyone break widely used encryption. Ordinary security work is still allowed, from fixing code to studying for a cryptography exam. If you only use Gemini for email and trip planning, you're unlikely to notice.\n\nGoogle DeepMind announced the change on December 27. It's the latest fallout from a tense month in which AI models turned up real weaknesses in the math that protects parts of the internet.\n\n## What will Gemini refuse to do?\n\nGoogle lists three kinds of requests:\n\n- breaking encryption schemes that are in wide use;\n- weakening the \"hardness assumptions\" behind them, meaning the math problems that keep encryption safe because nobody can solve them fast enough;\n- narrowing the gap between complexity classes, the categories that separate easy problems from hard ones, in ways that affect cryptography.\n\nThat last one is abstract, but it's where a theoretical math result could turn into a practical attack.\n\n## What can coders and students still ask?\n\n| Request | Gemini Carbon and Neon |\n|---|---|\n| Move an app to post-quantum encryption | Allowed |\n| Secure software with a cryptographic library | Allowed |\n| Run a security review | Allowed |\n| Learn how textbook code-breaking works | Allowed |\n| Write or check a mathematical proof | Allowed |\n| Find a new way to break a widely used cipher | Blocked |\n\nExpect some mistakes at the edges. Google admits that filters like these \"can occasionally produce unnecessary refusals\" and says it's working to cut them down. It hasn't published a refusal rate, only that it expects to affect \"a limited number of very specific requests.\"\n\nIf a legitimate question gets turned away, spell out the defensive goal, such as replacing an outdated cipher in your own app. That's our suggestion, not a fix Google promises.\n\n## Does this affect the free version of Gemini?\n\nGoogle names only Carbon and Neon. According to its plan guide, free accounts chat through Auto, which switches between the Hydrogen model and a lighter one. Choosing Neon yourself takes a Google AI Pro or Ultra plan. Google hasn't said whether Hydrogen will get the same limits.\n\nThe written rules are lagging behind the filters. Google says it \"will be updating\" its Generative AI Prohibited Use Policy to ban this use by name. A new version of that policy takes effect on January 5, 2027, but the preview we checked on December 28 doesn't mention cryptography yet.\n\n## How do Claude and ChatGPT handle it?\n\nAnthropic moved first. Since December 8, its rules have barred people from using Claude to develop new ways of breaking widely used cryptography. The limits cover Opus 5.5, Fable 5.2 and Mythos 5.2, and even customers vetted for security work don't get an exemption. Anthropic expects them to touch less than 0.006% of Opus sessions, and warns that some honest work in number theory may get caught.\n\nOpenAI said in a joint statement with Anthropic on December 5 that it was adding safeguards against new attacks too. That statement doesn't spell out which ChatGPT requests are refused.\n\n## Is your encrypted data at risk?\n\nNot right now, according to the people who have seen the findings. The White House cyber office, the NSA and CISA said on December 2 that the advances don't pose an immediate and widespread threat. OpenAI and Anthropic, whose researchers found the weaknesses, say the same. They also say the newer post-quantum standards approved by the US agency NIST aren't affected.\n\nWhat they haven't said is which encryption is weaker than we thought. Neither the government nor the two companies has published the details.\n\nThe repair job falls mostly on companies, which are being pushed to switch to those newer standards sooner. None of the statements asks the public to change passwords or drop an app. The useful habit is a familiar one: install updates promptly, since that's how new encryption and [urgent iPhone security fixes](/devices/ios-27-3-1-security-update-what-it-fixes/) reach your devices.",
+  "facts": [
+    {
+      "claim": "Google has begun rolling out safeguards on Carbon and Neon.",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "quote": "started rolling out"
+    },
+    {
+      "claim": "Google expects few requests to be affected.",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "quote": "a limited number of very specific requests"
+    },
+    {
+      "claim": "Google admits the guardrails may refuse legitimate requests.",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "quote": "can occasionally produce unnecessary refusals"
+    },
+    {
+      "claim": "The findings are not an immediate threat, say OpenAI and Anthropic.",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "quote": "aren't an immediate threat to the public"
+    },
+    {
+      "claim": "US agencies see no immediate and widespread threat.",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
+      "quote": "do not present an immediate and widespread threat"
+    }
+  ],
+  "added_value": "Shows what is allowed and blocked in one table, which Gemini plans are affected, that Google's policy preview does not mention cryptography yet, how Claude and ChatGPT compare, and what it means for ordinary users.",
+  "photo_queries": [
+    "Google logo on office building glass",
+    "Gemini AI code on computer screen",
+    "Cybersecurity server rack blinking lights"
+  ],
+  "slug": "gemini-cryptography-limits",
+  "query": "gemini cryptography safeguards",
+  "volume": 0,
+  "problems": [],
+  "sources": [
+    {
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "title": "Dedicated cryptanalysis safeguards for Gemini, Google DeepMind"
+    },
+    {
+      "url": "https://policies.google.com/terms/generative-ai/use-policy/update?hl=en",
+      "title": "Generative AI Prohibited Use Policy, version effective January 5, 2027, Google"
+    },
+    {
+      "url": "https://support.google.com/googleone/answer/18648722?hl=en",
+      "title": "About Gemini models, Google One Help"
+    },
+    {
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "title": "Usage Policy and cyber safeguards for cryptanalysis, Anthropic"
+    },
+    {
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "title": "Joint statement on recent advances in cryptography, OpenAI and Anthropic"
+    },
+    {
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
+      "title": "Joint statement by ONCD, NSA and CISA (PDF), White House"
+    },
+    {
+      "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/",
+      "title": "Google adding cryptanalysis safeguards to Gemini Neon and Carbon, 9to5Google"
+    }
+  ],
+  "created": "2026-12-28T03:08:05+00:00",
+  "photo": {
+    "alt": "Google sign with the company logo and building numbers on Charleston Road in Mountain View, California",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mountain_View_(CA,_USA),_Charleston_Road,_Google-Schild_--_2022_--_2896.jpg"
+  },
+  "published": "2026-12-28T03:34:34+00:00",
+  "updated": "2026-12-28T03:34:34+00:00",
+  "reviewed_by": "Claude"
+}
