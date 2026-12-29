@@ -1,0 +1,59 @@
+{
+  "title": "Trump lets tougher AI export control bill become law",
+  "description": "President Trump will let the Export Controls Modernization Act take effect without his signature, barring Nvidia Blackwell AI chip sales to China.",
+  "section": "news",
+  "body": "President Donald Trump announced he refuses to sign a tougher AI export control bill, but he will let it become law without his signature. The legislation, titled the Export Controls Modernization Act of 2026, easily passed both the House and Senate with unanimous support. Even without a presidential signature, the measure automatically takes effect after 10 days because Congress remains in session.\n\n## What the new AI chip rules require\n\nThe Export Controls Modernization Act of 2026 establishes strict federal limits on foreign access to high-end computing hardware. Driven by growing chip smuggling worries and a scandal involving Nvidia CEO Jensen Huang and an alleged Chinese spy, the law targets high-performance artificial intelligence processors.\n\nKey rules in the legislation include:\n\n1. Banning sales of Nvidia's most advanced Blackwell AI chips to China.\n2. Mandating location-verification security mechanisms on AI chips before companies export them.\n3. Requiring the administration to notify Congress whenever it allows tech companies to sell specific chips to China.\n4. Imposing higher legal and financial penalties on companies that violate export restrictions.\n5. Urging international allies to introduce matching export restrictions.\n\nNvidia announced last month that non-US neocloud customers must already use its location-tracking tools to prevent hardware diversion. The new statute now turns tracking measures into a formal legal obligation.\n\n## How Trump's stance shifted over days\n\nTrump's decision not to sign marks a swift reversal after days of conflicting messages. Last week, Trump told NBC News that he planned to sign the measure after reviewing it, even while acknowledging it could cause problems.\n\nHis tone changed sharply over the holidays. According to Axios, a message sent to congressional Republicans on Trump's behalf warned that the restrictions could lead to World War III. The memo complained that relations had shifted from friendship to a warlike footing, arguing that a Chinese attack on Taiwan is now inevitable.\n\nOn Sunday, Trump posted on Truth Social that the legislation is misguided and will cause serious damage to US-China relations. He argued that cutting off American hardware won't stop Beijing, but will instead reduce China's reliance on American suppliers and accelerate domestic Chinese chipmaking programs.\n\n## Retaliation risks and what happens next\n\nBecause both chambers of Congress passed the bill unanimously, lawmakers hold more than enough support to override a regular veto. By choosing not to sign rather than issuing a formal veto before the year ends, Trump allows the export controls to take effect on schedule under standard constitutional rules.\n\nBeijing has warned that it will respond with resolute countermeasures if the law goes into effect. It remains uncertain what specific trade sanctions or industrial countermeasures China will deploy against American businesses once the rules take hold.",
+  "facts": [
+    {
+      "claim": "Trump stated he will not sign the bill limiting AI chips to China but will allow it to become law.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "quote": "won’t sign an export control bill limiting China’s access"
+    },
+    {
+      "claim": "Congress passed the Export Controls Modernization Act of 2026 unanimously.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "quote": "Congress unanimously passed the Export Controls Modernization Act of 2026 last week"
+    },
+    {
+      "claim": "The bill explicitly blocks the export of Nvidia's Blackwell chips to China.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "quote": "bans the sale of Nvidia’s most advanced Blackwell chips to China"
+    },
+    {
+      "claim": "Trump claimed on Truth Social that the bill will accelerate China's domestic chipmaking.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "quote": "decrease China’s reliance on the US for AI chips"
+    },
+    {
+      "claim": "A message sent on Trump's behalf warned Republicans the bill could lead to World War III.",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "quote": "new chip export controls “could end up, literally, in World War III,”"
+    },
+    {
+      "claim": "China pledged resolute countermeasures if the bill takes effect.",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "quote": "China said it would respond with “resolute countermeasures.”"
+    }
+  ],
+  "added_value": "This report details the shifting political timeline, explains how the bill becomes law without a presidential signature, and outlines the specific tracking requirements for AI hardware makers.",
+  "photo_queries": [
+    "Nvidia Blackwell processor",
+    "US Capitol Washington",
+    "computer chip manufacturing"
+  ],
+  "slug": "trump-lets-tougher-ai-export-control-bill-become-law",
+  "query": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+  "volume": 0,
+  "problems": [],
+  "sources": [
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’"
+    }
+  ],
+  "created": "2026-12-29T03:13:23+00:00"
+}

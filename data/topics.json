@@ -1,5 +1,45 @@
 [
   {
+    "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+    "score": 4,
+    "volume": 0,
+    "domains": 2,
+    "sources": [
+      {
+        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+      },
+      {
+        "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+        "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+      }
+    ]
+  },
+  {
+    "title": "The Pixel Tag is almost the best Android tracker around",
+    "score": 4,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "The Pixel Tag is almost the best Android tracker around",
+        "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review"
+      }
+    ]
+  },
+  {
+    "title": "TV Technica: Our picks for best 2026 shows",
+    "score": 4,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "TV Technica: Our picks for best 2026 shows",
+        "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/"
+      }
+    ]
+  },
+  {
     "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
     "score": 4,
     "volume": 0,
@@ -16,78 +56,146 @@
     ]
   },
   {
-    "title": "The One UI 9 features missing from the Samsung Galaxy S24 Ultra",
+    "title": "Here's how much a cell phone plan cost in 2016 vs 2026",
     "score": 4,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "The One UI 9 features missing from the Samsung Galaxy S24 Ultra",
-        "url": "https://www.engadget.com/2354146/one-ui-9-features-missing-samsung-galaxy-s24-ultra/"
+        "title": "Here's how much a cell phone plan cost in 2016 vs 2026",
+        "url": "https://www.engadget.com/2354122/how-much-cell-phone-plan-cost-2016-vs-2026/"
       }
     ]
   },
   {
-    "title": "The pros and cons of buying an unlocked phone vs. one locked to a carrier",
+    "title": "How to copy text from photos on your iPhone or Android",
     "score": 4,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "The pros and cons of buying an unlocked phone vs. one locked to a carrier",
-        "url": "https://www.engadget.com/2354119/pros-cons-unlocked-phones-vs-locked/"
+        "title": "How to copy text from photos on your iPhone or Android",
+        "url": "https://www.engadget.com/2354292/copy-text-from-photos-on-iphone-and-android/"
       }
     ]
   },
   {
-    "title": "How to access your Galaxy phone notifications by swiping anywhere",
+    "title": "The features that will make you want to keep your older Samsung Galaxy phones",
     "score": 4,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "How to access your Galaxy phone notifications by swiping anywhere",
-        "url": "https://www.engadget.com/2354114/how-change-home-screen-notification-gesture-galaxy-phone/"
+        "title": "The features that will make you want to keep your older Samsung Galaxy phones",
+        "url": "https://www.engadget.com/2347926/samsung-feature-make-want-to-keep-older-galaxy-phones/"
       }
     ]
   },
   {
-    "title": "Leaker 'Confident' iPhone Duo 2 Will Get iPhone 18 Pro-Style Camera",
-    "score": 4,
-    "volume": 0,
-    "domains": 2,
-    "sources": [
-      {
-        "title": "Leaker 'Confident' iPhone Duo 2 Will Get iPhone 18 Pro-Style Camera",
-        "url": "https://www.macrumors.com/2026/12/27/iphone-duo-2-will-get-iphone-18-pro-style-camera/"
-      },
-      {
-        "title": "Galaxy S27 Ultra leak hints at iPhone 18 Pro-like colors, February launch [Gallery]",
-        "url": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak/"
-      }
-    ]
-  },
-  {
-    "title": "Apple Watch Ultra 3 Drops to $499 at Best Buy, New All-Time Low",
+    "title": "How to Return an Apple Christmas Gift Without a Receipt",
     "score": 4,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Apple Watch Ultra 3 Drops to $499 at Best Buy, New All-Time Low",
-        "url": "https://www.macrumors.com/2026/12/26/apple-watch-ultra-3-499/"
+        "title": "How to Return an Apple Christmas Gift Without a Receipt",
+        "url": "https://www.macrumors.com/2026/12/28/how-to-return-apple-gift-without-receipt/"
       }
     ]
   },
   {
-    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "title": "I’m ready to hand my inbox over to AI",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-        "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+        "title": "I’m ready to hand my inbox over to AI",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
+      }
+    ]
+  },
+  {
+    "title": "The year AI broke our faith in the written world",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "The year AI broke our faith in the written world",
+        "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
+      }
+    ]
+  },
+  {
+    "title": "The AI race to where?",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "The AI race to where?",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win"
+      }
+    ]
+  },
+  {
+    "title": "2026 was the year that AI changed security forever",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "2026 was the year that AI changed security forever",
+        "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
+      }
+    ]
+  },
+  {
+    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+        "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+      }
+    ]
+  },
+  {
+    "title": "Can a word-guessing game keep AI under control?",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "Can a word-guessing game keep AI under control?",
+        "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+      }
+    ]
+  },
+  {
+    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+        "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+      }
+    ]
+  },
+  {
+    "title": "How Hinge is courting an AI-wary Gen Z",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "How Hinge is courting an AI-wary Gen Z",
+        "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/"
       }
     ]
   },
@@ -104,110 +212,122 @@
     ]
   },
   {
-    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "title": "What causes your phone to get hot while charging and when should you be worried?",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+        "title": "What causes your phone to get hot while charging and when should you be worried?",
+        "url": "https://www.engadget.com/2354132/causes-phone-hot-while-charging/"
       }
     ]
   },
   {
-    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "title": "Don't throw away your old Fitbit: Here's what still works after the Google Health switch",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-        "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+        "title": "Don't throw away your old Fitbit: Here's what still works after the Google Health switch",
+        "url": "https://www.engadget.com/2354155/dont-throw-away-your-old-fitbit/"
       }
     ]
   },
   {
-    "title": "The purpose of the four colored dots button on your Samsung remote",
+    "title": "The simple way to stop videos from automatically playing in any browser",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "The purpose of the four colored dots button on your Samsung remote",
-        "url": "https://www.engadget.com/2353332/samsung-remote-four-colored-dots-button-purpose/"
+        "title": "The simple way to stop videos from automatically playing in any browser",
+        "url": "https://www.engadget.com/2354192/simple-way-stop-autoplay-video-any-browser/"
       }
     ]
   },
   {
-    "title": "5 creative ways to use iOS Shortcuts on your iPhone",
+    "title": "5 disadvantages of using an OLED monitor (other than burn-in)",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "5 creative ways to use iOS Shortcuts on your iPhone",
-        "url": "https://www.engadget.com/2354141/creative-ways-to-use-ios-shortcuts-iphone/"
+        "title": "5 disadvantages of using an OLED monitor (other than burn-in)",
+        "url": "https://www.engadget.com/2343353/disadvantages-of-using-oled-monitor/"
       }
     ]
   },
   {
-    "title": "Your Apple AirPods can warn you when you leave them behind – here's how",
+    "title": "Samsung is bringing an OLED display to CES with an astounding 1,100Hz refresh rate",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Your Apple AirPods can warn you when you leave them behind – here's how",
-        "url": "https://www.engadget.com/2354129/apple-airpods-warn-you-before-leaving-them-behind/"
+        "title": "Samsung is bringing an OLED display to CES with an astounding 1,100Hz refresh rate",
+        "url": "https://www.engadget.com/2357835/samsung-is-bringing-an-oled-display-to-ces-with-an-astounding-1100hz-refresh-rate/"
       }
     ]
   },
   {
-    "title": "4 cool ways to use your Android phone with your Googlebook laptop",
+    "title": "7 things you can do with your iPhone while it's locked",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "4 cool ways to use your Android phone with your Googlebook laptop",
-        "url": "https://www.engadget.com/2354121/cool-ways-use-android-phone-with-googlebook-laptop/"
+        "title": "7 things you can do with your iPhone while it's locked",
+        "url": "https://www.engadget.com/2354287/iphone-locked-screen-features-things-can-do/"
       }
     ]
   },
   {
-    "title": "Why some TSA checkpoints make you take your laptop out of your bag",
+    "title": "Your AirPods Pro 3 Might Be Eating Your iPhone's Storage",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Why some TSA checkpoints make you take your laptop out of your bag",
-        "url": "https://www.engadget.com/2354120/tsa-checkpoint-laptop-out-of-bag-why/"
+        "title": "Your AirPods Pro 3 Might Be Eating Your iPhone's Storage",
+        "url": "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/"
       }
     ]
   },
   {
-    "title": "Every new iPhone expected in 2027",
+    "title": "The iOS 27 Home Screen Upgrades You Didn't Get",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Every new iPhone expected in 2027",
-        "url": "https://www.engadget.com/2354325/every-new-iphone-expected-in-2027/"
+        "title": "The iOS 27 Home Screen Upgrades You Didn't Get",
+        "url": "https://www.macrumors.com/2026/12/28/ios-27-unreleased-home-screen-changes/"
       }
     ]
   },
   {
-    "title": "6 of the biggest issues with buying digital-only PS5 and Xbox consoles",
+    "title": "Why Your iPhone's Calendar May Already Show Week 1 of 2027",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "6 of the biggest issues with buying digital-only PS5 and Xbox consoles",
-        "url": "https://www.engadget.com/2354321/biggest-issues-buying-digital-ps5-xbox-consoles/"
+        "title": "Why Your iPhone's Calendar May Already Show Week 1 of 2027",
+        "url": "https://www.macrumors.com/2026/12/28/why-calendar-may-already-show-week-1-2027/"
+      }
+    ]
+  },
+  {
+    "title": "Leaker 'Confident' iPhone Duo 2 Will Get iPhone 18 Pro-Style Camera",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "Leaker 'Confident' iPhone Duo 2 Will Get iPhone 18 Pro-Style Camera",
+        "url": "https://www.macrumors.com/2026/12/27/iphone-duo-2-will-get-iphone-18-pro-style-camera/"
       }
     ]
   },
@@ -236,62 +356,14 @@
     ]
   },
   {
-    "title": "What the Original iPhone Rumors Got Right and Wrong 20 Years Ago",
+    "title": "What’s new in Android’s December 2026 Google System Updates",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "What the Original iPhone Rumors Got Right and Wrong 20 Years Ago",
-        "url": "https://www.macrumors.com/2026/12/27/original-iphone-rumors-20-years-ago/"
-      }
-    ]
-  },
-  {
-    "title": "Android’s 2026 wasn’t all bad, as easy as it is to feel that way",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "Android’s 2026 wasn’t all bad, as easy as it is to feel that way",
-        "url": "https://9to5google.com/2026/12/27/android-2026-year-in-review/"
-      }
-    ]
-  },
-  {
-    "title": "Walmart adds Google Pay in apps following tap-to-pay rollout in stores",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "Walmart adds Google Pay in apps following tap-to-pay rollout in stores",
-        "url": "https://9to5google.com/2026/12/27/walmart-adds-google-pay-in-apps-following-tap-to-pay-rollout-in-stores/"
-      }
-    ]
-  },
-  {
-    "title": "Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale [Ends Sunday]",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale [Ends Sunday]",
-        "url": "https://9to5google.com/2026/12/26/google-store-pixel-11-holiday/"
-      }
-    ]
-  },
-  {
-    "title": "You should 100% change these Android settings right now [Video]",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "You should 100% change these Android settings right now [Video]",
-        "url": "https://9to5google.com/2026/12/26/you-should-100-change-these-android-settings-right-now-video/"
+        "title": "What’s new in Android’s December 2026 Google System Updates",
+        "url": "https://9to5google.com/2026/12/28/december-2026-google-system-updates/"
       }
     ]
   }
