@@ -20,6 +20,6 @@ jobs:
               if t["official"]: print("PROBE OFF", t["title"], [ (s["url"], len(write.page_text(s["url"]))) for s in t["sources"] if s.get("official")])
           import time; time.sleep(1)
           raw=requests.get("https://consumer.ftc.gov/blog/gd-rss.xml",headers=collect.CONTACT,timeout=25).text
-          i=raw.find("<item>"); print("PROBE RAW", raw[i:i+700].replace("\n"," "))
+          import re; print("PROBE DATES", re.findall(r"<(?:pubDate|dc:date|published)[^>]*>[^<]*", raw)[:4]); r=requests.get(b"https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm".decode(),headers=collect.CONTACT); print("PROBE GOOG", write.page_text(r.url)[1800:5200])
           P
           python /tmp/t.py
