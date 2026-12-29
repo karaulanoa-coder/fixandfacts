@@ -26,8 +26,18 @@
     "https://9to5google.com/feed/",
     "https://openai.com/news/rss.xml",
     "https://blog.google/rss/",
-    "https://blogs.nvidia.com/feed/"
+    "https://blogs.nvidia.com/feed/",
+    "https://www.bleepingcomputer.com/feed/",
+    "https://news.xbox.com/en-us/feed/",
+    "https://blog.playstation.com/feed/",
+    "https://about.fb.com/news/feed/",
+    "https://deepmind.google/blog/rss.xml"
   ],
+  "official": {
+    "FTC": "https://www.ftc.gov/feeds/press-release.xml",
+    "FTC consumer alert": "https://consumer.ftc.gov/blog/gd-rss.xml",
+    "Chrome": "https://chromereleases.googleblog.com/feeds/posts/default"
+  },
   "section_text": {
     "news": "Technology news, with what it changes for you.",
     "status": "How to tell whether a service is down or the problem is on your side.",

@@ -98,3 +98,25 @@ def test_photo_covers_are_free_to_reuse_and_credited():
 def test_gate_catches_empty_headings_and_dead_links():
     p = good(); p["body"] += "\n\n## Conclusion\n\nSee [this](/news/nothing-here/)."
     bad = " ".join(gate.check(p, TEXTS)); assert "says nothing" in bad and "does not exist" in bad
+
+
+def test_official_records_are_enough_on_their_own():
+    sec = {"hits": {"hits": [{"_id": "0001-26-000002:d8k.htm", "_source": {"items": ["1.05", "9.01"], "ciks": ["0000012345"], "display_names": ["ACME CORP  (ACME)  (CIK 0000012345)"]}},
+                             {"_id": "0001-26-000003:x.htm", "_source": {"items": ["8.01"], "ciks": ["1"], "display_names": ["Other"]}}]}}
+    found = collect.sec_breaches(sec)
+    assert found == [{"title": "Data breach reported to the SEC: ACME CORP", "official": True, "url": "https://www.sec.gov/Archives/edgar/data/12345/000126000002/d8k.htm"}]
+    top = collect.rank([], found + [{"title": "Google update for Pixel phones", "url": "https://a.com/1"}], [])
+    assert top[0]["official"] and not top[1]["official"]
+    one = {k: v for k, v in TEXTS.items() if k == "https://a.com/1"}
+    p = good(); p["facts"] = p["facts"][:2] + [{"claim": "c", "url": "https://a.com/1", "quote": "for most users the company said"}]
+    assert any("two independent" in b for b in gate.check(p, one))
+    assert not any("two independent" in b for b in gate.check(p | {"official": True}, one))
+    topic = {"title": "t", "volume": 0, "sources": [{"url": "https://a.com/1", "title": "t", "official": True}]}
+    assert write.draft(topic, fetch=TEXTS.get, model=lambda p: good())["official"] is True
+
+def test_recalls_and_chrome_noise():
+    assert collect.recalls([{"Products": [{"Name": "Power bank charger"}], "URL": "https://www.cpsc.gov/x"}, {"Products": []}])[0]["title"] == "Recall: Power bank charger"
+    now = datetime.now(timezone.utc)
+    item = lambda t: f"<item><title>{t}</title><link>https://a.com/x</link><pubDate>{format_datetime(now)}</pubDate></item>"
+    xml = "<rss><channel>" + item("Dev Channel Update for ChromeOS") + item("Stable Channel Update for Desktop") + "</channel></rss>"
+    assert len(collect.official_feed("Chrome", xml)) == 1

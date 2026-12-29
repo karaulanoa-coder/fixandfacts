@@ -5,6 +5,7 @@ import requests
 from bs4 import BeautifulSoup
 from common import SITE, DATA, DRAFTS, POSTS, UA, slugify, save, load
 from gate import check
+from collect import CONTACT
 
 PROMPT = """You write for an English-language tech site read by ordinary people, mostly in the US.
 Topic people are searching for: {topic}
@@ -33,7 +34,7 @@ SCHEMA = {"type": "OBJECT", "required": ["title", "description", "section", "bod
     "facts": {"type": "ARRAY", "items": {"type": "OBJECT", "required": ["claim", "url", "quote"], "properties": {"claim": S, "url": S, "quote": S}}}}}
 
 def page_text(url):
-    r = requests.get(url, headers=UA, timeout=20); r.raise_for_status()
+    r = requests.get(url, headers=CONTACT if "sec.gov/" in url else UA, timeout=20); r.raise_for_status()
     soup = BeautifulSoup(r.text, "html.parser")
     for t in soup(["script", "style", "nav", "footer", "aside", "form"]): t.decompose()
     return " ".join((soup.find("article") or soup.find("main") or soup.body or soup).get_text(" ").split())[:9000]
@@ -72,11 +73,15 @@ def draft(topic, fetch=page_text, model=ask):
             t = fetch(s["url"])
             if len(t) > 600: texts[s["url"]] = t
         except Exception as e: print("source skipped", s["url"], e, file=sys.stderr)
-    if len({u.split("/")[2] for u in texts}) < 2: return None
+    alone = len({u.split("/")[2] for u in texts}) < 2
+    official = {s["url"] for s in topic["sources"] if s.get("official")}
+    if alone and not official & set(texts): return None
     prompt = PROMPT.format(topic=topic["title"], sections=json.dumps(SITE["sections"]), published="\n".join(f"/{p['section']}/{p['slug']}/ {p['title']}" for p in load(POSTS)[-60:]), sources="\n\n".join(f"[{u}]\n{t}" for u, t in texts.items()))
-    post = model(prompt); bad = check(post, texts)
+    if alone: prompt += "\n\nThe only source is an official document that the press may not have covered yet. Say in plain words what it means, who is affected and what they can do now. Say what the document leaves out. Never fill gaps with guesses."
+    mark = {"official": bool(alone)}
+    post = model(prompt) | mark; bad = check(post, texts)
     if bad:  # one chance to repair
-        post = model(prompt + "\n\nYour previous draft:\n" + json.dumps(post) + "\n\nFix every problem:\n- " + "\n- ".join(bad)); bad = check(post, texts)
+        post = model(prompt + "\n\nYour previous draft:\n" + json.dumps(post) + "\n\nFix every problem:\n- " + "\n- ".join(bad)) | mark; bad = check(post, texts)
     titles = {s["url"]: s["title"] for s in topic["sources"]}
     return post | {"slug": slugify(post["title"]), "query": topic["title"], "volume": topic["volume"], "problems": bad,
         "sources": [{"url": u, "title": titles[u]} for u in texts], "created": datetime.now(timezone.utc).isoformat(timespec="seconds")}
@@ -88,7 +93,7 @@ def main():
     published = {p["slug"] for p in load(POSTS)}
     for t in json.loads((DATA / "topics.json").read_text()):
         if done >= room or tries >= room * 3: break
-        if t["domains"] < 2: continue
+        if t["domains"] < 2 and not t.get("official"): continue
         tries += 1
         try: post = draft(t)
         except Exception as e: print("failed", t["title"], e, file=sys.stderr); continue
