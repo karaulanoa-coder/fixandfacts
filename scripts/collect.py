@@ -77,8 +77,20 @@ def cluster(items):
         else: groups.append({"title": it["title"], "words": w, "items": [it], "volume": 0})
     return groups
 
+HACK = re.compile(r"\b(breach\w*|hack\w*|stole\w*|cyber\w*|ransomware|leak\w*)\b", re.I)
+KNOWN_AS = {"alphabet": "google", "meta": "facebook"}
+
+def join_filings(groups):
+    """Put a company's SEC filing first in the group that already covers the same attack."""
+    for f in [g for g in groups if g["title"].startswith("Data breach reported to the SEC: ")]:
+        name = words(f["title"].split(": ", 1)[1])[0]
+        for g in groups:
+            if g is not f and {name, KNOWN_AS.get(name, name)} & g["words"] and HACK.search(g["title"]):
+                g["items"] = f["items"] + g["items"]; groups.remove(f); break
+    return groups
+
 def rank(trends, items, covered):
-    groups = cluster(items)
+    groups = join_filings(cluster(items))
     for t in trends:
         w = set(words(t["title"]))
         hit = next((g for g in groups if w and w <= g["words"]), None)

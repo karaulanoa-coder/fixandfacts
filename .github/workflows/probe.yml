@@ -13,11 +13,12 @@ jobs:
           cat > /tmp/t.py <<'P'
           import sys, json, requests; sys.path.insert(0,'scripts')
           import collect, write
-          b=requests.get("https://efts.sec.gov/LATEST/search-index?q=%22Material+Cybersecurity+Incidents%22&forms=8-K&startdt=2026-11-25&enddt=2026-12-30",headers=collect.CONTACT,timeout=25).json()
-          f=collect.sec_breaches(b); print("PROBE SEC 35 days:",len(f),[x["title"] for x in f])
+          b=requests.get("https://efts.sec.gov/LATEST/search-index?q=%22Material+Cybersecurity+Incidents%22&forms=8-K&startdt=2026-12-10&enddt=2026-12-30",headers=collect.CONTACT,timeout=25).json()
+          print("PROBE KEYS",str(b)[:300]); f=collect.sec_breaches(b) if "hits" in b else []; print("PROBE SEC 35 days:",len(f),[x["title"] for x in f])
           if f: print("PROBE TEXT", f[0]["url"], write.page_text(f[0]["url"])[1500:2300])
           for t in json.load(open("data/topics.json"))[:6]:
               if t["official"]: print("PROBE OFF", t["title"], [ (s["url"], len(write.page_text(s["url"]))) for s in t["sources"] if s.get("official")])
+          import time; time.sleep(1)
           raw=requests.get("https://consumer.ftc.gov/blog/gd-rss.xml",headers=collect.CONTACT,timeout=25).text
           i=raw.find("<item>"); print("PROBE RAW", raw[i:i+700].replace("\n"," "))
           P

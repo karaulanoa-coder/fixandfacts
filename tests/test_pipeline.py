@@ -114,6 +114,12 @@ def test_official_records_are_enough_on_their_own():
     topic = {"title": "t", "volume": 0, "sources": [{"url": "https://a.com/1", "title": "t", "official": True}]}
     assert write.draft(topic, fetch=TEXTS.get, model=lambda p: good())["official"] is True
 
+def test_filing_joins_the_same_story():
+    items = [{"title": "Google says a hacker stole code from two AI models", "url": "https://a.com/1"},
+             {"title": "Data breach reported to the SEC: Alphabet Inc.", "url": "https://www.sec.gov/x", "official": True}]
+    r = collect.rank([], items, [])
+    assert len(r) == 1 and r[0]["official"] and r[0]["sources"][0]["url"] == "https://www.sec.gov/x"
+
 def test_recalls_and_chrome_noise():
     assert collect.recalls([{"Products": [{"Name": "Power bank charger"}], "URL": "https://www.cpsc.gov/x"}, {"Products": []}])[0]["title"] == "Recall: Power bank charger"
     now = datetime.now(timezone.utc)
