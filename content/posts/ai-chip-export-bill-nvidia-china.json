@@ -1,0 +1,92 @@
+{
+  "title": "AI chip export bill: what it bans and what it doesn't",
+  "description": "Trump won't sign the AI chip export bill, but it's set to become law anyway. See which Nvidia chips China loses, what stays legal, and when rules start.",
+  "section": "news",
+  "body": "The AI chip export bill bars sales of the most powerful data center chips, including Nvidia's Blackwell B200, to buyers in China. President Trump said on December 27 that he won't sign it but won't block it either, so it should become law around January 1. It isn't a total ban, though: Nvidia's older H200 can still be sold with a license.\n\nThe bill is the Export Controls Modernization Act of 2026, or S. 6088. The Senate passed it by unanimous consent on December 20, and the House followed a day later, 331 to 0.\n\n## Which Nvidia chips can't go to China?\n\nThe bill doesn't name products. It draws a line using two numbers: total processing performance, a government score for computing power, and memory bandwidth, or how fast a chip moves data. A chip that reaches either limit is \"restricted,\" and the Commerce Department must refuse every license to sell it to a buyer in China.\n\n| | Processing score | Memory bandwidth | Sale to China |\n|---|---|---|---|\n| Limit in the bill | 21,000 | 6,500 GB/s | |\n| Nvidia H200 | about 15,800 | 4,800 GB/s | Possible with a license |\n| Nvidia Blackwell B200 | about 36,000 | 8,000 GB/s | Banned |\n\nThe scores are estimates based on published chip specs, not official government ratings.\n\nThe H200 route comes with strings. Commerce has to send Congress the application at least 15 days before approving it. The seller must also certify that shipments to China and Macau won't exceed half of what it ships for use in the US.\n\n## Does it cover gaming graphics cards?\n\nNot directly. The bill leaves out products that aren't designed or marketed for data centers, along with ordinary processors that aren't GPUs. Export rules already on the books still apply, and nothing in the bill limits what you can buy in the US.\n\n## When do the rules start?\n\nSome parts apply the day the bill becomes law. Others wait for Commerce to write the details.\n\n| What changes | When |\n|---|---|\n| License requirement and ban on top chips | Right away |\n| Maximum fixed fine rises from $300,000 to $1.2 million per violation | Right away |\n| Rules on renting these chips remotely, such as through the cloud | Within 60 days |\n| Controls on chipmaking equipment | Within 150 days |\n| Proposed rules for checking where exported chips end up | Within 270 days |\n| Interim final version of those checks | Within one year |\n\nThe cloud rules matter because a company in China doesn't need to own a chip to use one. It can rent time on a machine in another country.\n\n## Will chips get a tracker or a kill switch?\n\nExported AI chips will need some way to show they haven't been diverted. That could be software that checks location, an on-site audit or a signed attestation. The bill says Commerce can't demand a kill switch or geofencing, which would shut a chip off outside an approved area.\n\n## How can it become law without a signature?\n\nThe Constitution gives a president 10 days, not counting Sundays, to sign or veto a bill while Congress is in session. If he does neither, it becomes law. This one reached the White House on December 21. Most reports give January 1 as the date, though one reading of the count puts it at January 2.\n\nTrump had told NBC News on December 24 that he would sign. Three days later he called the bill \"misguided\" and \"not necessary.\" He argues that he already has the power to protect these chips, and that the bill will hurt US farmers and push China to build its own chips faster.\n\nChina's Commerce Ministry said on December 22 that it \"will resolutely take countermeasures\" if the US goes ahead. It hasn't said what those would be. Quartz reports that new limits on rare earth exports are under consideration.\n\n## What does it mean for AI companies?\n\nOne less noticed section targets \"model extraction,\" the industrial-scale copying of a closed AI model's abilities through things like fake accounts. Commerce would publish a list of foreign attackers, and the president could sanction those who sell them access. Ordinary terms-of-service violations don't count, and neither does most academic research.\n\nThat's separate from the rules AI labs set for their own users, such as Google's [limits on code-breaking requests](/ai/gemini-cryptography-limits/).",
+  "facts": [
+    {
+      "claim": "Commerce must deny licenses for restricted chips to entities in countries of concern.",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+      "quote": "shall deny all licenses"
+    },
+    {
+      "claim": "Restricted chips score 21,000 or more, or reach 6,500 GB/s of DRAM bandwidth.",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+      "quote": "6,500 gigabytes per second or more"
+    },
+    {
+      "claim": "Proposed chip security rules are due within 270 days.",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+      "quote": "Not later than 270 days after the date of the enactment of this Act"
+    },
+    {
+      "claim": "Trump will not sign the bill but will let it proceed.",
+      "url": "https://qz.com/trump-sign-ai-chip-export-bill-become-law-122826",
+      "quote": "allow this misguided Legislation to move forward"
+    },
+    {
+      "claim": "China's Commerce Ministry threatened countermeasures.",
+      "url": "https://kalkine.com/news/general-news/how-china-vowed-countermeasures-over-the-us-chip-export-bill",
+      "quote": "China will resolutely take countermeasures"
+    }
+  ],
+  "added_value": "Works from the enrolled bill text: shows which Nvidia chips fall on each side of the limit, that the H200 is not banned, what is excluded, and a timeline of when each rule starts.",
+  "photo_queries": [
+    "Nvidia Blackwell processor",
+    "US Capitol Washington",
+    "computer chip manufacturing"
+  ],
+  "slug": "ai-chip-export-bill-nvidia-china",
+  "query": "ai chip export bill",
+  "volume": 0,
+  "problems": [],
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+      "title": "S. 6088, Export Controls Modernization Act of 2026, enrolled bill text, GovInfo"
+    },
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml",
+      "title": "S. 6088 bill status and votes, GovInfo"
+    },
+    {
+      "url": "https://www.legal500.com/intelligence/united-states/international-law/congress-passes-sweeping-export-controls-package-with-key-details-to-follow-in-bis-rulemaking",
+      "title": "Congress Passes Sweeping Export Controls Package, Legal 500"
+    },
+    {
+      "url": "https://qz.com/trump-sign-ai-chip-export-bill-become-law-122826",
+      "title": "Trump won't sign AI chip export bill but will let it become law, Quartz"
+    },
+    {
+      "url": "https://www.yahoo.com/news/politics/articles/trump-allow-export-control-bill-004244528.html",
+      "title": "Trump to allow export-control bill become law without his signature, UPI via Yahoo News"
+    },
+    {
+      "url": "https://kalkine.com/news/general-news/how-china-vowed-countermeasures-over-the-us-chip-export-bill",
+      "title": "How China Vowed Countermeasures Over the US Chip Export Bill, Kalkine"
+    },
+    {
+      "url": "https://www.stocktitan.net/articles/ai-chip-export-bill-nvidia-h200-china-2026",
+      "title": "AI Chip Export Bill Would Ban Nvidia's Top Chips From China but Not the H200, StockTitan"
+    },
+    {
+      "url": "https://ifp.org/should-the-us-sell-hopper-chips-to-china/",
+      "title": "Should the US Sell Hopper Chips to China?, Institute for Progress"
+    },
+    {
+      "url": "https://corp-intl.com/news/trump-chip-law-without-signature-effective-date",
+      "title": "Trump chip law: what starts without his signature, Corp-Intl"
+    }
+  ],
+  "created": "2026-12-29T03:13:23+00:00",
+  "photo": {
+    "alt": "Nvidia HGX B200 board with eight Blackwell chips under tall black heatsinks, on a wooden workbench",
+    "author": "Pokiiri",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nvidia_DGX-B200-HGX.jpg"
+  },
+  "published": "2026-12-29T03:30:37+00:00",
+  "updated": "2026-12-29T03:30:37+00:00",
+  "reviewed_by": "Claude"
+}
