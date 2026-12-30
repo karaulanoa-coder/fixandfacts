@@ -1,0 +1,101 @@
+{
+  "title": "Galaxy Buds hearing aid: which phones and buds work",
+  "description": "Samsung's FDA-cleared hearing aid mode is live in the US for two Galaxy Buds models. Check whether your phone runs it and how to set it up.",
+  "section": "devices",
+  "body": "Galaxy Buds3 Pro and Buds4 Pro can now work as over-the-counter hearing aids in the US. The feature went live on December 29, 2026, and it needs a Samsung Galaxy phone on Android 17, which Samsung calls One UI 9. It's cleared by the FDA for adults 18 and older who feel they have mild to moderate hearing loss.\n\nThe phone is where many people will get stuck. A Galaxy S22 can't run it, and neither can a Pixel or an iPhone, even with the right earbuds.\n\n## Which phones and earbuds support the hearing aid?\n\n| Your device | Hearing aid mode |\n|---|---|\n| Galaxy Buds3 Pro, Buds4 Pro | Yes |\n| Regular Galaxy Buds3, Buds4 and older Buds | No |\n| Galaxy S23, S24, S25, S26 | Yes, once on One UI 9 |\n| Galaxy Z Fold5, Z Flip5 and newer | Yes, once on One UI 9 |\n| Galaxy S22, S21 FE, Z Fold4, Z Flip4 and older | No, they don't get One UI 9 |\n| Pixel, other Android phones, iPhone | No |\n\nSamsung states only the software rule. The phone rows come from matching that rule to published One UI 9 update lists, so check your own phone: open **Settings**, then **About phone**, then **Software information**. The S23 FE is due to get One UI 9 but was still waiting for it when this feature launched, according to DroidFeats.\n\nBought your phone abroad? SamMobile tried an early version and got an error on a phone sold in a country where Samsung has no approval yet. An imported Galaxy may refuse to run the feature in the US.\n\n## How to turn on the Galaxy Buds hearing aid\n\n1. Update your phone in **Settings**, then **Software update**.\n2. Connect the earbuds and open **Galaxy Buds settings**.\n3. Find **Hearing Health**. If it isn't there, update the earbuds' software first.\n4. Download **Hearing Care** from the Galaxy Store when asked. It isn't preinstalled, but you only do this once.\n5. Sit somewhere quiet and take the hearing test. It lasts about five minutes: you hear tones in one ear, then the other, and tap when you notice one.\n6. Turn on the hearing aid and adjust the volume, the direction it listens in and the background noise reduction.\n\nThe test places your hearing on a seven-level scale, from normal to severe-to-profound loss, and the earbuds use the result to decide which sounds to boost. You can find it later in Samsung Health. SamMobile's early version could also export a PDF, which is handy to bring to an audiologist.\n\n## What does the hearing aid mode change?\n\nIt takes the place of Ambient sound in the noise controls, at least in the version SamMobile tried. Media assist, an optional setting, applies the same correction to music and calls. The catch is that it switches off Samsung's high-resolution audio for music.\n\nSamsung hasn't said how long the battery lasts in this mode. That matters if you hope to wear the earbuds all day.\n\nThe third new tool, Hearing Protection, works in Ambient mode. When the noise around you passes 80 decibels, it turns the sound down by up to 20 decibels on its own. Don't treat it as a replacement for proper earplugs: the app itself warns about very loud places.\n\n## When earbuds aren't the right fix\n\nThe FDA says over-the-counter hearing aids are not for severe or profound loss. If you can't follow speech even in a quiet room, see a hearing professional instead of turning up the volume.\n\nIt also lists signs that call for a doctor first, preferably an ear, nose and throat specialist:\n\n- a sudden change in hearing in the past six months\n- pain, or fluid, pus or blood coming from the ear\n- severe dizziness\n- worse hearing in one ear, or ringing in only one\n\nSamsung says the feature doesn't replace a diagnosis by a clinician.\n\n## Galaxy Buds or AirPods Pro as a hearing aid?\n\nGo with the phone you already own, because neither works across the divide. Apple's version needs AirPods Pro 2 or later and an iPhone or iPad on iOS 18 or iPadOS 18 or newer. It's also limited to adults with mild to moderate loss, and its test takes about five minutes too.\n\nApple does publish a battery figure: up to 10 hours with the hearing aid on for AirPods Pro 3. Your results go to the Health app, which [looks different depending on your iPhone model](/devices/ios-27-features-by-iphone-model/).",
+  "facts": [
+    {
+      "claim": "The Hearing Aid needs a Galaxy phone on Android 17 or later",
+      "url": "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/",
+      "quote": "Hearing Aid requires a Galaxy device running Android 17 or later."
+    },
+    {
+      "claim": "The feature is limited to phones sold in approved countries",
+      "url": "https://sammobile.com/news/galaxy-buds-3-pro-buds-4-pro-hearing-aids-feature-usa",
+      "quote": "only works on Galaxy phones released in countries where Samsung has approval for it."
+    },
+    {
+      "claim": "The Galaxy S23 and Fold5 generation gets One UI 9",
+      "url": "https://www.sammobile.com/news/one-ui-9-end-of-road-galaxy-s23-other-android-13-era-devices/",
+      "quote": "For these devices, One UI 9 is the last feature update."
+    },
+    {
+      "claim": "OTC hearing aids are not for severe loss",
+      "url": "https://www.fda.gov/medical-devices/hearing-aids/otc-hearing-aids-what-you-should-know",
+      "quote": "NOT for the treatment of severe or profound hearing loss"
+    },
+    {
+      "claim": "The feature does not replace a clinician",
+      "url": "https://news.samsung.com/us/samsungs-hearing-aid-feature-galaxy-buds-cleared-fda/",
+      "quote": "is not a substitute for professional diagnosis or treatment by a qualified clinician"
+    },
+    {
+      "claim": "AirPods hearing aid mode lasts up to 10 hours",
+      "url": "https://apple.com/airpods-pro/hearing-health/",
+      "quote": "Up to 10 hours of battery life"
+    }
+  ],
+  "added_value": "Turns Samsung's software rule into a phone and earbud compatibility table, joins the setup steps from several sources, and adds FDA warning signs, the imported-phone catch and a comparison with AirPods Pro.",
+  "photo_queries": [
+    "Samsung Galaxy Buds Pro",
+    "Galaxy phone on desk",
+    "person wearing Samsung earbuds"
+  ],
+  "slug": "galaxy-buds-hearing-aid",
+  "query": "galaxy buds hearing aid",
+  "volume": 0,
+  "problems": [],
+  "sources": [
+    {
+      "url": "https://samsungmobilepress.com/articles/galaxy-buds-hearing-health-features-us",
+      "title": "Hearing Aid and additional features for Galaxy Buds in the US, Samsung"
+    },
+    {
+      "url": "https://news.samsung.com/us/samsungs-hearing-aid-feature-galaxy-buds-cleared-fda/",
+      "title": "Hearing Aid feature on Galaxy Buds cleared by FDA, Samsung Newsroom US"
+    },
+    {
+      "url": "https://www.fda.gov/medical-devices/hearing-aids/otc-hearing-aids-what-you-should-know",
+      "title": "OTC hearing aids: what you should know, FDA"
+    },
+    {
+      "url": "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/",
+      "title": "Galaxy Buds Pro update introduces hearing aid support, 9to5Google"
+    },
+    {
+      "url": "https://www.sammobile.com/news/samsung-galaxy-buds-hearing-aid-feature-first-look",
+      "title": "Early look at the hearing aid feature on Buds 4 Pro, SamMobile"
+    },
+    {
+      "url": "https://sammobile.com/news/galaxy-buds-3-pro-buds-4-pro-hearing-aids-feature-usa",
+      "title": "Galaxy Buds hearing aid feature in the US, SamMobile"
+    },
+    {
+      "url": "https://droidfeats.com/galaxy-buds-hearing-aid-us-phones/",
+      "title": "Which phones work with the Galaxy Buds hearing aid, DroidFeats"
+    },
+    {
+      "url": "https://www.sammobile.com/news/one-ui-9-end-of-road-galaxy-s23-other-android-13-era-devices/",
+      "title": "Galaxy devices that end at One UI 9, SamMobile"
+    },
+    {
+      "url": "https://www.phonearena.com/news/these-popular-galaxy-s-and-galaxy-a-phones-will-not-get-the-big-one-ui-9-update_id181471",
+      "title": "Phones that will not get One UI 9, PhoneArena"
+    },
+    {
+      "url": "https://apple.com/airpods-pro/hearing-health/",
+      "title": "AirPods Pro hearing health, Apple"
+    }
+  ],
+  "created": "2026-12-30T03:15:00+00:00",
+  "photo": {
+    "alt": "Black Samsung Galaxy Buds4 Pro earbuds in their open charging case on a store display",
+    "author": "Dinkun Chen",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:SAMSUNG_Galaxy_S26_Ultra_%26_SAMSUNG_Galaxy_Buds4_Pro.jpg"
+  },
+  "published": "2026-12-30T03:24:01+00:00",
+  "updated": "2026-12-30T03:24:01+00:00",
+  "reviewed_by": "Claude"
+}
