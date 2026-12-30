@@ -1,93 +1,93 @@
 [
   {
-    "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-    "score": 4,
+    "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+    "score": 6,
+    "volume": 0,
+    "domains": 3,
+    "sources": [
+      {
+        "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+      },
+      {
+        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+        "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+      },
+      {
+        "title": "Meta AI chief says 'humans are so stupid' in leaked comments",
+        "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/"
+      }
+    ]
+  },
+  {
+    "title": "Samsung adds hearing aid features to some Galaxy Buds models in the US",
+    "score": 6,
     "volume": 0,
     "domains": 2,
     "sources": [
       {
-        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+        "title": "Samsung adds hearing aid features to some Galaxy Buds models in the US",
+        "url": "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/"
       },
       {
-        "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-        "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+        "title": "Samsung’s latest Galaxy Buds Pro update introduces hearing aid support",
+        "url": "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/"
       }
     ]
   },
   {
-    "title": "The Pixel Tag is almost the best Android tracker around",
-    "score": 4,
+    "title": "Google says a hacker stole code from two of its Gemini AI models",
+    "score": 6,
     "volume": 0,
-    "domains": 1,
+    "domains": 3,
     "sources": [
       {
-        "title": "The Pixel Tag is almost the best Android tracker around",
-        "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review"
-      }
-    ]
-  },
-  {
-    "title": "TV Technica: Our picks for best 2026 shows",
-    "score": 4,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "TV Technica: Our picks for best 2026 shows",
-        "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/"
-      }
-    ]
-  },
-  {
-    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-    "score": 4,
-    "volume": 0,
-    "domains": 2,
-    "sources": [
-      {
-        "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+        "title": "Google says a hacker stole code from two of its Gemini AI models",
+        "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/"
       },
       {
-        "title": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",
-        "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/"
+        "title": "Hacker Stole Google Gemini AI Code",
+        "url": "https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code/"
+      },
+      {
+        "title": "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen",
+        "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/"
       }
     ]
   },
   {
-    "title": "Here's how much a cell phone plan cost in 2016 vs 2026",
+    "title": "How to block any website on Chrome",
     "score": 4,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Here's how much a cell phone plan cost in 2016 vs 2026",
-        "url": "https://www.engadget.com/2354122/how-much-cell-phone-plan-cost-2016-vs-2026/"
+        "title": "How to block any website on Chrome",
+        "url": "https://www.engadget.com/2355973/how-to-block-websites-on-chrome/"
       }
     ]
   },
   {
-    "title": "How to copy text from photos on your iPhone or Android",
+    "title": "Why your GoPro Webcam app won't open and how to fix it",
     "score": 4,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "How to copy text from photos on your iPhone or Android",
-        "url": "https://www.engadget.com/2354292/copy-text-from-photos-on-iphone-and-android/"
+        "title": "Why your GoPro Webcam app won't open and how to fix it",
+        "url": "https://www.engadget.com/2349461/why-gopro-webcam-app-wont-open-fixes/"
       }
     ]
   },
   {
-    "title": "The features that will make you want to keep your older Samsung Galaxy phones",
+    "title": "The best AirTag alternative that still uses Apple's Find My network",
     "score": 4,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "The features that will make you want to keep your older Samsung Galaxy phones",
-        "url": "https://www.engadget.com/2347926/samsung-feature-make-want-to-keep-older-galaxy-phones/"
+        "title": "The best AirTag alternative that still uses Apple's Find My network",
+        "url": "https://www.engadget.com/2354675/best-airtag-alternatives-uses-apple-find-my-network/"
       }
     ]
   },
@@ -104,50 +104,62 @@
     ]
   },
   {
-    "title": "I’m ready to hand my inbox over to AI",
+    "title": "A new app tries to redefine your relationship with phone calls",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "I’m ready to hand my inbox over to AI",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
+        "title": "A new app tries to redefine your relationship with phone calls",
+        "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks"
       }
     ]
   },
   {
-    "title": "The year AI broke our faith in the written world",
+    "title": "PlayStation has been training AI on your personal data for months",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "The year AI broke our faith in the written world",
-        "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
+        "title": "PlayStation has been training AI on your personal data for months",
+        "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
       }
     ]
   },
   {
-    "title": "The AI race to where?",
+    "title": "Claude’s office suite is a logical step toward workplace slopification",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "The AI race to where?",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win"
+        "title": "Claude’s office suite is a logical step toward workplace slopification",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
       }
     ]
   },
   {
-    "title": "2026 was the year that AI changed security forever",
+    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "2026 was the year that AI changed security forever",
-        "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
+        "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+        "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+      }
+    ]
+  },
+  {
+    "title": "AI will get cheaper to use, and pricier to build, in 2027",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "AI will get cheaper to use, and pricier to build, in 2027",
+        "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
       }
     ]
   },
@@ -200,170 +212,170 @@
     ]
   },
   {
-    "title": "Asia-Pacific ends 2026 on high cyber alert",
+    "title": "What Apple's iCloud link checks could mean for your security",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Asia-Pacific ends 2026 on high cyber alert",
-        "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+        "title": "What Apple's iCloud link checks could mean for your security",
+        "url": "https://www.engadget.com/2352889/what-apple-icloud-link-checks-mean/"
       }
     ]
   },
   {
-    "title": "What causes your phone to get hot while charging and when should you be worried?",
+    "title": "How long is a new Samsung Galaxy phone actually supposed to last?",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "What causes your phone to get hot while charging and when should you be worried?",
-        "url": "https://www.engadget.com/2354132/causes-phone-hot-while-charging/"
+        "title": "How long is a new Samsung Galaxy phone actually supposed to last?",
+        "url": "https://www.engadget.com/2355966/how-long-should-samsung-galaxy-phone-last/"
       }
     ]
   },
   {
-    "title": "Don't throw away your old Fitbit: Here's what still works after the Google Health switch",
+    "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Don't throw away your old Fitbit: Here's what still works after the Google Health switch",
-        "url": "https://www.engadget.com/2354155/dont-throw-away-your-old-fitbit/"
+        "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+        "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/"
       }
     ]
   },
   {
-    "title": "The simple way to stop videos from automatically playing in any browser",
+    "title": "The meaning behind the little arrow icons on your Android phone",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "The simple way to stop videos from automatically playing in any browser",
-        "url": "https://www.engadget.com/2354192/simple-way-stop-autoplay-video-any-browser/"
+        "title": "The meaning behind the little arrow icons on your Android phone",
+        "url": "https://www.engadget.com/2355523/little-arrow-icons-meaning-android-phone/"
       }
     ]
   },
   {
-    "title": "5 disadvantages of using an OLED monitor (other than burn-in)",
+    "title": "Here's the real reason why Apple CarPlay cuts out in some areas",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "5 disadvantages of using an OLED monitor (other than burn-in)",
-        "url": "https://www.engadget.com/2343353/disadvantages-of-using-oled-monitor/"
+        "title": "Here's the real reason why Apple CarPlay cuts out in some areas",
+        "url": "https://www.engadget.com/2354861/why-apple-carplay-disconnects-in-some-areas/"
       }
     ]
   },
   {
-    "title": "Samsung is bringing an OLED display to CES with an astounding 1,100Hz refresh rate",
+    "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Samsung is bringing an OLED display to CES with an astounding 1,100Hz refresh rate",
-        "url": "https://www.engadget.com/2357835/samsung-is-bringing-an-oled-display-to-ces-with-an-astounding-1100hz-refresh-rate/"
+        "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
+        "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/"
       }
     ]
   },
   {
-    "title": "7 things you can do with your iPhone while it's locked",
+    "title": "New LG Gram Pro laptops just dropped ahead of CES 2027",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "7 things you can do with your iPhone while it's locked",
-        "url": "https://www.engadget.com/2354287/iphone-locked-screen-features-things-can-do/"
+        "title": "New LG Gram Pro laptops just dropped ahead of CES 2027",
+        "url": "https://www.engadget.com/2358915/lg-just-unveiled-several/"
       }
     ]
   },
   {
-    "title": "Your AirPods Pro 3 Might Be Eating Your iPhone's Storage",
+    "title": "Anthropic Pulls Claude 'Spyware' That Scanned User Devices",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Your AirPods Pro 3 Might Be Eating Your iPhone's Storage",
-        "url": "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/"
+        "title": "Anthropic Pulls Claude 'Spyware' That Scanned User Devices",
+        "url": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/"
       }
     ]
   },
   {
-    "title": "The iOS 27 Home Screen Upgrades You Didn't Get",
+    "title": "Apple Working on Better Under-Display Camera for iPhone",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "The iOS 27 Home Screen Upgrades You Didn't Get",
-        "url": "https://www.macrumors.com/2026/12/28/ios-27-unreleased-home-screen-changes/"
+        "title": "Apple Working on Better Under-Display Camera for iPhone",
+        "url": "https://www.macrumors.com/2026/12/29/apple-working-on-better-under-display-camera/"
       }
     ]
   },
   {
-    "title": "Why Your iPhone's Calendar May Already Show Week 1 of 2027",
+    "title": "Next-Gen iPhone 20 Screen Could Deliver Richer, Purer Colors",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Why Your iPhone's Calendar May Already Show Week 1 of 2027",
-        "url": "https://www.macrumors.com/2026/12/28/why-calendar-may-already-show-week-1-2027/"
+        "title": "Next-Gen iPhone 20 Screen Could Deliver Richer, Purer Colors",
+        "url": "https://www.macrumors.com/2026/12/29/next-gen-iphone-20-screen-deliver-richer-purer/"
       }
     ]
   },
   {
-    "title": "Leaker 'Confident' iPhone Duo 2 Will Get iPhone 18 Pro-Style Camera",
+    "title": "iPhone Air 2 Panel Suppliers Reportedly Close to Ramping Up Production",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Leaker 'Confident' iPhone Duo 2 Will Get iPhone 18 Pro-Style Camera",
-        "url": "https://www.macrumors.com/2026/12/27/iphone-duo-2-will-get-iphone-18-pro-style-camera/"
+        "title": "iPhone Air 2 Panel Suppliers Reportedly Close to Ramping Up Production",
+        "url": "https://www.macrumors.com/2026/12/29/iphone-air-2-displays-split-2027/"
       }
     ]
   },
   {
-    "title": "iPhone 20 Pro Models Rumored to Be Wider With Bigger Batteries",
+    "title": "Apple HomeView's Ethernet Wall Mount Set to Launch on January 15",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "iPhone 20 Pro Models Rumored to Be Wider With Bigger Batteries",
-        "url": "https://www.macrumors.com/2026/12/27/iphone-20-pro-to-be-wider-with-bigger-battery/"
+        "title": "Apple HomeView's Ethernet Wall Mount Set to Launch on January 15",
+        "url": "https://www.macrumors.com/2026/12/29/homeview-ethernet-wall-mount-to-launch-january-15/"
       }
     ]
   },
   {
-    "title": "Apple to Sell Limited-Edition AirTag Cases in 'Blind Boxes'",
+    "title": "Apple and Epic Have Until Tomorrow to Submit 50 Documents to Judge",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Apple to Sell Limited-Edition AirTag Cases in 'Blind Boxes'",
-        "url": "https://www.macrumors.com/2026/12/27/apple-to-sell-airtag-cases-in-blind-boxes/"
+        "title": "Apple and Epic Have Until Tomorrow to Submit 50 Documents to Judge",
+        "url": "https://www.macrumors.com/2026/12/29/apple-and-epic-have-until-tomorrow-for-documents/"
       }
     ]
   },
   {
-    "title": "What’s new in Android’s December 2026 Google System Updates",
+    "title": "iPhone 18e Rumored to Feature Camera Control",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "What’s new in Android’s December 2026 Google System Updates",
-        "url": "https://9to5google.com/2026/12/28/december-2026-google-system-updates/"
+        "title": "iPhone 18e Rumored to Feature Camera Control",
+        "url": "https://www.macrumors.com/2026/12/29/iphone-18e-camera-control-rumor/"
       }
     ]
   }

@@ -1,0 +1,54 @@
+{
+  "title": "Samsung adds hearing aid features to some Galaxy Buds models in the US",
+  "description": "Learn which Galaxy Buds get Samsung's FDA-cleared hearing aid update, software requirements, and how the test works.",
+  "section": "news",
+  "body": "Samsung is rolling out FDA-cleared hearing aid features to Galaxy Buds 3 Pro and Galaxy Buds 4 Pro users in the US. The software update turns the earbuds into over-the-counter hearing aids for adults with mild to moderate hearing loss. It also introduces a five-minute hearing test and an automatic ear protection feature for loud environments.\n\n## Hardware and system requirements in the US\n\nThe update is rolling out right now to US owners of the Galaxy Buds 3 Pro and Galaxy Buds 4 Pro. However, hardware alone is not enough to run the main Hearing Aid feature. You also need a Samsung Galaxy mobile device running Android 17 or later.\n\nSamsung distributes the update through a software package called the Hearing Care app. You do not need to manage a separate application day to day. Once the Hearing Care app installs, the three new tools appear directly in the main Galaxy Buds settings menu. Any test results you generate save to the Samsung Health app for review.\n\n## How the hearing test customizes your sound\n\nThe FDA cleared the feature for adults 18 and older who experience mild to moderate hearing loss. To personalize your audio, the built-in Hearing Test evaluates your hearing across multiple frequencies in five minutes.\n\nSamsung says the test uses clinical-grade, pure-tone audiometry similar to an evaluation in a doctor's office. The test sorts adult hearing into one of seven categories, ranging from normal to severe-to-profound loss. Samsung states that the test results are comparable to an evaluation by a professional audiologist.\n\nThe software takes those test results and delivers personalized sound amplification through the earbuds. If the automatic settings do not match your needs, you can further fine-tune the results manually. This post-launch rollout follows Apple, which added similar hearing aid software to its AirPods Pro models.\n\n## Automatic ear protection for loud settings\n\nThe final tool in the update is Hearing Protection, which works to protect your ears from future damage. This feature actively measures ambient noise when your Galaxy Buds are set to Ambient mode.\n\nIf sound levels in your environment cross 80 decibels, the software automatically reduces what you hear. Samsung says the feature can reduce perceived noise levels by up to 20 decibels. That helps cut down the risk of hearing damage when you enter loud places like concerts or noisy streets.",
+  "facts": [
+    {
+      "claim": "Samsung rolled out hearing aid features to Galaxy Buds 3 Pro and Buds 4 Pro users in the US.",
+      "url": "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/",
+      "quote": "suite of hearing aid features to Galaxy Buds 3 Pro and Buds 4 Pro"
+    },
+    {
+      "claim": "The hearing software is FDA-cleared for people with mild to moderate hearing loss.",
+      "url": "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/",
+      "quote": "perceived mild to moderate hearing loss."
+    },
+    {
+      "claim": "The hearing test takes five minutes using compatible earbuds and a phone.",
+      "url": "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/",
+      "quote": "takes just five minutes and requires compatible Galaxy Buds and a mobile phone."
+    },
+    {
+      "claim": "The Hearing Aid function requires a Samsung phone running Android 17 or later.",
+      "url": "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/",
+      "quote": "Hearing Aid requires a Galaxy device running Android 17 or later."
+    },
+    {
+      "claim": "Hearing Protection works to reduce noise over 80dB to help protect hearing.",
+      "url": "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/",
+      "quote": "works to reduce noise over 80dB to help eliminate the risk of future damage"
+    }
+  ],
+  "added_value": "This guide details the specific phone operating system requirements and menu locations US users need to set up Samsung's new Galaxy Buds hearing tools.",
+  "photo_queries": [
+    "Samsung Galaxy Buds Pro",
+    "Galaxy phone on desk",
+    "person wearing Samsung earbuds"
+  ],
+  "slug": "samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us",
+  "query": "Samsung adds hearing aid features to some Galaxy Buds models in the US",
+  "volume": 0,
+  "problems": [],
+  "sources": [
+    {
+      "url": "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/",
+      "title": "Samsung adds hearing aid features to some Galaxy Buds models in the US"
+    },
+    {
+      "url": "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/",
+      "title": "Samsung’s latest Galaxy Buds Pro update introduces hearing aid support"
+    }
+  ],
+  "created": "2026-12-30T03:15:00+00:00"
+}
