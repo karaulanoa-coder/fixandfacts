@@ -5,7 +5,7 @@
 | Выход | Статья | Главный запрос | Почему не устареет за месяц | Что перепроверить в день выхода |
 |---|---|---|---|---|
 | 2 января, 05:30 | windows-10-free-security-updates | windows 10 free security updates 2027 | программа идёт до 12 октября 2027 | условия и цена на сайте Microsoft |
-| 4 января, 05:30 | irs-refund-schedule-2027 | irs refund schedule 2027 | налоговый сезон, пик в феврале | объявила ли IRS дату начала приёма деклараций: вписать её вместо фразы «hadn't yet said» |
+| вышла 31 декабря | irs-refund-schedule-2027 | irs refund schedule 2027 | налоговый сезон, пик в феврале | объявила ли IRS дату начала приёма деклараций: вписать её вместо фразы «hadn't yet said» |
 | 6 января, 05:30 | gta-6-file-size | gta 6 file size | игра вышла 19 ноября 2026, патчи продолжаются | размер на сайте Rockstar |
 | 9 января, 05:30 | turn-off-gemini-gmail-docs | turn off gemini in gmail | постоянная проблема пользователей | названия пунктов меню в справке Google |
 | 12 января, 05:30 | apple-siri-settlement-payout-date | apple siri settlement payout date | слушание 24 февраля, выплаты после него | дата слушания и апелляции на smartphoneaisettlement.com; обновить после 24 февраля |
