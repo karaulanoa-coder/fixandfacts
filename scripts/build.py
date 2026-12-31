@@ -53,7 +53,8 @@ def main():
     org = {"@type": "Organization", "@id": URL + "/#org", "name": SITE["name"], "url": URL + "/", "logo": {"@type": "ImageObject", "url": URL + "/icon-512.png", "width": 512, "height": 512}}
     ctx = dict(site=SITE, url=URL, year=datetime.now().year, nav=nav)
     def page(t, path, **k): put(path.lstrip("/") + ("" if path.endswith(".html") else "index.html"), env.get_template(t).render(path=path, **ctx, **k))
-    page("home.html", "/", posts=posts, ld=ldjson({"@type": "WebSite", "@id": URL + "/#site", "name": SITE["name"], "url": URL + "/", "inLanguage": "en-US", "publisher": {"@id": org["@id"]}}, org))
+    by_slug = {p["slug"]: p["path"] for p in posts}  # scheduled stories get their key when they come out
+    page("home.html", "/", posts=posts, keys=[(a, by_slug[b]) for a, b in SITE.get("keys", []) if b in by_slug], ld=ldjson({"@type": "WebSite", "@id": URL + "/#site", "name": SITE["name"], "url": URL + "/", "inLanguage": "en-US", "publisher": {"@id": org["@id"]}}, org))
     for key, name in nav.items():
         page("section.html", f"/{key}/", posts=[p for p in posts if p["section"] == key], name=name, text=SITE["section_text"][key], ld=ldjson(crumbs(("Home", "/"), (name, f"/{key}/"))))
     for p in posts:
@@ -63,7 +64,7 @@ def main():
         page("post.html", p["path"], p=p, image=p["image"], more=more, ld=ldjson(story, crumbs(("Home", "/"), (SITE["sections"][p["section"]], f"/{p['section']}/"), (p["title"], p["path"]))))
     page("about.html", "/about/"); page("privacy.html", "/privacy/"); page("404.html", "/404.html", posts=posts, missing=True, noindex=True)
     if SITE["email"]: page("contact.html", "/contact/")
-    put("site.webmanifest", json.dumps({"name": SITE["name"], "short_name": SITE["name"], "start_url": BASE + "/", "display": "browser", "background_color": "#ffffff", "theme_color": "#ffffff", "icons": [{"src": f"{BASE}/icon-{n}.png", "sizes": f"{n}x{n}", "type": "image/png"} for n in (192, 512)]}))
+    put("site.webmanifest", json.dumps({"name": SITE["name"], "short_name": SITE["name"], "start_url": BASE + "/", "display": "browser", "background_color": "#e9ebee", "theme_color": "#e9ebee", "icons": [{"src": f"{BASE}/icon-{n}.png", "sizes": f"{n}x{n}", "type": "image/png"} for n in (192, 512)]}))
     put(SITE["indexnow_key"] + ".txt", SITE["indexnow_key"])
     x = html.escape
     newest = lambda ps: max(p["updated"] for p in ps)

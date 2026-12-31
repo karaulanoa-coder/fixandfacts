@@ -5,7 +5,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageOps
 import art
 from common import ROOT, SITE
 FONT = str(ROOT / "static/fonts/archivo.woff2")
-INK, ACCENT = art.INK, "#ff6b3d"
+INK = art.INK
 
 def font(size, weight):
     f = ImageFont.truetype(FONT, size); f.set_variation_by_axes([weight]); return f
@@ -30,7 +30,7 @@ def card(path, title, label, section, name):
         if len(lines) * size * 1.08 <= 370 and max(d.textlength(l, font=f) for l in lines) <= 580: break
     d.text((64, 60), label, font=font(30, 650), fill=INK)
     for i, l in enumerate(lines): d.text((64, 126 + i * size * 1.08), l, font=f, fill=INK)
-    d.text((64, 540), SITE["name"], font=font(34, 800), fill=INK)
+    m = logo(56); im.paste(m, (64, 530), m); d.text((134, 540), SITE["name"], font=font(34, 800), fill=INK)
     path.parent.mkdir(parents=True, exist_ok=True); im.save(path, optimize=True)
 
 def photo(out, slug, src):
@@ -40,9 +40,14 @@ def photo(out, slug, src):
     im.save(out / f"img/{slug}-1600.jpg", quality=84, optimize=True, progressive=True)
     ImageOps.fit(im, (1200, 630), Image.LANCZOS).save(out / f"og/{slug}.jpg", quality=86, optimize=True)
 
+def logo(size):
+    svg = (ROOT / "static/icon.svg").read_text().replace("<svg ", f'<svg width="{size}" height="{size}" ', 1)
+    return Image.open(io.BytesIO(bytes(resvg_py.svg_to_bytes(svg_string=svg)))).convert("RGBA")
+
 def icons(out):
-    S = 512; im = Image.new("RGB", (S, S), INK); d = ImageDraw.Draw(im); k = S / 64
-    d.polygon([(x * k, y * k) for x, y in [(18, 14), (46, 14), (46, 23), (28, 23), (28, 31), (43, 31), (43, 40), (28, 40), (28, 51), (18, 51)]], fill="white")
-    d.ellipse([39 * k, 40 * k, 51 * k, 52 * k], fill=ACCENT)
-    im.save(out / "icon-512.png"); im.resize((192, 192), Image.LANCZOS).save(out / "icon-192.png")
-    im.resize((180, 180), Image.LANCZOS).save(out / "apple-touch-icon.png"); im.save(out / "favicon.ico", sizes=[(32, 32), (48, 48)])
+    """Every icon is made from static/icon.svg."""
+    def tile(size, share=.72, bg="#e9ebee"):
+        im = Image.new("RGB", (size, size), bg); m = logo(round(size * share)); o = (size - m.width) // 2
+        im.paste(m, (o, o), m); return im
+    for n in (512, 192): tile(n).save(out / f"icon-{n}.png")
+    tile(180).save(out / "apple-touch-icon.png"); logo(48).save(out / "favicon.ico", sizes=[(32, 32), (48, 48)])
