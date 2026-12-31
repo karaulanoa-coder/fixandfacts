@@ -1,4 +1,5 @@
-import json, re
+import json, os, re
+from datetime import datetime, timezone
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SITE = json.loads((ROOT / "site.json").read_text())
@@ -14,6 +15,11 @@ def slugify(s):
 
 def load(folder):
     return [json.loads(p.read_text()) for p in sorted(folder.glob("*.json"))]
+
+def live(posts, now=None):
+    """Stories whose publication time has come. PREVIEW=1 shows scheduled ones too (local check only)."""
+    now = now or datetime.now(timezone.utc)
+    return [p for p in posts if os.environ.get("PREVIEW") or datetime.fromisoformat(p["published"]) <= now]
 
 def save(folder, post):
     folder.mkdir(parents=True, exist_ok=True)

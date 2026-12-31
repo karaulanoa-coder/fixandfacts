@@ -3,7 +3,7 @@ import json, os, re, sys, time
 from datetime import datetime, timezone
 import requests
 from bs4 import BeautifulSoup
-from common import SITE, DATA, DRAFTS, POSTS, UA, slugify, save, load
+from common import SITE, DATA, DRAFTS, POSTS, UA, slugify, save, load, live
 from gate import check
 
 PROMPT = """You write for an English-language tech site read by ordinary people, mostly in the US.
@@ -73,7 +73,7 @@ def draft(topic, fetch=page_text, model=ask):
             if len(t) > 600: texts[s["url"]] = t
         except Exception as e: print("source skipped", s["url"], e, file=sys.stderr)
     if len({u.split("/")[2] for u in texts}) < 2: return None
-    prompt = PROMPT.format(topic=topic["title"], sections=json.dumps(SITE["sections"]), published="\n".join(f"/{p['section']}/{p['slug']}/ {p['title']}" for p in load(POSTS)[-60:]), sources="\n\n".join(f"[{u}]\n{t}" for u, t in texts.items()))
+    prompt = PROMPT.format(topic=topic["title"], sections=json.dumps(SITE["sections"]), published="\n".join(f"/{p['section']}/{p['slug']}/ {p['title']}" for p in live(load(POSTS))[-60:]), sources="\n\n".join(f"[{u}]\n{t}" for u, t in texts.items()))
     post = model(prompt); bad = check(post, texts)
     if bad:  # one chance to repair
         post = model(prompt + "\n\nYour previous draft:\n" + json.dumps(post) + "\n\nFix every problem:\n- " + "\n- ".join(bad)); bad = check(post, texts)

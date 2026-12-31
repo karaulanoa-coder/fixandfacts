@@ -1,0 +1,64 @@
+{
+  "title": "Apple Siri settlement payout date: when to expect it",
+  "description": "No payment date is set for Apple's $250 million Siri settlement. See the earliest realistic window, how much you may get, and what could delay it.",
+  "section": "money",
+  "body": "There's no payout date yet for Apple's $250 million Siri settlement. A judge is due to consider final approval on February 24, 2027, and no money can go out before that. If the deal is approved and nobody appeals, payments could arrive between late March and late May. An appeal would push them back, possibly by a long way.\n\nThat window is our own estimate from the settlement agreement, not a promise from the court or Apple.\n\n## What has to happen before you get paid?\n\n1. **The judge approves the deal.** The hearing is set for 9 a.m. on February 24 in San Jose, California. The court can move it.\n2. **The time to appeal runs out.** That's normally 30 days after the final judgment, which would be late March if the judge rules on the day.\n3. **The money goes out.** The agreement calls for payments within 60 days after that, or as soon as practicable.\n\nAn appeal stops the clock at step two. That's a real possibility: Settlement Insight, a site that follows these cases, counted eight objections by mid-December, and someone whose objection is rejected can appeal. Even a dispute over the lawyers' fees alone would hold up everyone's payment.\n\n## How much will you get?\n\nThe starting figure is $25 for each eligible iPhone. If relatively few people claimed, it can rise to as much as $95. If a lot did, it can fall below $25. Legal fees and running costs come out of the $250 million first, and the final amount won't be known until the claims have been checked.\n\nEach phone needed its own claim, so a family with three eligible iPhones could get three payments.\n\n## Can you still file a claim?\n\nThe deadline was December 21, 2026, and the official site doesn't mention an extension. The deal covers people in the US who bought one of these phones there between June 10, 2024 and March 29, 2025:\n\n- iPhone 15 Pro or 15 Pro Max;\n- iPhone 16, 16e, 16 Plus, 16 Pro or 16 Pro Max.\n\nIf you qualified but didn't claim or opt out, you won't be paid, and you give up the right to sue Apple over the same issue. The case is about Siri features that Apple advertised and buyers say they didn't get. Apple settled without admitting wrongdoing.\n\n## How will the money arrive?\n\nBy paper check or digital payment, depending on what you picked on the claim form. Digital payment was only open to people who filed online.\n\nCash a paper check promptly. It expires 120 days after it's issued, and you then have only a short time to ask for a new one. If you've moved since filing, give the administrator your new address through the [official settlement site](https://www.smartphoneaisettlement.com/) or by calling 1-888-988-8945.\n\n## Watch out for fake payout messages\n\nA long wait suits scammers. Nobody needs a fee, your Apple password or your card number to \"release\" this payment. If a message asks for one, don't reply. Type the official address yourself and run through [five checks for settlement emails](/money/settlement-email-real-or-scam-five-checks-before-you-claim/).",
+  "facts": [
+    {
+      "claim": "Payment depends on appeals.",
+      "url": "https://www.smartphoneaisettlement.com/media/i5lkyn3g/apple_ai_iphone_settlement_notice.pdf",
+      "quote": "If there is no appeal, your settlement benefit will be processed promptly"
+    },
+    {
+      "claim": "Unused money doesn't return to Apple.",
+      "url": "https://www.smartphoneaisettlement.com/media/mhjl0ssw/apple_ai_iphone_settlement_settlement_agreement.pdf",
+      "quote": "In no event shall any residual funds revert to Apple"
+    },
+    {
+      "claim": "Payments within 60 days of the effective date.",
+      "url": "https://settlementinsight.com/smartphone-settlement-payout-date",
+      "quote": "within sixty (60) calendar days after the Effective Date or as soon as practicable thereafter"
+    }
+  ],
+  "added_value": "Works out a realistic payment window from the court schedule and the agreement, explains what an appeal would do, and warns about check expiry and scams.",
+  "photo_queries": [
+    "iPhone 16 Pro"
+  ],
+  "slug": "apple-siri-settlement-payout-date",
+  "query": "apple siri settlement payout date",
+  "volume": 0,
+  "problems": [],
+  "sources": [
+    {
+      "url": "https://www.smartphoneaisettlement.com/",
+      "title": "Smartphone AI Settlement, official site"
+    },
+    {
+      "url": "https://www.smartphoneaisettlement.com/media/i5lkyn3g/apple_ai_iphone_settlement_notice.pdf",
+      "title": "Notice of class action settlement (PDF), settlement administrator"
+    },
+    {
+      "url": "https://www.smartphoneaisettlement.com/media/mhjl0ssw/apple_ai_iphone_settlement_settlement_agreement.pdf",
+      "title": "Settlement agreement (PDF), Landsheft v. Apple"
+    },
+    {
+      "url": "https://settlementinsight.com/smartphone-settlement-payout-date",
+      "title": "Smartphone settlement payout date, Settlement Insight"
+    },
+    {
+      "url": "https://9to5mac.com/2026/12/20/apple-siri-settlement-claim-deadline/",
+      "title": "Apple's $250 million Siri settlement deadline is today, 9to5Mac"
+    }
+  ],
+  "created": "2026-12-31T10:30:00+00:00",
+  "photo": {
+    "alt": "Gold iPhone 16 Pro Max lying face down on a dark laptop",
+    "author": "Padgriffin",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:IPhone_16_Pro_Max_Desert_Titanium_Rear.png"
+  },
+  "published": "2027-01-12T05:30:00+00:00",
+  "updated": "2027-01-12T05:30:00+00:00",
+  "reviewed_by": "Claude"
+}

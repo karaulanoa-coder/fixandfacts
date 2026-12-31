@@ -1,0 +1,59 @@
+{
+  "title": "GTA 6 file size: how to make room on PS5 and Xbox",
+  "description": "GTA 6 needs up to 212 GB of free space. See what to move first, why a USB drive won't run the game, and which SSD fits your PS5 or Xbox.",
+  "section": "devices",
+  "body": "GTA 6 needs up to 212 GB of free space, according to Rockstar, with the exact figure depending on your console. Buying the boxed edition doesn't help, because there's a download code inside instead of a disc. If you're short on room, move other games to a USB drive before you spend money on a bigger SSD.\n\n## Can you play GTA 6 from a USB drive?\n\nNo, not on either console. This is the detail that catches people out, because a USB drive looks like the cheap answer.\n\n| Storage | PS5 | Xbox Series X and S |\n|---|---|---|\n| Built-in drive | Plays GTA 6 | Plays GTA 6 |\n| Added fast storage | M.2 SSD plays it | Storage Expansion Card plays it |\n| USB drive | Can hold PS5 games, can't run them | Can hold Series X and S games, can't run them |\n\nUSB storage is still useful. It runs PS4 games on a PS5, and Xbox One, Xbox 360 and original Xbox games on a Series X or S. Moving those older games out frees up fast storage for the ones that need it.\n\n## How to free up space on a PS5\n\n1. Plug a USB drive of 250 GB to 8 TB straight into the console, not through a hub. It needs to support 5 Gbps or faster.\n2. Go to **Settings > Storage > USB Extended Storage** and format the drive. This erases everything on it.\n3. Open your **Game Library**, highlight a game and press the **Options** button.\n4. Choose **Move Games and Apps**, pick what you want to shift, then select **Move**.\n\nWhen you want a PS5 game back, copy it to the console from the same menu. That takes far less effort than downloading it again on a slow connection.\n\nOn Xbox, open **My games & apps** and start with the largest games you no longer play.\n\n## Which SSD works in a PS5?\n\nAny PS5 can take an extra M.2 drive, but not every M.2 drive fits. Look for these in the listing:\n\n- **Type:** PCIe Gen4 x4 NVMe. M.2 SATA drives don't work.\n- **Speed:** Sony recommends a read speed of 5,500 MB/s or more.\n- **Capacity:** 250 GB to 8 TB. With GTA 6 taking up to 212 GB, a 250 GB drive is nearly full from day one, so 1 TB makes more sense.\n- **Heatsink:** required. The drive and heatsink together can be up to 11.25 mm thick.\n\nUpdate the console's software before you install it. The PS5 formats the new drive on first use, so copy off anything you want to keep.\n\n## What about Xbox Series X and S?\n\nThe choice is simpler. To run GTA 6 from added storage, you need a Storage Expansion Card made for the Series X and S, which plugs into the slot on the back. An ordinary USB SSD won't do, however fast it is.\n\nSeries S owners feel the squeeze most. On the 512 GB model, one game can take more than a third of the drive before you count the system's own files.\n\nIf you're choosing a console mainly for this game, storage is worth weighing alongside picture quality. Our [PS5 Slim and PS5 Pro comparison](/compare/ps5-slim-vs-ps5-pro-which-one-fits-your-tv/) covers the rest.",
+  "facts": [
+    {
+      "claim": "GTA 6 needs up to 212 GB.",
+      "url": "https://support.rockstargames.com/articles/M6h7B5fJZMwG1dnzQkt4Z/grand-theft-auto-vi-installation-requirements",
+      "quote": "up to 212 GB of available space"
+    },
+    {
+      "claim": "Boxed editions contain a code.",
+      "url": "https://www.pushsquare.com/news/2026/11/gta-6-ps5-file-size-confirmed-to-be-212gb-physical-map-available-but-not-in-boxed-copies",
+      "quote": "code in a box"
+    }
+  ],
+  "added_value": "Turns the official size into a practical plan: which storage can run the game, how to move old games first, and which SSD specs matter.",
+  "photo_queries": [
+    "PS5 controller"
+  ],
+  "slug": "gta-6-file-size",
+  "query": "gta 6 file size",
+  "volume": 0,
+  "problems": [],
+  "sources": [
+    {
+      "url": "https://support.rockstargames.com/articles/M6h7B5fJZMwG1dnzQkt4Z/grand-theft-auto-vi-installation-requirements",
+      "title": "Grand Theft Auto VI installation requirements, Rockstar Games Support"
+    },
+    {
+      "url": "https://www.pushsquare.com/news/2026/11/gta-6-ps5-file-size-confirmed-to-be-212gb-physical-map-available-but-not-in-boxed-copies",
+      "title": "GTA 6 PS5 file size confirmed to be 212GB, Push Square"
+    },
+    {
+      "url": "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/",
+      "title": "USB extended storage on PS5 consoles, PlayStation Support"
+    },
+    {
+      "url": "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/",
+      "title": "How to add an M.2 SSD to a PS5 console, PlayStation Support"
+    },
+    {
+      "url": "https://news.xbox.com/en-us/2020/09/24/xbox-series-x-and-xbox-series-s-custom-storage-solution-primer/",
+      "title": "Storage options for Xbox Series X and Series S, Xbox Wire"
+    }
+  ],
+  "created": "2026-12-31T10:30:00+00:00",
+  "photo": {
+    "alt": "Close-up of the joysticks and PS button on a black PlayStation 5 DualSense controller",
+    "author": "Chris Woodrich",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Playstation_5_DualSense_controller_in_Midnight_Black,_2026-02-07_(detail_of_joysticks).jpg"
+  },
+  "published": "2027-01-06T05:30:00+00:00",
+  "updated": "2027-01-06T05:30:00+00:00",
+  "reviewed_by": "Claude"
+}

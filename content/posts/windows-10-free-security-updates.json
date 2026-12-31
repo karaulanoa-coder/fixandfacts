@@ -1,0 +1,60 @@
+{
+  "title": "Windows 10 free updates until 2027: how to get them",
+  "description": "Microsoft now offers Windows 10 security updates until October 12, 2027. See which PCs qualify, how to skip the $30 fee, and what isn't covered.",
+  "section": "devices",
+  "body": "You can keep a Windows 10 PC patched until October 12, 2027, and you don't have to pay for it. The updates aren't automatic, though: you need to enroll in Microsoft's Extended Security Updates (ESU) program. If you've already signed up, you're covered to the new date and can stop here.\n\nRegular support for Windows 10 ended on October 14, 2025. The ESU program was meant to run for one year after that, until Microsoft added a second in June 2026 without much fanfare.\n\n## How do you get the updates for free?\n\nThere are three ways to enroll, and they all lead to the same updates.\n\n| Option | Cost | What it involves |\n|---|---|---|\n| Sync your PC settings | Free | Windows backs up your settings to your Microsoft account |\n| Microsoft Rewards | 1,000 points | You redeem points you've already earned |\n| One-time purchase | $30 plus tax | You pay and don't have to turn on the sync |\n\nOne enrollment covers up to 10 PCs on the same Microsoft account. Even the paid option needs a Microsoft account, so a local account alone won't do.\n\n## How to enroll your PC\n\n1. Open **Settings > Update & Security > Windows Update** and install everything that's waiting.\n2. Look for **Enroll now** on the same page and select it.\n3. Sign in with a Microsoft account that has administrator rights. A child account won't work.\n4. Choose one of the three options and finish the prompts.\n5. On your other Windows 10 PCs, sign in with the same account, select **Enroll now**, then **Add device**.\n\nYou can join at any point before the program ends. Waiting has a cost, however: until you enroll, the PC goes without the new security fixes.\n\n## Why is the \"Enroll now\" button missing?\n\nCheck these first:\n\n- **Your version.** The PC must run Windows 10 version 22H2. Press the Windows key, type `winver` and press Enter to see yours.\n- **Pending updates.** Microsoft requires the latest Windows update, plus a preparation package called KB5126256.\n- **A work or school PC.** Computers joined to a company domain or managed by an employer can't use the consumer program. Ask your IT department.\n\n## What don't you get?\n\nESU delivers only the security fixes Microsoft rates critical or important. There are no new features, no fixes for ordinary bugs and no technical support.\n\nMicrosoft 365 apps such as Word and Excel are on a separate schedule. They'll keep getting security updates on Windows 10 until October 10, 2028.\n\n## Should you move to Windows 11 instead?\n\nIf your PC can run it, the upgrade is free and saves you from facing this deadline again. The usual obstacles on older machines are the processor, which has to be on Microsoft's supported list, and a security chip called TPM 2.0. You also need at least 4 GB of memory and 64 GB of storage. The Windows Update page will tell you whether your PC qualifies.\n\nEnrolling in ESU doesn't block a later upgrade. For a PC that can't make the jump, it buys you until October 2027 to choose a replacement without rushing.",
+  "facts": [
+    {
+      "claim": "Paid option costs $30.",
+      "url": "https://www.microsoft.com/en-us/windows/extended-security-updates?r=1",
+      "quote": "One-time purchase of $30 USD or local currency equivalent plus applicable tax"
+    },
+    {
+      "claim": "Program extended to October 12, 2027.",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-quietly-extends-free-windows-10-esu-support-to-october-2027/",
+      "quote": "Coverage will now be available through October 12, 2027"
+    },
+    {
+      "claim": "People need time to move.",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-quietly-extends-free-windows-10-esu-support-to-october-2027/",
+      "quote": "We understand that moving to a new PC can take time"
+    }
+  ],
+  "added_value": "Compares the three enrollment options, explains why the enroll button may be missing, and helps readers decide between ESU and Windows 11.",
+  "photo_queries": [
+    "laptop on desk"
+  ],
+  "slug": "windows-10-free-security-updates",
+  "query": "windows 10 free security updates 2027",
+  "volume": 0,
+  "problems": [],
+  "sources": [
+    {
+      "url": "https://www.microsoft.com/en-us/windows/extended-security-updates?r=1",
+      "title": "Windows 10 Extended Security Updates, Microsoft"
+    },
+    {
+      "url": "https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025",
+      "title": "Windows 10 support has ended on October 14, 2025, Microsoft Support"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/windows/windows-11-specifications",
+      "title": "Windows 11 specs and system requirements, Microsoft"
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-quietly-extends-free-windows-10-esu-support-to-october-2027/",
+      "title": "Microsoft quietly extends free Windows 10 ESU support to October 2027, BleepingComputer"
+    }
+  ],
+  "created": "2026-12-31T10:30:00+00:00",
+  "photo": {
+    "alt": "Black HP laptop running Windows 10 on a store display table",
+    "author": "Rowanswiki",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:HP_Laptop_at_Best_Buy_Edmonton_2020.jpg"
+  },
+  "published": "2027-01-02T05:30:00+00:00",
+  "updated": "2027-01-02T05:30:00+00:00",
+  "reviewed_by": "Claude"
+}

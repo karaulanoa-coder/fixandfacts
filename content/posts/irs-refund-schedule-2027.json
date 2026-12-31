@@ -1,0 +1,72 @@
+{
+  "title": "IRS refund schedule 2027: when your money arrives",
+  "description": "Most e-filers get a refund in about three weeks, but some must wait until mid-February. Here's how to track yours and spot a fake IRS text.",
+  "section": "money",
+  "body": "Most people who e-file and choose direct deposit get their tax refund in about three weeks. A mailed return takes six weeks or more. If you claim the Earned Income Tax Credit or the Additional Child Tax Credit, the IRS can't send any of your refund before mid-February, however early you file.\n\nMany sites publish calendars that match a filing date to an exact payday. The IRS doesn't, and it warns against counting on a refund by a certain date. Treat those charts as estimates. When we checked on December 31, the IRS hadn't yet said which day it will start accepting 2026 returns.\n\n## How long will your refund take?\n\n| How you file | When tracking starts | Typical wait |\n|---|---|---|\n| E-file, current year | 24 hours after filing | About 3 weeks |\n| E-file with EITC or ACTC | 24 hours after filing | Not before mid-February |\n| Paper return by mail | 4 weeks after filing | 6 weeks or more |\n\nThe mid-February rule comes from a federal law meant to give the IRS time to catch fraud. It holds back the entire refund, not only the part that comes from the credit. After the money is released, your bank may need extra time to post it, especially around a weekend or holiday.\n\n## How do you check your refund?\n\nUse **Where's My Refund?** on IRS.gov or the IRS app. You'll need three things from your return:\n\n- your Social Security number or ITIN;\n- your filing status;\n- the exact refund amount in whole dollars.\n\nYou'll see one of three stages: Return Received, Refund Approved or Refund Sent. A personal refund date appears once the return is approved. The tool updates once a day, so checking every hour won't tell you anything new.\n\n## Can you still get a paper check?\n\nOnly in limited cases. The IRS generally stopped mailing refund checks to individuals after September 30, 2025.\n\nIf you leave out your bank details, or the account number is wrong, expect a letter called CP53E. You usually have 30 days to add or correct the details in your IRS Online Account. If you don't, a check goes out after six weeks. You only get one chance to fix it, so compare the routing and account numbers with your bank's before you file.\n\nNo bank account? Some prepaid debit cards and payment apps can accept a refund, provided they give you a routing number and an account number.\n\n## What slows a refund down?\n\nThe common causes are dull but avoidable: a missing signature, a math error or a wrong account number. Amended returns also take longer. And if you owe back taxes, child support or certain other government debts, the IRS can take that money out of your refund first.\n\n## Is that IRS refund text real?\n\nNo. Messages saying your refund is \"approved\" or \"processed\" and asking you to tap a link are a well-known scam. The IRS says it won't call, text or email to ask for your bank details. A real CP53E notice arrives on paper.\n\nDon't use the link. Go to IRS.gov yourself, forward the text to 7726, then delete it. If you've already typed in your Social Security number, follow the steps at [IdentityTheft.gov](https://www.identitytheft.gov/). Similar tricks turn up in [fake settlement emails](/money/settlement-email-real-or-scam-five-checks-before-you-claim/).",
+  "facts": [
+    {
+      "claim": "Credits delay refunds to mid-February.",
+      "url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/when-to-expect-your-refund-if-you-claimed-the-earned-income-tax-credit-or-additional-child-tax-credit",
+      "quote": "cannot issue these refunds before mid-February"
+    },
+    {
+      "claim": "Most refunds take less than 21 days.",
+      "url": "https://www.irs.gov/individuals/get-ready-to-file-your-taxes",
+      "quote": "less than 21 days"
+    },
+    {
+      "claim": "E-filing with direct deposit is fastest.",
+      "url": "https://www.irs.gov/individuals/get-ready-to-file-your-taxes",
+      "quote": "fastest and most secure"
+    }
+  ],
+  "added_value": "Replaces unofficial payday calendars with the IRS's own timings in one table, explains the CP53E letter and one-time bank fix, and shows how to tell a fake refund text.",
+  "photo_queries": [
+    "IRS building"
+  ],
+  "slug": "irs-refund-schedule-2027",
+  "query": "irs refund schedule 2027",
+  "volume": 0,
+  "problems": [],
+  "sources": [
+    {
+      "url": "https://www.irs.gov/refunds",
+      "title": "Refunds, IRS"
+    },
+    {
+      "url": "https://www.irs.gov/refunds/about-wheres-my-refund",
+      "title": "About Where's My Refund?, IRS"
+    },
+    {
+      "url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/when-to-expect-your-refund-if-you-claimed-the-earned-income-tax-credit-or-additional-child-tax-credit",
+      "title": "When to expect your refund if you claimed the EITC or ACTC, IRS"
+    },
+    {
+      "url": "https://www.irs.gov/individuals/get-ready-to-file-your-taxes",
+      "title": "Get ready to file your taxes, IRS"
+    },
+    {
+      "url": "https://www.irs.gov/newsroom/irs-reminder-get-ready-now-for-2027-filing-season",
+      "title": "Get Ready now for 2027 filing season, IRS"
+    },
+    {
+      "url": "https://www.taxpayeradvocate.irs.gov/news/tax-tips/is-that-cp53e-notice-from-the-irs-a-scam/2026/05/",
+      "title": "Is that CP53E notice from the IRS a scam?, Taxpayer Advocate Service"
+    },
+    {
+      "url": "https://consumer.ftc.gov/consumer-alerts/2026/01/text-or-email-about-your-tax-refund-scam",
+      "title": "That text or email about your tax refund is a scam, FTC"
+    }
+  ],
+  "created": "2026-12-31T10:30:00+00:00",
+  "photo": {
+    "alt": "Stone wall with the words Internal Revenue Service beside the entrance of the IRS building in Washington, D.C.",
+    "author": "G. Edward Johnson",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:IRS_entrance_Washington_DC_2026-10-07_14-48-16.jpg"
+  },
+  "published": "2027-01-04T05:30:00+00:00",
+  "updated": "2027-01-04T05:30:00+00:00",
+  "reviewed_by": "Claude"
+}

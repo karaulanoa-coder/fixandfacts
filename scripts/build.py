@@ -3,7 +3,7 @@ from datetime import datetime, timezone, timedelta
 from email.utils import format_datetime
 import markdown
 from jinja2 import Environment, FileSystemLoader
-from common import ROOT, SITE, POSTS, load
+from common import ROOT, SITE, POSTS, load, live
 import art, cards
 OUT, URL = ROOT / "dist", SITE["url"].rstrip("/")
 BASE = os.environ.get("BASE_PATH", "").rstrip("/")  # set by GitHub Pages: "/fixandfacts" until the custom domain is connected, then empty
@@ -39,7 +39,7 @@ def picture(p):
 def main():
     shutil.rmtree(OUT, ignore_errors=True); shutil.copytree(ROOT / "static", OUT / "static")
     shutil.move(OUT / "static/icon.svg", OUT / "icon.svg"); cards.icons(OUT)
-    posts = sorted(load(POSTS), key=lambda p: p["published"], reverse=True)
+    posts = sorted(live(load(POSTS)), key=lambda p: p["published"], reverse=True)
     for p in posts:
         p["date"], p["pub"] = datetime.fromisoformat(p["updated"]), datetime.fromisoformat(p["published"]); p["path"] = f"/{p['section']}/{p['slug']}/"
         p["html"], p["toc"] = anchors(md(p["body"])); p["mins"] = max(1, round(len(p["body"].split()) / 220))

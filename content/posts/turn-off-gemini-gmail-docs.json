@@ -1,0 +1,52 @@
+{
+  "title": "How to turn off Gemini in Gmail and Google Docs",
+  "description": "Three Google switches control Gemini in Gmail and Docs. Find the one that removes the pop-ups, and see which handy features you'd lose with it.",
+  "section": "ai",
+  "body": "To turn off Gemini in Google Docs and across Google's other work apps, open Gmail's settings on a computer and switch off **Google Workspace smart features**. Gmail's own AI extras sit behind a second switch on the same page. The two work separately, which is why people turn one off and still see AI everywhere.\n\n## Which switch does what?\n\n| Setting | What it controls | What you lose |\n|---|---|---|\n| Smart features in Gmail, Chat and Meet | Help inside those three apps | Smart Compose, Smart Reply, summary cards, automatic inbox categories |\n| Smart features in Google Workspace | Features that work across apps, including Gemini summaries and the pop-ups in Docs | Gmail flights in Calendar, personalized Drive search |\n| Smart features in other Google products | Maps, Wallet, the Gemini app and Search | Restaurant bookings in Maps, passes in Wallet |\n\nIf you only want Gemini out of your documents, the middle one is the place to start.\n\n## How to turn off Gemini in Google Docs\n\n1. Open Gmail on a computer, click the gear icon and choose **See all settings**.\n2. On the **General** tab, scroll down to **Google Workspace smart features**.\n3. Click **Manage Workspace smart feature settings**.\n4. Turn off the first option, for Google Workspace, and click **Save**.\n\nIs the box at the bottom of the page your only complaint? There's a lighter fix. In a document, click **Gemini** in the top menu, open the bottom bar preferences and turn the bar off. Everything else stays as it was.\n\nAsking Gemini to remove itself doesn't work, as a TechCrunch writer found out.\n\n## How to turn off Gemini in Gmail\n\n1. In Gmail on a computer, go back to **See all settings > General**.\n2. Find **Smart features**.\n3. Clear the box that says **Turn on smart features in Gmail, Chat, and Meet**.\n\nThink twice about this one if you rely on the Promotions and Social tabs. Automatic sorting belongs to the same switch, so your inbox may look a lot busier afterward.\n\n## Why is Gemini still there?\n\nSome features have their own controls. Conversation summaries and Smart Reply in Google Chat, for example, stay on until you turn them off in Chat.\n\nA work or school account is another possible reason. Your organization may manage which Gemini tools appear, so ask the administrator if a setting is missing or keeps coming back.\n\nWhere you live matters too. In the UK, Switzerland, Japan and the European Economic Area, these settings are off by default.\n\n## Does this stop Google from using your data?\n\nPartly. Google says that turning a setting off stops it from using your content to provide those features and to improve them from then on. Whatever its systems have already learned may remain. The switch also doesn't delete your emails or documents, or stop Google from storing them.\n\nFor what Gemini itself will and won't do, see our guide to [its new cryptography limits](/ai/gemini-cryptography-limits/).",
+  "facts": [
+    {
+      "claim": "Gmail has its own checkbox.",
+      "url": "https://support.google.com/gemini/answer/15604322",
+      "quote": "Turn on smart features in Gmail, Chat, and Meet"
+    },
+    {
+      "claim": "Workspace settings live in Gmail.",
+      "url": "https://support.google.com/gemini/answer/15604322",
+      "quote": "Manage Workspace smart feature settings"
+    },
+    {
+      "claim": "The Docs bar can be hidden separately.",
+      "url": "https://techcrunch.com/2026/06/18/how-to-turn-off-ai-in-your-google-docs/",
+      "quote": "bottom bar preferences"
+    }
+  ],
+  "added_value": "Maps Google's three separate switches to what each removes and costs, gives a lighter fix for the Docs bar, and explains why Gemini can remain visible.",
+  "photo_queries": [
+    "laptop with email"
+  ],
+  "slug": "turn-off-gemini-gmail-docs",
+  "query": "turn off gemini in gmail",
+  "volume": 0,
+  "problems": [],
+  "sources": [
+    {
+      "url": "https://support.google.com/gemini/answer/15604322",
+      "title": "Learn about smart features and controls, Google Help"
+    },
+    {
+      "url": "https://techcrunch.com/2026/06/18/how-to-turn-off-ai-in-your-google-docs/",
+      "title": "How to get the AI pop-ups in your Google Docs to go away, TechCrunch"
+    }
+  ],
+  "created": "2026-12-31T10:30:00+00:00",
+  "photo": {
+    "alt": "Open laptop glowing in a dark room with an email inbox on the screen",
+    "author": "Jay Wennington jaywennington",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Reading_mail_at_night_(Unsplash).jpg"
+  },
+  "published": "2027-01-09T05:30:00+00:00",
+  "updated": "2027-01-09T05:30:00+00:00",
+  "reviewed_by": "Claude"
+}

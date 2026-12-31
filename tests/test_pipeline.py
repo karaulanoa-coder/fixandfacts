@@ -98,3 +98,13 @@ def test_photo_covers_are_free_to_reuse_and_credited():
 def test_gate_catches_empty_headings_and_dead_links():
     p = good(); p["body"] += "\n\n## Conclusion\n\nSee [this](/news/nothing-here/)."
     bad = " ".join(gate.check(p, TEXTS)); assert "says nothing" in bad and "does not exist" in bad
+
+def test_scheduled_stories_wait_for_their_time(tmp_path, monkeypatch):
+    from common import live, load, POSTS
+    monkeypatch.delenv("PREVIEW", raising=False)
+    now = datetime.now(timezone.utc)
+    old, new = ({"published": (now + timedelta(hours=h)).isoformat()} for h in (-1, 1))
+    assert live([old, new]) == [old] and live([old, new], now + timedelta(hours=2)) == [old, new]
+    later = load(POSTS)[0] | {"slug": "not-yet", "title": "A story that is not out yet", "published": new["published"], "updated": new["published"]}
+    monkeypatch.setattr(build, "load", lambda folder: load(folder) + [later]); monkeypatch.setattr(build, "OUT", tmp_path); build.main()
+    assert not any("not-yet" in f.read_text() for f in [*tmp_path.rglob("*.html"), *tmp_path.glob("*.xml")])
