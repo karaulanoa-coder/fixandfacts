@@ -1,0 +1,80 @@
+{
+  "title": "Google Gemini code stolen: is your data safe?",
+  "description": "A hacker copied code for two Gemini 4 models over Christmas. Here's what Google confirmed, what it left out, and whether you need to do anything.",
+  "section": "ai",
+  "body": "Someone broke into a Google test system over Christmas and copied code for two of its AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. Google says it sees no sign that customer or user data was accessed, and it hasn't asked anyone to change a password. What it hasn't said is whether the thief also got the most valuable part of the models.\n\nGoogle disclosed the break-in on December 29. The same day, its parent company Alphabet reported it to the US Securities and Exchange Commission as a material cybersecurity incident.\n\n## What was stolen, and what wasn't?\n\n| Question | What Google says |\n|---|---|\n| When did it happen? | December 24 and 25, 2026 |\n| Where? | A standalone cloud environment for testing Gemini models |\n| How did they get in? | Through a vulnerability \"involving an employee credential\" |\n| What was copied? | Code from versions of Hydrogen and Carbon |\n| Customer, user or training data? | No signs of unauthorized access |\n| Tampering with the models? | No signs |\n| Other models, including unreleased ones? | No signs they were reached |\n| Did the model weights leak? | Not addressed |\n\n\"No signs\" describes what investigators have found so far, and the inquiry is still open.\n\n## Why do the model weights matter?\n\nCode describes how a model is built and run. Weights are the numbers it learned in training, and they're what makes it any good. With the weights and enough computing power, someone could run their own copy of the model and try to strip out its safety limits.\n\nGoogle's statement and its SEC filing mention only code. Juan Andres Guerrero-Saade of the security firm SentinelOne said the theft is \"not all that worrying\" if it covers just the software that runs the model. Weights, he said, would be a bigger concern.\n\nA person familiar with the investigation told the Financial Times that rebuilding either model from the stolen code would be hard.\n\n## Is the FBI investigating?\n\nThe Financial Times reports that it is, citing a source who says Google told the bureau about the break-in. The FBI would neither confirm nor deny it. Google says only that it's working with law enforcement to identify the attacker. It hasn't named a suspect or blamed a country, and it sees no sign that an insider was involved.\n\n## Do Gemini users need to do anything?\n\nGoogle's statement gives users no instructions, and it says its products are working normally. The credential involved belonged to an employee, so nothing here suggests your Google password leaked.\n\nBe wary of messages that say otherwise. Big breaches give scammers a ready-made story, so if an email about the \"Gemini hack\" wants you to log in, don't use its link. Open your Google account yourself and look there. The same habit defeats most [fake settlement emails](/money/settlement-email-real-or-scam-five-checks-before-you-claim/).\n\n## Is Siri affected?\n\nProbably not. Apple's AI models were built with Google's Gemini technology, but MacRumors notes that Apple has said it doesn't use the versions Google offers its own customers. That's the site's reading, not a statement from Apple about this theft.\n\n## Is this the same as the Mistral breach?\n\nNo. French AI company Mistral recently disclosed a separate break-in involving its Vibe coding tool, and that one may have exposed customer files. An intruder reached some of the Vibe workspaces created on November 3 and 4, and Mistral can't say exactly what was copied.\n\nIf Mistral emailed you about it, replace any passwords, tokens or keys you stored in Vibe and check those accounts for activity you don't recognize.",
+  "facts": [
+    {
+      "claim": "The break-in took place on December 24 and 25 in a test environment.",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm",
+      "quote": "experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models"
+    },
+    {
+      "claim": "Google sees no signs of access to customer, user or training data.",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm",
+      "quote": "no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data"
+    },
+    {
+      "claim": "The attacker copied code from versions of two models.",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "quote": "obtain copies of code from versions of two widely available AI models"
+    },
+    {
+      "claim": "A security researcher says stolen runtime code alone is less serious than weights.",
+      "url": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416",
+      "quote": "not all that worrying"
+    },
+    {
+      "claim": "Siri is unlikely to be affected, according to MacRumors.",
+      "url": "https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code/",
+      "quote": "Siri AI and other Apple features are unlikely to be affected"
+    }
+  ],
+  "added_value": "Separates what Google confirmed from what it left out in one table, explains code versus weights, and tells Gemini, Siri and Mistral Vibe users whether they need to act.",
+  "photo_queries": [
+    "Google headquarters building exterior",
+    "FBI badge on desk",
+    "Server room rack glow"
+  ],
+  "slug": "google-gemini-code-stolen",
+  "query": "google gemini code stolen",
+  "volume": 0,
+  "problems": [],
+  "sources": [
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "title": "Unauthorized exfiltration from a testing environment, Google"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm",
+      "title": "Alphabet Form 8-K, Item 1.05, US Securities and Exchange Commission"
+    },
+    {
+      "url": "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft",
+      "title": "FBI investigates theft of Google's Gemini code, Financial Times reports, The Next Web"
+    },
+    {
+      "url": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416",
+      "title": "Google says hacker stole code of two Gemini AI models, ABC News (Australia)"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code/",
+      "title": "Hacker Stole Google Gemini AI Code, MacRumors"
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/amp/",
+      "title": "Mistral AI urges Vibe sandbox users to rotate credentials after breach, BleepingComputer"
+    }
+  ],
+  "created": "2026-12-31T03:11:57+00:00",
+  "photo": {
+    "alt": "White Google lettering on a dark wooden beam outside a modern building under a clear blue sky",
+    "author": "brionv",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Google_Sign.jpg"
+  },
+  "published": "2026-12-31T03:34:59+00:00",
+  "updated": "2026-12-31T03:34:59+00:00",
+  "reviewed_by": "Claude"
+}
