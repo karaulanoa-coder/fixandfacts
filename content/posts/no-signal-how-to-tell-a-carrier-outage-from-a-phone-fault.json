@@ -1,13 +1,13 @@
 {
   "title": "No signal? How to tell a carrier outage from a phone fault",
-  "description": "Check a second phone, your settings and your carrier's outage page, in that order. It takes about two minutes and saves a pointless reset.",
+  "description": "Check a second phone, your settings and your carrier's outage page, in that order. See what SOS and No Service mean and where to look for an outage.",
   "section": "status",
   "slug": "no-signal-how-to-tell-a-carrier-outage-from-a-phone-fault",
   "query": "tmobile outage",
   "volume": 0,
-  "body": "Ask someone nearby on the same carrier. If their phone has no signal either, it's probably the network. If theirs works, look at your own phone.\n\n## Two-minute check\n\n1. Make sure airplane mode is off.\n2. Restart the phone.\n3. Look at your carrier's coverage and outage pages over Wi-Fi.\n4. Confirm that your line is active and the bill is paid.\n\n## If it is the carrier\n\nConnect to Wi-Fi and turn on Wi-Fi Calling. It often keeps calls and texts working, though a large outage can affect it too.\n\n## If it is your phone\n\nSet the network mode to automatic and take off the case. If there is still no signal, contact the carrier before you reset anything.",
+  "body": "Ask someone nearby on the same carrier. If their phone has no signal either, it's probably the network. If theirs works, look at your own phone.\n\n## Two-minute check\n\n1. Turn airplane mode on, wait 15 seconds and turn it off again.\n2. Restart the phone.\n3. Over Wi-Fi, look at your carrier's outage page (links below).\n4. Confirm that your line is active and the bill is paid.\n\n## What do SOS, No Service and Searching mean on an iPhone?\n\n| Status bar | What it means | Emergency calls? |\n|---|---|---|\n| SOS or SOS only | Your carrier's network is out of reach, but another carrier's is in range | Yes, in the US, Canada and Australia |\n| No Service or Searching | The phone isn't connected to any cellular network | Not over cellular. Use another phone |\n\nSOS where you normally have bars often points to your carrier. In the Verizon outage of January 14, 2026, many customers saw SOS instead of bars. A phone that has lost its line can look the same, so check a second phone before you decide.\n\n## Where to check for an outage\n\n| Carrier | Where to look |\n|---|---|\n| AT&T | [att.com/outages](https://www.att.com/outages/), no sign-in needed for general details |\n| Verizon | [Check network status](https://www.verizon.com/support/check-network-status/): enter the address where the trouble is |\n| T-Mobile | The troubleshooter in the T-Life app |\n\nA clean page isn't proof that all is well. During that January outage, Verizon's own status page struggled to load.\n\n## If it is the carrier\n\nConnect to Wi-Fi and turn on Wi-Fi Calling. It often keeps calls and texts working, though a large outage can affect it too. Then wait. Nothing you reset on the phone will bring a tower back.\n\n## If it is your phone\n\nWork from the harmless fixes to the slower ones:\n\n1. **Set the network mode to automatic** on Android, and take off the case.\n2. **Check that the line is on.** On an iPhone, open Settings, then Cellular, tap your line and look for Turn On This Line.\n3. **If the line is missing,** ask your carrier to set up the eSIM again. With a physical SIM, take it out, look for damage and put it back.\n4. **Update the carrier settings.** On an iPhone, connect to Wi-Fi and open Settings, then General, then About. If an update is waiting, a prompt appears.\n5. **Install the latest system update.** On an iPhone, check [which iOS version your model should have](/devices/ios-27-3-1-security-update-what-it-fixes/).\n\nStill nothing? Contact the carrier before you erase anything. It can tell you whether the phone is blocked or the account has a problem.\n\nIf your home internet is fine and only a console won't connect, that's a different problem: here's [how to check the Xbox network](/status/xbox-network-down-how-to-check-and-what-to-try/).",
   "facts": [],
-  "added_value": "Separates network trouble from phone trouble before any reset.",
+  "added_value": "Separates network trouble from phone trouble, explains SOS and No Service, and links each big carrier's outage check.",
   "problems": [],
   "sources": [
     {
@@ -17,11 +17,27 @@
     {
       "title": "T-Mobile outage: what to do, Android Central",
       "url": "https://androidcentral.com/t-mobile-outage-heres-what-you-need-do"
+    },
+    {
+      "title": "If you see SOS, No Service, or Searching, Apple",
+      "url": "https://support.apple.com/en-us/120000"
+    },
+    {
+      "title": "Check for outages in your area, AT&T",
+      "url": "https://www.att.com/support/smallbusiness/article/wireless/KM1010401/"
+    },
+    {
+      "title": "Verizon outage of January 14, 2026, Engadget",
+      "url": "https://www.engadget.com/big-tech/verizon-outage-voice-and-data-services-down-for-many-customers-183048956.html"
+    },
+    {
+      "title": "How to check Verizon network status, Technobezz",
+      "url": "https://www.technobezz.com/how-to-check-verizon-network-status-and-troubleshoot-an-outage"
     }
   ],
   "created": "2026-12-22T11:20:00+00:00",
   "published": "2026-12-22T11:20:00+00:00",
-  "updated": "2026-12-25T10:30:00+00:00",
+  "updated": "2026-12-31T13:46:11+00:00",
   "reviewed_by": "Claude",
   "photo": {
     "alt": "Cell tower with antennas above treetops against a clear blue sky",

@@ -1,13 +1,13 @@
 {
   "title": "PS5 Slim vs PS5 Pro: which one fits your TV",
-  "description": "Both consoles play the same PS5 games. The Pro makes sense for a good 4K TV and enhanced titles; otherwise the Slim is the safer buy.",
+  "description": "The Pro costs $250 more and has no disc drive. Compare prices, storage and graphics, and see which PS5 makes sense for a Full HD or 4K TV.",
   "section": "compare",
   "slug": "ps5-slim-vs-ps5-pro-which-one-fits-your-tv",
   "query": "ps5 pro",
   "volume": 0,
-  "body": "Choose the Slim if you play on a Full HD TV or mostly want to play the games. Choose the Pro if you own a good 4K TV and your favorite games have a Pro update.\n\n## What changes\n\n| | PS5 Slim | PS5 Pro |\n|---|---|---|\n| Games | All PS5 games | All PS5 games |\n| Image upscaling | Standard | PSSR, made for 4K TVs |\n| Storage | 1TB with a disc drive, 825GB Digital Edition | 2TB |\n| Disc drive | Built in, or sold separately for the Digital Edition | Check the listing before you buy |\n\nSony says the Pro's improvements apply to select games and vary by title. Look up the games you play before paying extra.\n\n## Three questions before you buy\n\n1. Is your TV 4K? If it isn't, most of the difference will be lost.\n2. Do you own discs? Make sure the version you pick can read them.\n3. How many big games do you keep installed? Extra storage may matter more to you than sharper images.",
+  "body": "Choose the Slim if you play on a Full HD TV or mostly want to play the games. Choose the Pro if you own a good 4K TV and your favorite games have a Pro update. The Pro costs $250 more than the Slim with a disc drive, and it doesn't include a drive.\n\n## PS5 Slim and PS5 Pro compared\n\n| | PS5 Slim | PS5 Pro |\n|---|---|---|\n| US list price | $649.99 with a disc drive, $599.99 Digital Edition | $899.99 |\n| Games | All PS5 games | All PS5 games |\n| Graphics | Standard | Up to 45% faster rendering, according to Sony |\n| Image upscaling | Standard | PSSR, made for 4K TVs |\n| Storage | 1TB with a disc drive, 825GB Digital Edition | 2TB |\n| Disc drive | Built in, or sold separately for the Digital Edition | Sold separately |\n| Wi-Fi | Wi-Fi 6 | Wi-Fi 7, if your router supports it |\n\nThose prices took effect on April 2, 2026, and were still Sony's US list prices at the end of December. Stock was patchy that month, and some store listings asked far more, so compare with the list price before you pay.\n\n## Is the PS5 Pro worth it on your TV?\n\n| Your TV | Better pick | Why |\n|---|---|---|\n| Full HD (1080p) | Slim | The Pro's upscaling is aimed at 4K screens |\n| 4K, 60Hz | Slim, unless you play Pro-enhanced games a lot | You'd see sharper images, but only in games that support it |\n| 4K, 120Hz | Pro, if the budget allows | Some enhanced games can use the higher frame rates |\n\nSony says more than 100 PS5 games are enhanced for the Pro, and that the improvements vary by title. Look up the games you play before paying extra. A game without a Pro update won't look much different.\n\n## What the Pro really costs if you own discs\n\nThe Pro has no disc drive in the box. If you have a shelf of discs, or buy used games, add the price of Sony's detachable drive to the $899.99. The Digital Edition of the Slim takes the same kind of add-on. If you want discs without extras, the $649.99 Slim is the simple answer.\n\n## Three questions before you buy\n\n1. Is your TV 4K? If it isn't, most of the difference will be lost.\n2. Do you own discs? Make sure the version you pick can read them.\n3. How many big games do you keep installed? Extra storage may matter more to you than sharper images.\n\n## Already have a PS5?\n\nMoving from a Slim to a Pro gets you the same library with better graphics in supported games. If your TV isn't 4K, start there: the Pro's main upgrades are built around a 4K picture.",
   "facts": [],
-  "added_value": "Turns the spec differences into a choice based on your TV and games.",
+  "added_value": "Turns the price and spec differences into a choice based on your TV, games and discs.",
   "problems": [],
   "sources": [
     {
@@ -17,11 +17,23 @@
     {
       "title": "PS5 consoles, PlayStation",
       "url": "https://www.playstation.com/en-us/ps5/"
+    },
+    {
+      "title": "New price changes for PS5 and PS5 Pro, PlayStation Blog",
+      "url": "https://blog.playstation.com/?p=417048"
+    },
+    {
+      "title": "PS5 price increases and the missing disc drive, Tom's Hardware",
+      "url": "https://www.tomshardware.com/video-games/playstation/sony-increasing-playstation-5-prices-across-all-consoles-starting-april-2-ps5-and-ps5-digital-edition-receive-usd100-hikes-while-ps5-pro-will-now-sell-for-usd900"
+    },
+    {
+      "title": "PS5 Pro vs PS5, Tom's Guide",
+      "url": "https://www.tomsguide.com/face-off/ps5-vs-ps5-pro"
     }
   ],
   "created": "2026-12-22T15:00:00+00:00",
   "published": "2026-12-22T15:00:00+00:00",
-  "updated": "2026-12-25T10:30:00+00:00",
+  "updated": "2026-12-31T13:46:11+00:00",
   "reviewed_by": "Claude",
   "photo": {
     "alt": "White PlayStation 5 Pro console standing upright in front of game shelves",

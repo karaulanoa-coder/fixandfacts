@@ -1,9 +1,10 @@
 import html, json, os, re, shutil
+from collections import Counter
 from datetime import datetime, timezone, timedelta
 from email.utils import format_datetime
 import markdown
 from jinja2 import Environment, FileSystemLoader
-from common import ROOT, SITE, POSTS, load, live
+from common import ROOT, SITE, POSTS, load, live, words
 import art, cards
 OUT, URL = ROOT / "dist", SITE["url"].rstrip("/")
 BASE = os.environ.get("BASE_PATH", "").rstrip("/")  # set by GitHub Pages: "/fixandfacts" until the custom domain is connected, then empty
@@ -36,6 +37,15 @@ def picture(p):
     return [{"@type": "ImageObject", "url": f"{URL}{f['src']}-1600.jpg", "width": 1600, "height": 1000, "caption": f["alt"], "creditText": f["author"], "copyrightNotice": f"{f['author']}, no rights reserved ({f['license']})" if f["license"].startswith(("CC0", "Public domain")) else f"© {f['author']}, {f['license']}", "creator": {"@type": "Person", "name": f["author"]},
              "acquireLicensePage": f["page"]} | ({"license": f["license_url"]} if f["license_url"] else {}), URL + p["image"]]
 
+def read_next(posts, n=3):
+    """Three related stories for each one: same section and shared title words first, then whichever story has been shown least."""
+    topic, shown, out = {p["slug"]: set(words(f"{p['title']} {p.get('query', '')}")) for p in posts}, Counter(), {}
+    for p in posts:
+        score = lambda x: 2 * (x["section"] == p["section"]) + len(topic[x["slug"]] & topic[p["slug"]])
+        out[p["slug"]] = sorted((x for x in posts if x is not p), key=lambda x: (-score(x), shown[x["slug"]]))[:n]
+        shown.update(x["slug"] for x in out[p["slug"]])
+    return out
+
 def main():
     shutil.rmtree(OUT, ignore_errors=True); shutil.copytree(ROOT / "static", OUT / "static")
     shutil.move(OUT / "static/icon.svg", OUT / "icon.svg"); cards.icons(OUT)
@@ -57,11 +67,11 @@ def main():
     page("home.html", "/", posts=posts, keys=[(a, by_slug[b]) for a, b in SITE.get("keys", []) if b in by_slug], ld=ldjson({"@type": "WebSite", "@id": URL + "/#site", "name": SITE["name"], "url": URL + "/", "inLanguage": "en-US", "publisher": {"@id": org["@id"]}}, org))
     for key, name in nav.items():
         page("section.html", f"/{key}/", posts=[p for p in posts if p["section"] == key], name=name, text=SITE["section_text"][key], ld=ldjson(crumbs(("Home", "/"), (name, f"/{key}/"))))
+    related = read_next(posts)
     for p in posts:
         story = {"@type": "NewsArticle" if p["section"] == "news" else "Article", "headline": p["title"], "description": p["description"], "image": picture(p), "datePublished": p["published"], "dateModified": p["updated"],
                "inLanguage": "en-US", "author": {"@type": "Organization", "name": SITE["name"], "url": URL + "/about/"}, "publisher": org, "mainEntityOfPage": URL + p["path"]}
-        more = sorted((x for x in posts if x is not p), key=lambda x: x["section"] != p["section"])[:3]
-        page("post.html", p["path"], p=p, image=p["image"], more=more, ld=ldjson(story, crumbs(("Home", "/"), (SITE["sections"][p["section"]], f"/{p['section']}/"), (p["title"], p["path"]))))
+        page("post.html", p["path"], p=p, image=p["image"], more=related[p["slug"]], ld=ldjson(story, crumbs(("Home", "/"), (SITE["sections"][p["section"]], f"/{p['section']}/"), (p["title"], p["path"]))))
     page("about.html", "/about/"); page("privacy.html", "/privacy/"); page("404.html", "/404.html", posts=posts, missing=True, noindex=True)
     if SITE["email"]: page("contact.html", "/contact/")
     put("site.webmanifest", json.dumps({"name": SITE["name"], "short_name": SITE["name"], "start_url": BASE + "/", "display": "browser", "background_color": "#e9ebee", "theme_color": "#e9ebee", "icons": [{"src": f"{BASE}/icon-{n}.png", "sizes": f"{n}x{n}", "type": "image/png"} for n in (192, 512)]}))

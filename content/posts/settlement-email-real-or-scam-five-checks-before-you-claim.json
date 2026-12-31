@@ -5,9 +5,9 @@
   "slug": "settlement-email-real-or-scam-five-checks-before-you-claim",
   "query": "apple settlement",
   "volume": 0,
-  "body": "Don't click the link in the email. Search for the case yourself, find the official settlement site, and compare the details. That one habit defeats most fake notices.\n\n## Five checks\n\n1. **The case has a name.** A real notice says who was sued and why. A vague \"you are owed money\" is a warning sign.\n2. **There is an official site.** Most class actions have a settlement website with court documents, deadlines and eligibility rules.\n3. **You reach it on your own.** Find the site through a search or a court record, never through the message.\n4. **It is free.** You should not have to pay a fee to file a claim. AARP also lists requests for a Social Security or bank account number as a red flag.\n5. **The details match.** Compare the case name, deadline and administrator's contacts with the official site.\n\n## If you already clicked\n\nChange the password for any account you entered, and turn on two-step sign-in. If you shared card or bank details, call the bank using the number on your card. You can report the message to the FTC at [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/).",
+  "body": "Don't click the link in the email. Search for the case yourself, find the official settlement site, and compare the details. That one habit defeats most fake notices.\n\nDon't bin it unread, either. Many notices are real, and if you never file a claim you usually get nothing.\n\n## Five checks\n\n1. **The case has a name and a number.** A real notice says who was sued and why. Compare the case number with the one on the settlement site.\n2. **There is an official site.** Most class actions have a settlement website with court documents, deadlines, eligibility rules and the lawyers' names.\n3. **You reach it on your own.** Search for the case name. Don't use the email's link, a QR code or the phone number printed in the notice.\n4. **It is free.** You should not have to pay a fee to file a claim or release your money.\n5. **Others have reported it.** Large settlements get news coverage. AARP's experts also suggest looking for the case on ClassAction.org or TopClassActions.com.\n\n## What can a real claim form ask for?\n\n| Request | Normal or a warning sign? |\n|---|---|\n| Name, mailing address, email, phone | Normal |\n| Where to send the money, such as a Venmo username | Normal |\n| Proof you qualify, such as a purchase or account detail | Normal |\n| Social Security number or bank account number | Warning sign, according to AARP |\n| A \"processing\" or \"filing\" fee | Warning sign |\n| An answer within 24 hours or you lose the money | Warning sign |\n\n## Is it a settlement that pays people at all?\n\nSome settlements in the news send nothing to the public, and scammers count on you not knowing that. The [$75 million Roblox deal with Texas](/news/roblox-texas-settlement/) goes to the state, with no claim form for families. Treat an email offering you a share of it as a scam.\n\nData breaches are another favorite hook. After the [Fidelity International breach](/money/fidelity-international-data-breach-what-was-stolen-and-steps-to-take/), for example, US customers of the separate company Fidelity Investments didn't need to do anything.\n\n## What happens if you ignore a real notice?\n\nYou usually give up the right to sue over the same issue, and you don't get paid. To keep that right you normally have to opt out by the deadline in the notice. The settlement site explains how.\n\n## If you already clicked\n\nChange the password for any account you entered, and turn on two-step sign-in. If you shared card or bank details, call the bank using the number on your card. You can report the message to the FTC at [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/).\n\nDuring tax season, watch for the same trick under another name: a text about your refund. Here's [when IRS refunds really arrive](/money/irs-refund-schedule-2027/) and how to track yours.",
   "facts": [],
-  "added_value": "Orders the checks so readers never need the link in the message.",
+  "added_value": "Five checks plus a table of what a real claim form may ask for, with examples of settlements that pay the public nothing.",
   "problems": [],
   "sources": [
     {
@@ -17,11 +17,19 @@
     {
       "title": "How to spot a settlement email scam, VERIFY",
       "url": "https://12news.com/article/news/verify/scams-verify/class-action-lawsuit-settlement-email-scam-how-to-spot/536-dff2366e-b498-425a-a0e9-e89090b1c307"
+    },
+    {
+      "title": "Fake notice red flags, AARP Bulletin",
+      "url": "https://www.aarp.org/publications/bulletins/aarp-bulletin-january-february-2026/page5/"
+    },
+    {
+      "title": "How to tell if a class action notice is legit, Scripps News",
+      "url": "https://www.scrippsnews.com/dont-waste-your-money/real-or-fake-how-to-tell-if-a-class-action-lawsuit-notice-is-legit"
     }
   ],
   "created": "2026-12-23T07:10:00+00:00",
   "published": "2026-12-23T07:10:00+00:00",
-  "updated": "2026-12-25T10:30:00+00:00",
+  "updated": "2026-12-31T13:46:11+00:00",
   "reviewed_by": "Claude",
   "photo": {
     "alt": "Man holding a phone in front of an open laptop on a wooden table",

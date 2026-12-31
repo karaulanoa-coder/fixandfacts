@@ -108,3 +108,9 @@ def test_scheduled_stories_wait_for_their_time(tmp_path, monkeypatch):
     later = load(POSTS)[0] | {"slug": "not-yet", "title": "A story that is not out yet", "published": new["published"], "updated": new["published"]}
     monkeypatch.setattr(build, "load", lambda folder: load(folder) + [later]); monkeypatch.setattr(build, "OUT", tmp_path); build.main()
     assert not any("not-yet" in f.read_text() for f in [*tmp_path.rglob("*.html"), *tmp_path.glob("*.xml")])
+
+def test_read_next_reaches_every_story():
+    from common import live, load, POSTS
+    posts = sorted(live(load(POSTS)), key=lambda p: p["published"], reverse=True); r = build.read_next(posts)
+    assert all(len(v) == 3 and k not in [x["slug"] for x in v] for k, v in r.items())
+    assert {x["slug"] for v in r.values() for x in v} == {p["slug"] for p in posts}
