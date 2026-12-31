@@ -1,0 +1,63 @@
+{
+  "title": "Google’s Gemini AI Code Breach Under FBI Investigation",
+  "description": "Find out what hackers stole during the Gemini AI breach, how the FBI probe works, and why your personal data and Siri remain safe.",
+  "section": "ai",
+  "body": "The FBI is investigating a cyber intrusion at Google where an attacker stole code for two Gemini AI models. Hackers compromised an employee credential over Christmas to gain entry to an isolated testing environment and grab files for Gemini 4 Hydrogen and Carbon. Google reported the intrusion to the SEC as a material cybersecurity incident and said its core consumer services remain safe.\n\n## What did hackers steal from Google’s cloud servers?\n\nThe intruder targeted a standalone cloud testing system on December 24 and December 25, 2026. By exploiting a weakness tied to a worker's login details, the attacker downloaded copies of code for Gemini 4 Hydrogen and Gemini 4 Carbon. Hydrogen launched in mid-November 2026 as a lightweight model for daily tasks and Search. Carbon arrived around the same time as Google's flagship model, built with its toughest built-in cybersecurity defenses.\n\nIt remains unclear whether the attacker managed to siphon off model weights. Weights are the core mathematical values that shape how an artificial intelligence processes inputs and generates answers. Losing them would allow someone outside Google to replicate portions of Gemini or strip away safety guardrails. While discussions on X and Reddit raised alarms about stolen weights, Google hasn't confirmed if those files were taken. Security personnel shut down the hacker's access once they detected the intrusion.\n\n## Was personal user data or Apple’s Siri affected?\n\nGoogle says regular account holders don't need to panic. The company found no signs that the hacker accessed customer information, user details, or training data. There's also no evidence that the attacker modified any models, received help from an insider, or reached unreleased future software.\n\niPhone users shouldn't worry about Siri either. Apple uses Google's Gemini technology as a foundation for its own system. However, MacRumors reported that Siri AI won't be impacted because Apple doesn't rely on the specific Gemini builds offered to Google's public customers.\n\n## What does the FBI investigation mean for AI security?\n\nGoogle is working directly with law enforcement agencies to track down the perpetrator. Citing a source familiar with the matter, the Financial Times reported that the FBI opened an investigation into the breach. Industry experts interviewed by Reuters noted that this marks the first public report of stolen AI technology from a top Silicon Valley firm.\n\nThis hack isn't an isolated event. Google acknowledged in a disclosure post that rival groups frequently attempt to copy or steal code from leading AI developers. French AI startup Mistral also notified clients recently about a security event affecting several customer workspaces. To protect its network going forward, Google relies on layered security controls, anti-distillation sampling, and rapid account lockouts.",
+  "facts": [
+    {
+      "claim": "The FBI opened an investigation into the cyber intrusion targeting Google's AI models.",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "quote": "The FBI is reportedly investigating the cyberattack against Google"
+    },
+    {
+      "claim": "The intrusion occurred over Christmas Eve and Christmas Day in 2026.",
+      "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/",
+      "quote": "exfiltration occurred on December 24 and 25, 2026"
+    },
+    {
+      "claim": "The attacker breached the cloud testing environment using compromised employee credentials.",
+      "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/",
+      "quote": "attacker exploited a vulnerability involving an employee credential"
+    },
+    {
+      "claim": "Google found no evidence that customer data or training datasets were accessed.",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "quote": "no signs of model tampering, insider involvement, or unauthorized access to customer"
+    },
+    {
+      "claim": "Apple features like Siri are not expected to suffer any impact from the incident.",
+      "url": "https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code/",
+      "quote": "Siri AI and other Apple features are unlikely to be affected"
+    },
+    {
+      "claim": "Experts highlighted that this incident represents the first disclosed AI technology theft from a major Silicon Valley firm.",
+      "url": "https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code/",
+      "quote": "first disclosed theft of AI technology from a major Silicon Valley company"
+    }
+  ],
+  "added_value": "Synthesizes disclosures from Google, reports from major news outlets, and impact assessments for Apple users to clarify what was taken and what remains safe.",
+  "photo_queries": [
+    "Google headquarters building exterior",
+    "FBI badge on desk",
+    "Server room rack glow"
+  ],
+  "slug": "google-s-gemini-ai-code-breach-under-fbi-investigation",
+  "query": "Google’s Gemini AI code breach is being investigated by the FBI",
+  "volume": 0,
+  "problems": [],
+  "sources": [
+    {
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code/",
+      "title": "Hacker Stole Google Gemini AI Code"
+    },
+    {
+      "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/",
+      "title": "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen"
+    }
+  ],
+  "created": "2026-12-31T03:11:57+00:00"
+}

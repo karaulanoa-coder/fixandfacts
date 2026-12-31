@@ -1,9 +1,29 @@
 [
   {
-    "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-    "score": 6,
+    "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+    "score": 9,
     "volume": 0,
     "domains": 3,
+    "sources": [
+      {
+        "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+        "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+      },
+      {
+        "title": "Hacker Stole Google Gemini AI Code",
+        "url": "https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code/"
+      },
+      {
+        "title": "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen",
+        "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/"
+      }
+    ]
+  },
+  {
+    "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+    "score": 8,
+    "volume": 0,
+    "domains": 4,
     "sources": [
       {
         "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
@@ -16,42 +36,22 @@
       {
         "title": "Meta AI chief says 'humans are so stupid' in leaked comments",
         "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/"
+      },
+      {
+        "title": "Meta's AI Chief Apologizes for Calling Humans 'Stupid' and Using Slur",
+        "url": "https://www.macrumors.com/2026/12/30/meta-ai-chief-ai-comments/"
       }
     ]
   },
   {
-    "title": "Samsung adds hearing aid features to some Galaxy Buds models in the US",
-    "score": 6,
+    "title": "How to get the AI pop-ups in your Google Docs to go away",
+    "score": 4,
     "volume": 0,
-    "domains": 2,
+    "domains": 1,
     "sources": [
       {
-        "title": "Samsung adds hearing aid features to some Galaxy Buds models in the US",
-        "url": "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/"
-      },
-      {
-        "title": "Samsung’s latest Galaxy Buds Pro update introduces hearing aid support",
-        "url": "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/"
-      }
-    ]
-  },
-  {
-    "title": "Google says a hacker stole code from two of its Gemini AI models",
-    "score": 6,
-    "volume": 0,
-    "domains": 3,
-    "sources": [
-      {
-        "title": "Google says a hacker stole code from two of its Gemini AI models",
-        "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/"
-      },
-      {
-        "title": "Hacker Stole Google Gemini AI Code",
-        "url": "https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code/"
-      },
-      {
-        "title": "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen",
-        "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/"
+        "title": "How to get the AI pop-ups in your Google Docs to go away",
+        "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
       }
     ]
   },
@@ -80,62 +80,62 @@
     ]
   },
   {
-    "title": "The best AirTag alternative that still uses Apple's Find My network",
+    "title": "Galaxy Watch reading incorrect HRV for some because of a confirmed bug, fix coming",
     "score": 4,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "The best AirTag alternative that still uses Apple's Find My network",
-        "url": "https://www.engadget.com/2354675/best-airtag-alternatives-uses-apple-find-my-network/"
+        "title": "Galaxy Watch reading incorrect HRV for some because of a confirmed bug, fix coming",
+        "url": "https://9to5google.com/2026/12/30/galaxy-watch-reading-incorrect-hrv-for-some-because-of-a-confirmed-bug-fix-coming/"
       }
     ]
   },
   {
-    "title": "How to Return an Apple Christmas Gift Without a Receipt",
-    "score": 4,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "How to Return an Apple Christmas Gift Without a Receipt",
-        "url": "https://www.macrumors.com/2026/12/28/how-to-return-apple-gift-without-receipt/"
-      }
-    ]
-  },
-  {
-    "title": "A new app tries to redefine your relationship with phone calls",
+    "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "A new app tries to redefine your relationship with phone calls",
-        "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks"
+        "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+        "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on"
       }
     ]
   },
   {
-    "title": "PlayStation has been training AI on your personal data for months",
+    "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "PlayStation has been training AI on your personal data for months",
-        "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+        "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
       }
     ]
   },
   {
-    "title": "Claude’s office suite is a logical step toward workplace slopification",
+    "title": "The year AI hacked it all",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Claude’s office suite is a logical step toward workplace slopification",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
+        "title": "The year AI hacked it all",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
+      }
+    ]
+  },
+  {
+    "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+        "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
       }
     ]
   },
@@ -164,50 +164,38 @@
     ]
   },
   {
-    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "title": "Samsung is bringing a TV-sized OLED gaming monitor to CES",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-        "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+        "title": "Samsung is bringing a TV-sized OLED gaming monitor to CES",
+        "url": "https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/"
       }
     ]
   },
   {
-    "title": "Can a word-guessing game keep AI under control?",
+    "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Can a word-guessing game keep AI under control?",
-        "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+        "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+        "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/"
       }
     ]
   },
   {
-    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "title": "Will Face ID ever be available on Mac? (And why it isn't already)",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-        "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
-      }
-    ]
-  },
-  {
-    "title": "How Hinge is courting an AI-wary Gen Z",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "How Hinge is courting an AI-wary Gen Z",
-        "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/"
+        "title": "Will Face ID ever be available on Mac? (And why it isn't already)",
+        "url": "https://www.engadget.com/2355997/will-face-id-ever-be-on-mac/"
       }
     ]
   },
@@ -260,38 +248,50 @@
     ]
   },
   {
-    "title": "Here's the real reason why Apple CarPlay cuts out in some areas",
+    "title": "Everything Apple is Releasing in 2027: AI Glasses, iPhone 20, Robot HomeView and More",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Here's the real reason why Apple CarPlay cuts out in some areas",
-        "url": "https://www.engadget.com/2354861/why-apple-carplay-disconnects-in-some-areas/"
+        "title": "Everything Apple is Releasing in 2027: AI Glasses, iPhone 20, Robot HomeView and More",
+        "url": "https://www.macrumors.com/guide/what-to-expect-from-apple-2027/"
       }
     ]
   },
   {
-    "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
+    "title": "Free App Turns Your MacBook Into an Accordion",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
-        "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/"
+        "title": "Free App Turns Your MacBook Into an Accordion",
+        "url": "https://www.macrumors.com/2026/12/30/app-turns-your-macbook-into-an-accordion/"
       }
     ]
   },
   {
-    "title": "New LG Gram Pro laptops just dropped ahead of CES 2027",
+    "title": "Moft's Innovative Folio Case Comes to the New iPad Mini",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "New LG Gram Pro laptops just dropped ahead of CES 2027",
-        "url": "https://www.engadget.com/2358915/lg-just-unveiled-several/"
+        "title": "Moft's Innovative Folio Case Comes to the New iPad Mini",
+        "url": "https://www.macrumors.com/2026/12/30/moft-folio-case-comes-to-new-ipad-mini/"
+      }
+    ]
+  },
+  {
+    "title": "Titanium iPhone 20 Pro Could Be 'Slightly Smaller' Than iPhone 18 Pro",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "Titanium iPhone 20 Pro Could Be 'Slightly Smaller' Than iPhone 18 Pro",
+        "url": "https://www.macrumors.com/2026/12/30/titanium-iphone-20-pro-could-be-slightly-smaller/"
       }
     ]
   },
@@ -320,62 +320,66 @@
     ]
   },
   {
-    "title": "Next-Gen iPhone 20 Screen Could Deliver Richer, Purer Colors",
+    "title": "Gmail for Android gets big M3 Expressive settings redesign",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Next-Gen iPhone 20 Screen Could Deliver Richer, Purer Colors",
-        "url": "https://www.macrumors.com/2026/12/29/next-gen-iphone-20-screen-deliver-richer-purer/"
+        "title": "Gmail for Android gets big M3 Expressive settings redesign",
+        "url": "https://9to5google.com/2026/12/30/gmail-settings-redesign-android/"
       }
     ]
   },
   {
-    "title": "iPhone Air 2 Panel Suppliers Reportedly Close to Ramping Up Production",
+    "title": "Google Antigravity for Android hits 1 million downloads on Play Store",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "iPhone Air 2 Panel Suppliers Reportedly Close to Ramping Up Production",
-        "url": "https://www.macrumors.com/2026/12/29/iphone-air-2-displays-split-2027/"
+        "title": "Google Antigravity for Android hits 1 million downloads on Play Store",
+        "url": "https://9to5google.com/2026/12/30/google-antigravity-million-downloads/"
       }
     ]
   },
   {
-    "title": "Apple HomeView's Ethernet Wall Mount Set to Launch on January 15",
+    "title": "Samsung Galaxy S28 Ultra gets a ‘major’ telephoto camera upgrade, report",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Apple HomeView's Ethernet Wall Mount Set to Launch on January 15",
-        "url": "https://www.macrumors.com/2026/12/29/homeview-ethernet-wall-mount-to-launch-january-15/"
+        "title": "Samsung Galaxy S28 Ultra gets a ‘major’ telephoto camera upgrade, report",
+        "url": "https://9to5google.com/2026/12/30/samsung-galaxy-s28-ultra-gets-a-major-telephoto-camera-upgrade-report/"
+      },
+      {
+        "title": "Galaxy S27 Ultra’s replacement for missing 3x telephoto camera sounds bad",
+        "url": "https://9to5google.com/2026/12/29/samsung-galaxy-s27-ultra-3x-telephoto-camera-leak/"
       }
     ]
   },
   {
-    "title": "Apple and Epic Have Until Tomorrow to Submit 50 Documents to Judge",
+    "title": "Samsung’s Galaxy S27 launch could be set for mid-February, leak suggests",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Apple and Epic Have Until Tomorrow to Submit 50 Documents to Judge",
-        "url": "https://www.macrumors.com/2026/12/29/apple-and-epic-have-until-tomorrow-for-documents/"
+        "title": "Samsung’s Galaxy S27 launch could be set for mid-February, leak suggests",
+        "url": "https://9to5google.com/2026/12/30/samsungs-galaxy-s27-launch-could-be-set-for-mid-february-leak-suggests/"
       }
     ]
   },
   {
-    "title": "iPhone 18e Rumored to Feature Camera Control",
+    "title": "Google is updating devices as far back as Android 12 to improve security",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "iPhone 18e Rumored to Feature Camera Control",
-        "url": "https://www.macrumors.com/2026/12/29/iphone-18e-camera-control-rumor/"
+        "title": "Google is updating devices as far back as Android 12 to improve security",
+        "url": "https://9to5google.com/2026/12/30/android-quantum-era-security-updates/"
       }
     ]
   }
