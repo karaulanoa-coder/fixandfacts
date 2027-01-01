@@ -29,7 +29,7 @@ def parse_trends(xml):
         out.append({"title": it.findtext("title") or "", "volume": vol, "items": news})
     return out
 
-def parse_feed(xml, now=None):
+def parse_feed(xml, now=None, hours=36):
     now = now or datetime.now(timezone.utc)
     A, out = "{http://www.w3.org/2005/Atom}", []
     root = ET.fromstring(xml)
@@ -38,7 +38,7 @@ def parse_feed(xml, now=None):
         title = it.findtext(A + "title" if atom else "title") or ""
         link = (it.find(A + "link").get("href") if atom and it.find(A + "link") is not None else it.findtext("link")) or ""
         d = when(it.findtext(A + "published") or it.findtext(A + "updated") if atom else it.findtext("pubDate"))
-        if title and link.strip().startswith("http") and d and now - d < timedelta(hours=36):
+        if title and link.strip().startswith("http") and d and now - d < timedelta(hours=hours):
             out.append({"title": title.strip(), "url": link.strip()})
     return out
 
@@ -71,19 +71,21 @@ def rank(trends, items, covered):
     return sorted(out, key=lambda x: -x["score"])
 
 def main():
-    trends, items, errors = [], [], []
+    trends, items, older, errors = [], [], [], []
     def get(u):
         r = requests.get(u, headers=UA, timeout=20); r.raise_for_status(); return r.content
     for geo in SITE["geos"]:
         try: trends += parse_trends(get(f"https://trends.google.com/trending/rss?geo={geo}"))
         except Exception as e: errors.append(f"trends {geo}: {e}")
     for f in SITE["feeds"]:
-        try: items += parse_feed(get(f))
+        try: xml = get(f); items += parse_feed(xml); older += parse_feed(xml, hours=72)
         except Exception as e: errors.append(f"{f}: {e}")
     print(*errors, sep="\n", file=sys.stderr)
     if not items and not trends: sys.exit("No source answered; topics.json left as it was")
     covered = [p["title"] for p in load(DRAFTS) + load(POSTS)]
     topics = rank(trends, items, covered)
+    if not any(t["domains"] > 1 for t in topics):  # holidays: no story has two sources yet, so look back three days
+        print("Quiet day: looking back 72 hours"); topics = rank(trends, older, covered)
     (DATA / "topics.json").write_text(json.dumps(topics[:30], ensure_ascii=False, indent=2))
     for t in topics[:10]: print(t["score"], t["domains"], t["title"])
 

@@ -17,6 +17,7 @@ jobs:
         env: {GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}"}
       - run: |
           git config user.name "news-bot"; git config user.email "news-bot@users.noreply.github.com"
+          mkdir -p content/drafts # git keeps no empty folder, and a quiet day writes no draft
           git add content/drafts data
           git diff --cached --quiet || (git commit -m "New drafts" && git pull --rebase && git push)
   photos:
