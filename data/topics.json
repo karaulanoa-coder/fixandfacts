@@ -1,17 +1,13 @@
 [
   {
     "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-    "score": 9,
+    "score": 7,
     "volume": 0,
-    "domains": 3,
+    "domains": 2,
     "sources": [
       {
         "title": "Google’s Gemini AI code breach is being investigated by the FBI",
         "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
-      },
-      {
-        "title": "Hacker Stole Google Gemini AI Code",
-        "url": "https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code/"
       },
       {
         "title": "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen",
@@ -20,26 +16,14 @@
     ]
   },
   {
-    "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-    "score": 8,
+    "title": "Second Payouts Begin From Apple's $95 Million Siri Privacy Settlement",
+    "score": 5,
     "volume": 0,
-    "domains": 4,
+    "domains": 1,
     "sources": [
       {
-        "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
-      },
-      {
-        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-        "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
-      },
-      {
-        "title": "Meta AI chief says 'humans are so stupid' in leaked comments",
-        "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/"
-      },
-      {
-        "title": "Meta's AI Chief Apologizes for Calling Humans 'Stupid' and Using Slur",
-        "url": "https://www.macrumors.com/2026/12/30/meta-ai-chief-ai-comments/"
+        "title": "Second Payouts Begin From Apple's $95 Million Siri Privacy Settlement",
+        "url": "https://www.macrumors.com/2026/12/31/second-payouts-begin-apple-siri-privacy-settlement/"
       }
     ]
   },
@@ -68,14 +52,26 @@
     ]
   },
   {
-    "title": "Why your GoPro Webcam app won't open and how to fix it",
+    "title": "How to Schedule New Year's Messages for Midnight on Your iPhone",
     "score": 4,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Why your GoPro Webcam app won't open and how to fix it",
-        "url": "https://www.engadget.com/2349461/why-gopro-webcam-app-wont-open-fixes/"
+        "title": "How to Schedule New Year's Messages for Midnight on Your iPhone",
+        "url": "https://www.macrumors.com/2026/12/31/how-to-schedule-new-years-messages-for-midnight-on-your-iphone/"
+      }
+    ]
+  },
+  {
+    "title": "Why You Should Update Your iPhone Software Before the New Year",
+    "score": 4,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "Why You Should Update Your iPhone Software Before the New Year",
+        "url": "https://www.macrumors.com/2026/12/31/why-should-update-iphone-before-new-year/"
       }
     ]
   },
@@ -116,26 +112,38 @@
     ]
   },
   {
-    "title": "The year AI hacked it all",
+    "title": "AI is coming up with math that even experts find strange",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "The year AI hacked it all",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
+        "title": "AI is coming up with math that even experts find strange",
+        "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
       }
     ]
   },
   {
-    "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-        "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+        "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+        "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+      }
+    ]
+  },
+  {
+    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+        "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
       }
     ]
   },
@@ -160,6 +168,66 @@
       {
         "title": "AI will get cheaper to use, and pricier to build, in 2027",
         "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+      }
+    ]
+  },
+  {
+    "title": "Are Googlebooks powerful enough to replace your daily laptop?",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "Are Googlebooks powerful enough to replace your daily laptop?",
+        "url": "https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop/"
+      }
+    ]
+  },
+  {
+    "title": "Every browser has to add this privacy switch in 2027",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "Every browser has to add this privacy switch in 2027",
+        "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/"
+      }
+    ]
+  },
+  {
+    "title": "Google picked the wrong year to try premium laptops again",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "Google picked the wrong year to try premium laptops again",
+        "url": "https://www.engadget.com/2360448/google-shouldnt-have-launched-googlebooks-in-2026/"
+      }
+    ]
+  },
+  {
+    "title": "Google, Meta and TikTok fail to block California social media law intended to protect kids",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "Google, Meta and TikTok fail to block California social media law intended to protect kids",
+        "url": "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/"
+      }
+    ]
+  },
+  {
+    "title": "US lists which cybersecurity standards are most at risk from AI cracking",
+    "score": 2,
+    "volume": 0,
+    "domains": 1,
+    "sources": [
+      {
+        "title": "US lists which cybersecurity standards are most at risk from AI cracking",
+        "url": "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/"
       }
     ]
   },
@@ -200,186 +268,98 @@
     ]
   },
   {
-    "title": "What Apple's iCloud link checks could mean for your security",
+    "title": "What's on Your Apple Wish List for 2027?",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "What Apple's iCloud link checks could mean for your security",
-        "url": "https://www.engadget.com/2352889/what-apple-icloud-link-checks-mean/"
+        "title": "What's on Your Apple Wish List for 2027?",
+        "url": "https://www.macrumors.com/guide/2027-apple-wishlist/"
       }
     ]
   },
   {
-    "title": "How long is a new Samsung Galaxy phone actually supposed to last?",
+    "title": "Hands-On With Apple's Home Collection Accessories",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "How long is a new Samsung Galaxy phone actually supposed to last?",
-        "url": "https://www.engadget.com/2355966/how-long-should-samsung-galaxy-phone-last/"
+        "title": "Hands-On With Apple's Home Collection Accessories",
+        "url": "https://www.macrumors.com/2026/12/31/apple-home-collection-hands-on/"
       }
     ]
   },
   {
-    "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+    "title": "What macOS Would Look Like if Apple Had Bought Be Instead of NeXT",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
-        "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/"
+        "title": "What macOS Would Look Like if Apple Had Bought Be Instead of NeXT",
+        "url": "https://www.macrumors.com/2026/12/31/what-macos-would-look-like-if-apple-bought-be/"
       }
     ]
   },
   {
-    "title": "The meaning behind the little arrow icons on your Android phone",
+    "title": "Apple Declares the Last 15-Inch MacBook Pro Obsolete",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "The meaning behind the little arrow icons on your Android phone",
-        "url": "https://www.engadget.com/2355523/little-arrow-icons-meaning-android-phone/"
+        "title": "Apple Declares the Last 15-Inch MacBook Pro Obsolete",
+        "url": "https://www.macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete/"
       }
     ]
   },
   {
-    "title": "Everything Apple is Releasing in 2027: AI Glasses, iPhone 20, Robot HomeView and More",
+    "title": "WhatsApp to Make Lost Photos and Links Easier to Find",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Everything Apple is Releasing in 2027: AI Glasses, iPhone 20, Robot HomeView and More",
-        "url": "https://www.macrumors.com/guide/what-to-expect-from-apple-2027/"
+        "title": "WhatsApp to Make Lost Photos and Links Easier to Find",
+        "url": "https://www.macrumors.com/2026/12/31/whatsapp-make-lost-photos-and-links-easier-to-find/"
       }
     ]
   },
   {
-    "title": "Free App Turns Your MacBook Into an Accordion",
+    "title": "Mac App Lets You Pair Different AirPlay Speakers for Stereo Sound",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Free App Turns Your MacBook Into an Accordion",
-        "url": "https://www.macrumors.com/2026/12/30/app-turns-your-macbook-into-an-accordion/"
+        "title": "Mac App Lets You Pair Different AirPlay Speakers for Stereo Sound",
+        "url": "https://www.macrumors.com/2026/12/31/app-to-pair-airplay-speakers-with-stereo/"
       }
     ]
   },
   {
-    "title": "Moft's Innovative Folio Case Comes to the New iPad Mini",
+    "title": "Apple Blocked an App as Malware Without Proof, Dutch Court Finds",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Moft's Innovative Folio Case Comes to the New iPad Mini",
-        "url": "https://www.macrumors.com/2026/12/30/moft-folio-case-comes-to-new-ipad-mini/"
+        "title": "Apple Blocked an App as Malware Without Proof, Dutch Court Finds",
+        "url": "https://www.macrumors.com/2026/12/31/apple-blocked-app-malware-without-proof/"
       }
     ]
   },
   {
-    "title": "Titanium iPhone 20 Pro Could Be 'Slightly Smaller' Than iPhone 18 Pro",
+    "title": "Your Office for Mac Updates Could Stop After January 31",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Titanium iPhone 20 Pro Could Be 'Slightly Smaller' Than iPhone 18 Pro",
-        "url": "https://www.macrumors.com/2026/12/30/titanium-iphone-20-pro-could-be-slightly-smaller/"
-      }
-    ]
-  },
-  {
-    "title": "Anthropic Pulls Claude 'Spyware' That Scanned User Devices",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "Anthropic Pulls Claude 'Spyware' That Scanned User Devices",
-        "url": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/"
-      }
-    ]
-  },
-  {
-    "title": "Apple Working on Better Under-Display Camera for iPhone",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "Apple Working on Better Under-Display Camera for iPhone",
-        "url": "https://www.macrumors.com/2026/12/29/apple-working-on-better-under-display-camera/"
-      }
-    ]
-  },
-  {
-    "title": "Gmail for Android gets big M3 Expressive settings redesign",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "Gmail for Android gets big M3 Expressive settings redesign",
-        "url": "https://9to5google.com/2026/12/30/gmail-settings-redesign-android/"
-      }
-    ]
-  },
-  {
-    "title": "Google Antigravity for Android hits 1 million downloads on Play Store",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "Google Antigravity for Android hits 1 million downloads on Play Store",
-        "url": "https://9to5google.com/2026/12/30/google-antigravity-million-downloads/"
-      }
-    ]
-  },
-  {
-    "title": "Samsung Galaxy S28 Ultra gets a ‘major’ telephoto camera upgrade, report",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "Samsung Galaxy S28 Ultra gets a ‘major’ telephoto camera upgrade, report",
-        "url": "https://9to5google.com/2026/12/30/samsung-galaxy-s28-ultra-gets-a-major-telephoto-camera-upgrade-report/"
-      },
-      {
-        "title": "Galaxy S27 Ultra’s replacement for missing 3x telephoto camera sounds bad",
-        "url": "https://9to5google.com/2026/12/29/samsung-galaxy-s27-ultra-3x-telephoto-camera-leak/"
-      }
-    ]
-  },
-  {
-    "title": "Samsung’s Galaxy S27 launch could be set for mid-February, leak suggests",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "Samsung’s Galaxy S27 launch could be set for mid-February, leak suggests",
-        "url": "https://9to5google.com/2026/12/30/samsungs-galaxy-s27-launch-could-be-set-for-mid-february-leak-suggests/"
-      }
-    ]
-  },
-  {
-    "title": "Google is updating devices as far back as Android 12 to improve security",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "Google is updating devices as far back as Android 12 to improve security",
-        "url": "https://9to5google.com/2026/12/30/android-quantum-era-security-updates/"
+        "title": "Your Office for Mac Updates Could Stop After January 31",
+        "url": "https://www.macrumors.com/2026/12/31/office-mac-updates-stop-after-january-31/"
       }
     ]
   }
