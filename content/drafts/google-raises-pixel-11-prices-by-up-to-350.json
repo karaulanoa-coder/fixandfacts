@@ -1,0 +1,61 @@
+{
+  "title": "Google Raises Pixel 11 Prices by Up to $350",
+  "description": "Google raised Pixel 11 prices in the US by up to $350. Here is how much each phone now costs and which models avoided the price hike.",
+  "section": "news",
+  "body": "Google raises Pixel 11 prices by up to $350 across its flagship smartphone lineup in the United States to start 2027. The price hikes hit the Google Store immediately and focus on higher storage capacities, while some base models keep their original launch prices. The largest jump impacts the 1TB Pro versions, pushing top configurations to as much as $2,599.\n\n## How much each Pixel 11 costs now\n\nThe price changes depend on the model and the storage tier you choose. According to 9to5Google, the price increases range from +$80 up to +$350 for the 1TB Pro models, leaving certain entry-level phones untouched.\n\nHere is how the prices changed on the Google Store, based on reporting from The Verge and 9to5Google:\n\n- Pixel 11 (256GB): Stays at its original $899 starting price.\n- Pixel 11 (512GB): Rose from $1,019 to $1,099.\n- Pixel 11 Pro (256GB): Rose by $100, going from $1,099 to $1,199.\n- Pixel 11 Pro (512GB): Rose from $1,219 to $1,399.\n- Pixel 11 Pro (1TB): Rose by $350, going from $1,449 to $1,799.\n- Pixel 11 Pro XL (256GB): Unchanged at $1,299.\n- Pixel 11 Pro XL (512GB): Rose from $1,419 to $1,499.\n- Pixel 11 Pro XL (1TB): Rose from $1,649 to $1,899.\n- Pixel 11 Pro Fold (256GB): Rose by $100, going from $1,899 to $1,999.\n- Pixel 11 Pro Fold (512GB): Rose from $2,019 to $2,199.\n- Pixel 11 Pro Fold (1TB): Rose from $2,249 to $2,599.\n\nTom's Guide and Droid Life originally spotted the price increases, which also hit Google's foldable flagship.\n\n## Why Google increased prices mid-cycle\n\nSmartphone makers rarely increase prices months after a device debuts on shelves. The Pixel 11 series launched in August with higher starting prices than the Pixel 10 generation.\n\nThe Verge reported that the change reflects a wider wave of price hikes across the tech industry. Surging AI demands have put intense strain on global memory and storage markets, driving up component costs. 9to5Google pointed to ongoing RAMageddon impacts behind the mid-cycle decision.\n\nEarlier reports indicated that the Pixel 11 series would see a price hike in India, but the sudden US changes arrived as a surprise. The Verge reached out to Google for comment, but the company didn't immediately respond.\n\n## Which Google devices avoided the hike\n\nNot every device in the Made by Google lineup got hit with a higher price tag. According to 9to5Google, older and secondary hardware has avoided the price jump for now. The Pixel 10a, the Pixel Watch 5, and other Google products have not been affected.\n\nShoppers may also find brief relief at third-party retailers. Droid Life noted that Amazon prices are changing, but not across all variants yet. If you want a 512GB or 1TB Pixel 11 model, you might still catch launch pricing at other stores before retailers update their listings.",
+  "facts": [
+    {
+      "claim": "The Pixel 11 series launched in August at higher prices than the previous generation.",
+      "url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027/",
+      "quote": "Pixel 11 series launched in August with a price hike"
+    },
+    {
+      "claim": "The base 256GB Pixel 11 Pro price increased from $1,099 to $1,199.",
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "quote": "Pixel 11 Pro (256GB): $1,099 to $1,199"
+    },
+    {
+      "claim": "Price increases on the Pixel 11 series reach up to $350 for 1TB models.",
+      "url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027/",
+      "quote": "changed prices go up from +$80 all the way to +$350"
+    },
+    {
+      "claim": "The base $899 starting price for the Pixel 11 remains unchanged.",
+      "url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027/",
+      "quote": "original $899 starting price remains unchanged"
+    },
+    {
+      "claim": "The Pixel 10a and Pixel Watch 5 did not receive price increases.",
+      "url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027/",
+      "quote": "Pixel 10a, Watch 5, and other Google products have not been affected"
+    },
+    {
+      "claim": "Surging AI demand has strained global memory and storage markets.",
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "quote": "AI demands put a strain on the memory and storage markets"
+    }
+  ],
+  "added_value": "Organizes the full list of price increases across all Pixel 11 models, contrasts which base tiers stayed flat, and notes that third-party retailer prices have not yet fully updated.",
+  "photo_queries": [
+    "Google Pixel phone",
+    "Pixel phone on desk",
+    "Google Store display"
+  ],
+  "slug": "google-raises-pixel-11-prices-by-up-to-350",
+  "query": "Google raises Pixel 11 prices by up to $350",
+  "volume": 0,
+  "problems": [
+    "copies 12+ words in a row from a source"
+  ],
+  "sources": [
+    {
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "title": "Google raises Pixel 11 prices by up to $350"
+    },
+    {
+      "url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027/",
+      "title": "Google raises Pixel 11 prices to start 2027, up to $350 more"
+    }
+  ],
+  "created": "2027-01-02T03:14:11+00:00"
+}

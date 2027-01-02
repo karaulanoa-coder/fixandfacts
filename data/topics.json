@@ -1,53 +1,53 @@
 [
   {
-    "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-    "score": 7,
+    "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "score": 9,
+    "volume": 0,
+    "domains": 3,
+    "sources": [
+      {
+        "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+        "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+      },
+      {
+        "title": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach",
+        "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/"
+      },
+      {
+        "title": "Plaud says data breach compromised user recordings and AI transcripts",
+        "url": "https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/"
+      }
+    ]
+  },
+  {
+    "title": "Google raises Pixel 11 prices by up to $350",
+    "score": 4,
     "volume": 0,
     "domains": 2,
     "sources": [
       {
-        "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-        "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+        "title": "Google raises Pixel 11 prices by up to $350",
+        "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike"
       },
       {
-        "title": "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen",
-        "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/"
+        "title": "Google raises Pixel 11 prices to start 2027, up to $350 more",
+        "url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027/"
       }
     ]
   },
   {
-    "title": "Second Payouts Begin From Apple's $95 Million Siri Privacy Settlement",
-    "score": 5,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "Second Payouts Begin From Apple's $95 Million Siri Privacy Settlement",
-        "url": "https://www.macrumors.com/2026/12/31/second-payouts-begin-apple-siri-privacy-settlement/"
-      }
-    ]
-  },
-  {
-    "title": "How to get the AI pop-ups in your Google Docs to go away",
+    "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
     "score": 4,
     "volume": 0,
-    "domains": 1,
+    "domains": 2,
     "sources": [
       {
-        "title": "How to get the AI pop-ups in your Google Docs to go away",
-        "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
-      }
-    ]
-  },
-  {
-    "title": "How to block any website on Chrome",
-    "score": 4,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
+        "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+      },
       {
-        "title": "How to block any website on Chrome",
-        "url": "https://www.engadget.com/2355973/how-to-block-websites-on-chrome/"
+        "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+        "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/"
       }
     ]
   },
@@ -76,38 +76,26 @@
     ]
   },
   {
-    "title": "Galaxy Watch reading incorrect HRV for some because of a confirmed bug, fix coming",
-    "score": 4,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "Galaxy Watch reading incorrect HRV for some because of a confirmed bug, fix coming",
-        "url": "https://9to5google.com/2026/12/30/galaxy-watch-reading-incorrect-hrv-for-some-because-of-a-confirmed-bug-fix-coming/"
-      }
-    ]
-  },
-  {
-    "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+    "title": "Physical AI’s big year came with warning signs of a possible slowdown",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
-        "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on"
+        "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+        "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
       }
     ]
   },
   {
-    "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+    "title": "SPACs are back, and robot makers are lining up to use them",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+        "title": "SPACs are back, and robot makers are lining up to use them",
+        "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/"
       }
     ]
   },
@@ -136,38 +124,14 @@
     ]
   },
   {
-    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "title": "FCC grants second approval for an orbital AI data center",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-        "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
-      }
-    ]
-  },
-  {
-    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-        "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
-      }
-    ]
-  },
-  {
-    "title": "AI will get cheaper to use, and pricier to build, in 2027",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "AI will get cheaper to use, and pricier to build, in 2027",
-        "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+        "title": "FCC grants second approval for an orbital AI data center",
+        "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/"
       }
     ]
   },
@@ -184,86 +148,66 @@
     ]
   },
   {
-    "title": "Every browser has to add this privacy switch in 2027",
+    "title": "Three Apple Stores Temporarily Closing Later This Month",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Every browser has to add this privacy switch in 2027",
-        "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/"
+        "title": "Three Apple Stores Temporarily Closing Later This Month",
+        "url": "https://www.macrumors.com/2027/01/01/three-apple-stores-temporarily-closing/"
       }
     ]
   },
   {
-    "title": "Google picked the wrong year to try premium laptops again",
+    "title": "20 Years Ago, Apple Teased the Biggest Product Launch in Its History",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Google picked the wrong year to try premium laptops again",
-        "url": "https://www.engadget.com/2360448/google-shouldnt-have-launched-googlebooks-in-2026/"
+        "title": "20 Years Ago, Apple Teased the Biggest Product Launch in Its History",
+        "url": "https://www.macrumors.com/2027/01/01/20-years-ago-apple-teased-iphone-launch/"
       }
     ]
   },
   {
-    "title": "Google, Meta and TikTok fail to block California social media law intended to protect kids",
+    "title": "Apple's New Year Blowout: Record Low Mac Mini and Studio Prices Kick Off 2027 Sales",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Google, Meta and TikTok fail to block California social media law intended to protect kids",
-        "url": "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/"
+        "title": "Apple's New Year Blowout: Record Low Mac Mini and Studio Prices Kick Off 2027 Sales",
+        "url": "https://www.macrumors.com/2027/01/01/apples-new-year-blowout/"
       }
     ]
   },
   {
-    "title": "US lists which cybersecurity standards are most at risk from AI cracking",
+    "title": "Apple Wallet Driver's Licenses on iPhone Coming to These U.S. States in 2027",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "US lists which cybersecurity standards are most at risk from AI cracking",
-        "url": "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/"
+        "title": "Apple Wallet Driver's Licenses on iPhone Coming to These U.S. States in 2027",
+        "url": "https://www.macrumors.com/2027/01/01/apple-wallet-ids-2027-states/"
+      },
+      {
+        "title": "These Will Be Apple's First New Products of 2027",
+        "url": "https://www.macrumors.com/2027/01/01/apple-first-2027-products/"
       }
     ]
   },
   {
-    "title": "Samsung is bringing a TV-sized OLED gaming monitor to CES",
+    "title": "Apple Just Broke a Tradition It Held for 19 Years",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Samsung is bringing a TV-sized OLED gaming monitor to CES",
-        "url": "https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/"
-      }
-    ]
-  },
-  {
-    "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
-        "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/"
-      }
-    ]
-  },
-  {
-    "title": "Will Face ID ever be available on Mac? (And why it isn't already)",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "Will Face ID ever be available on Mac? (And why it isn't already)",
-        "url": "https://www.engadget.com/2355997/will-face-id-ever-be-on-mac/"
+        "title": "Apple Just Broke a Tradition It Held for 19 Years",
+        "url": "https://www.macrumors.com/2027/01/01/apple-just-broke-a-tradition-of-19-years/"
       }
     ]
   },
@@ -328,38 +272,26 @@
     ]
   },
   {
-    "title": "Mac App Lets You Pair Different AirPlay Speakers for Stereo Sound",
+    "title": "Google Antigravity kicks off 2027 with Gemini quota reset",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Mac App Lets You Pair Different AirPlay Speakers for Stereo Sound",
-        "url": "https://www.macrumors.com/2026/12/31/app-to-pair-airplay-speakers-with-stereo/"
+        "title": "Google Antigravity kicks off 2027 with Gemini quota reset",
+        "url": "https://9to5google.com/2027/01/01/google-antigravity-2027-quota-reset/"
       }
     ]
   },
   {
-    "title": "Apple Blocked an App as Malware Without Proof, Dutch Court Finds",
+    "title": "Google botched the Pixel HiLight launch, but potential remains",
     "score": 2,
     "volume": 0,
     "domains": 1,
     "sources": [
       {
-        "title": "Apple Blocked an App as Malware Without Proof, Dutch Court Finds",
-        "url": "https://www.macrumors.com/2026/12/31/apple-blocked-app-malware-without-proof/"
-      }
-    ]
-  },
-  {
-    "title": "Your Office for Mac Updates Could Stop After January 31",
-    "score": 2,
-    "volume": 0,
-    "domains": 1,
-    "sources": [
-      {
-        "title": "Your Office for Mac Updates Could Stop After January 31",
-        "url": "https://www.macrumors.com/2026/12/31/office-mac-updates-stop-after-january-31/"
+        "title": "Google botched the Pixel HiLight launch, but potential remains",
+        "url": "https://9to5google.com/2027/01/01/pixel-hilight-potential/"
       }
     ]
   }

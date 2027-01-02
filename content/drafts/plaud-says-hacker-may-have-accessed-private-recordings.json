@@ -1,0 +1,63 @@
+{
+  "title": "Plaud Says Hacker May Have Accessed Private Recordings",
+  "description": "Learn if your Plaud audio files and AI transcripts were compromised in the cloud breach, what free offer users get, and how to protect your notes.",
+  "section": "ai",
+  "body": "Plaud confirmed that an unauthorized hacker may have accessed private recordings and conversations saved on its cloud servers. The breach compromised stored audio files, AI-generated transcriptions, and meeting summaries for a portion of its user base. Plaud detected the break-in during mid-December and has started alerting affected account holders.\n\n## What happened inside Plaud's cloud system\n\nPlaud spotted suspicious activity inside a limited section of its Amazon Web Services (AWS) storage infrastructure on December 15. Following an internal review, the company determined on December 31, 2026, that an intruder successfully accessed customer audio files, written transcripts, and AI-generated notes.\n\nThe exact files compromised vary by user. Plaud announced that it found no signs that the attacker has misused any stolen materials. Outside cybersecurity consultants helped remediate the server flaw, and Plaud contacted law enforcement to investigate the incident. The company noted that its physical hardware remains secure and normal services are running.\n\nPlaud reports having more than 3 million users globally, using hardware such as the Plaud Note Pro card recorder and Explorer earbuds. Yet the company hasn't disclosed how many accounts were breached. When The Verge asked for the number of impacted customers, Plaud spokesperson Stella Hall declined to answer.\n\n## How to check if your files were exposed\n\nPlaud is contacting users directly to explain their account status. According to 9to5Google, the company sent emails informing customers whether their specific workspaces were exposed or remained safe during the intrusion.\n\nIf an intruder reached your account, Plaud is granting 90 days of free subscription access. The company also announced that it plans to add an in-app update soon, which will list the specific audio recordings and transcripts the intruder viewed.\n\nThere's still a serious privacy blind spot for anyone who doesn't own a Plaud device. People frequently use these voice recorders to tape workplace discussions, phone calls, and confidential appointments. If someone recorded your conversation on their Plaud device, the company has no way to alert you that a stranger may now have an audio copy or summary of what you said.\n\n## What Plaud users should do right now\n\nIf you own a Plaud recorder or sync audio files to its app, take these steps to protect your sensitive data:\n\n1. Search the email inbox tied to your Plaud profile for an official security update confirming your account status.\n2. Watch for an upcoming Plaud mobile app update that pinpoints the exact audio files and AI notes the intruder reached.\n3. Download critical voice memos to an external hard drive or secure local storage.\n4. Remove sensitive customer calls, medical discussions, and private personal notes from your Plaud cloud account so they no longer sit on remote servers.",
+  "facts": [
+    {
+      "claim": "Plaud discovered the unauthorized cloud access on December 15.",
+      "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+      "quote": "incident was discovered on December 15"
+    },
+    {
+      "claim": "The intruder accessed audio recordings, transcripts, and AI summaries belonging to some users.",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "quote": "certain recordings, transcriptions, and AI summaries belonging to a subset"
+    },
+    {
+      "claim": "Plaud determined which workspace files were compromised on December 31, 2026.",
+      "url": "https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/",
+      "quote": "certain files belonging to a subset of our customer workspaces were affected"
+    },
+    {
+      "claim": "Plaud is offering 90 days of free service to affected workspaces.",
+      "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+      "quote": "giving those users 90 days of membership for free"
+    },
+    {
+      "claim": "Plaud's spokesperson declined to reveal the number of affected users.",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "quote": "spokesperson Stella Hall declined to answer that question when we reached out"
+    },
+    {
+      "claim": "Plaud stated there is no evidence that compromised user data has been misused.",
+      "url": "https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/",
+      "quote": "we have no evidence that the affected data has been misused in any way"
+    }
+  ],
+  "added_value": "Synthesizes the breach timeline across reporting, explains the notification gap for recorded non-users, and outlines practical steps to secure cloud transcripts.",
+  "photo_queries": [
+    "Plaud Note voice recorder",
+    "Plaud Note Pro",
+    "voice recorder on desk"
+  ],
+  "slug": "plaud-says-hacker-may-have-accessed-private-recordings",
+  "query": "Plaud says a hacker may have accessed your private recordings and conversations",
+  "volume": 0,
+  "problems": [],
+  "sources": [
+    {
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations"
+    },
+    {
+      "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+      "title": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach"
+    },
+    {
+      "url": "https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/",
+      "title": "Plaud says data breach compromised user recordings and AI transcripts"
+    }
+  ],
+  "created": "2027-01-02T03:12:44+00:00"
+}
