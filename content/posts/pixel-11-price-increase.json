@@ -1,0 +1,84 @@
+{
+  "title": "Pixel 11 price increase: what each model costs now",
+  "description": "Google raised Pixel 11 prices by up to $350 for the new year. See old and new prices for every model, which two didn't change, and how to pay less.",
+  "section": "devices",
+  "body": "Nine of the 11 Pixel 11 versions now cost more at the US Google Store, by $80 to $350. Only the 256GB Pixel 11 ($899) and the 256GB Pixel 11 Pro XL ($1,299) kept their launch prices. The new prices appeared around January 1, 2027, less than five months after the phones went on sale.\n\n## Pixel 11 prices: old vs new\n\n| Model | At launch | Now | Increase |\n|---|---|---|---|\n| Pixel 11, 256GB | $899 | $899 | None |\n| Pixel 11, 512GB | $1,019 | $1,099 | $80 |\n| Pixel 11 Pro, 256GB | $1,099 | $1,199 | $100 |\n| Pixel 11 Pro, 512GB | $1,219 | $1,399 | $180 |\n| Pixel 11 Pro, 1TB | $1,449 | $1,799 | $350 |\n| Pixel 11 Pro XL, 256GB | $1,299 | $1,299 | None |\n| Pixel 11 Pro XL, 512GB | $1,419 | $1,499 | $80 |\n| Pixel 11 Pro XL, 1TB | $1,649 | $1,899 | $250 |\n| Pixel 11 Pro Fold, 256GB | $1,899 | $1,999 | $100 |\n| Pixel 11 Pro Fold, 512GB | $2,019 | $2,199 | $180 |\n| Pixel 11 Pro Fold, 1TB | $2,249 | $2,599 | $350 |\n\nThese are US prices before sales tax. The Pixel 10a and Pixel Watch 5 haven't gone up. Buyers in the UK, Germany and Japan are paying more for several models too.\n\n## Extra storage is where it hurts\n\nAt launch, moving from 256GB to 512GB cost $120 on any Pixel 11. Now it's $200. Going from 256GB to 1TB on a Pro, Pro XL or Fold used to add $350, and today it adds $600.\n\nThere's one catch if you plan to settle for 256GB. On the Pixel 11 Pro, that version has 12GB of memory, while the 512GB and 1TB versions have 16GB.\n\nThe increase also makes the Pro XL look better than it did last week. It used to cost $200 more than the regular Pro at every storage size. The gap is now $100, so if you were torn between the two and don't mind a 6.8-inch phone, the bigger one is the smaller stretch.\n\n## Why did Google raise Pixel 11 prices?\n\nGoogle hasn't explained this round. It did give a warning in July, before the phones launched: Shakil Barkat, its vice president of devices and services, told 9to5Google that memory prices were climbing at a rate never seen before, and that price adjustments would be \"rolled out dynamically to match supply realities.\"\n\nThe pattern fits, since the versions with the most storage went up the most. But Google hasn't confirmed that memory is the reason this time, or said whether more increases are coming.\n\n## How to pay less than the new price\n\n**Check other stores first.** On January 1, Tom's Guide found the Pixel 11 Pro for $929 at Amazon and $999 at Best Buy, both below even the old $1,099 list price. Those deals can end at any time.\n\n**Ask Google to match it.** The US Google Store matches prices from Amazon, Best Buy, Target, Walmart and B&H, with conditions:\n\n- The phone has to be the same model, color and storage, and in stock at the other store.\n- Amazon itself must be the seller. Marketplace sellers don't count.\n- You need a live link to the lower price. Screenshots aren't accepted.\n- Carrier phones and phones bought on a payment plan aren't eligible.\n\nIf you've already bought from Google, you can still ask during your return period.\n\n**Wait for a sale if you can.** The Pixel 11 Pro dropped to $749 on Black Friday, so $929 is a fair price today but not the lowest it has been.",
+  "facts": [
+    {
+      "claim": "Pixel prices would be adjusted over time.",
+      "url": "https://9to5google.com/2026/07/24/google-pixel-11-price-increase/",
+      "quote": "rolled out dynamically to match supply realities"
+    },
+    {
+      "claim": "The Pixel 11 series launched in August at higher prices than the previous generation.",
+      "url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027/",
+      "quote": "Pixel 11 series launched in August with a price hike"
+    },
+    {
+      "claim": "Price increases on the Pixel 11 series reach up to $350 for 1TB models.",
+      "url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027/",
+      "quote": "changed prices go up from +$80 all the way to +$350"
+    },
+    {
+      "claim": "The base $899 starting price for the Pixel 11 remains unchanged.",
+      "url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027/",
+      "quote": "original $899 starting price remains unchanged"
+    },
+    {
+      "claim": "The Pixel 10a and Pixel Watch 5 did not receive price increases.",
+      "url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027/",
+      "quote": "Pixel 10a, Watch 5, and other Google products have not been affected"
+    }
+  ],
+  "added_value": "Full old-vs-new table, the changed cost of storage upgrades and the Pro XL gap, plus Google's own price match rules and where the phone is cheaper.",
+  "photo_queries": [
+    "Google Pixel phone",
+    "Pixel phone on desk",
+    "Google Store display"
+  ],
+  "slug": "pixel-11-price-increase",
+  "query": "pixel 11 price increase",
+  "volume": 0,
+  "problems": [],
+  "sources": [
+    {
+      "url": "https://store.google.com/us/config/pixel_11_pro?hl=en-US&pli=1",
+      "title": "Pixel 11 Pro prices, Google Store"
+    },
+    {
+      "url": "https://support.google.com/store/answer/9631873?hl=en",
+      "title": "Request a price match, Google Store Help"
+    },
+    {
+      "url": "https://www.androidauthority.com/google-pixel-11-price-hike-january-2027-3751268/",
+      "title": "Google quietly hikes Pixel 11 prices by up to $350, Android Authority"
+    },
+    {
+      "url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027/",
+      "title": "Google raises Pixel 11 prices to start 2027, 9to5Google"
+    },
+    {
+      "url": "https://www.notebookcheck.net/Google-raises-Pixel-11-prices-by-up-to-29-in-the-US-UK-Germany-and-Japan-four-months-after-launch.1493358.0.html",
+      "title": "Pixel 11 prices in the US, UK, Germany and Japan, Notebookcheck"
+    },
+    {
+      "url": "https://9to5google.com/2026/07/24/google-pixel-11-price-increase/",
+      "title": "Google on Pixel 11 pricing and memory costs, July 2026, 9to5Google"
+    },
+    {
+      "url": "https://www.tomsguide.com/phones/google-pixel-phones/googles-celebrated-the-new-year-with-a-pixel-11-pro-price-hike-but-galaxy-s27-might-be-safe",
+      "title": "Pixel 11 Pro price hike and current deals, Tom's Guide"
+    }
+  ],
+  "created": "2027-01-02T03:14:11+00:00",
+  "photo": {
+    "alt": "Google Store sign on the corner of its New York City shop in Chelsea",
+    "author": "Tdorante10",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:15th_St_9th_Av_td_(2022-02-09)_21_-_Google_Store_Chelsea_(111_Eighth_Avenue).jpg"
+  },
+  "published": "2027-01-02T03:28:38+00:00",
+  "updated": "2027-01-02T03:28:38+00:00",
+  "reviewed_by": "Claude"
+}

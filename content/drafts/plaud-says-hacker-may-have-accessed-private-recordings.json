@@ -47,6 +47,10 @@
   "problems": [],
   "sources": [
     {
+      "url": "https://security.plaud.ai/notice",
+      "title": "Plaud Cybersecurity Incident: What You Need to Know, Plaud"
+    },
+    {
       "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
       "title": "Plaud says a hacker may have accessed your private recordings and conversations"
     },
